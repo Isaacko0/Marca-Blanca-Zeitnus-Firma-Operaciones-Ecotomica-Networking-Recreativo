@@ -1,5 +1,14 @@
 # ATTRIBUTIONS.md — Registro de Fuentes Transformadas (Fair Use)
 
+## Incorporación UBC: uso y derechos observados
+
+Fuente: Nicolas Berggruen y Nathan Gardels, *Universal Basic Capital: An Idea Whose Time Has Come*, Digitalist Papers, 11 de diciembre de 2025, [URL original](https://www.digitalistpapers.com/vol2/berggruengardels), consultada el 19 de diciembre de 2026. Los metadatos `citation_author` identifican a esos autores; la byline/JSON-LD del CMS nombra a Matty Smith y se registra por separado, sin atribuirle automáticamente coautoría intelectual.
+
+Uso: [análisis propio en español](capital_basico_universal_integration.md), [contrato de diseño](../openspec/specs/alrac-capital-basico-universal.md) y [experimentos metodológicos originales](capital_basico_universal_modelos.md). No se incorpora el artículo completo, una traducción sustitutiva, fotografías, figuras ni código/datos ajenos. No se observó licencia abierta en los metadatos, footer o enlaces de derechos consultados; esta observación no prueba una ausencia universal de permisos. Las copias de trabajo y auditorías se conservan sólo localmente, fuera del conjunto publicable.
+
+Atribuir o usar una etiqueta «fair use» no concede permiso ni certifica cumplimiento. **No existe un umbral universal de caracteres** que vuelva legal una copia; las reglas históricas de longitud de este archivo no son un dictamen jurídico. Las fuentes oficiales consultadas se citan para sustentar hechos acotados, sin asumir que su disponibilidad autorice copiar todos sus contenidos. La licencia del proyecto anfitrión y cualquier publicación se revisan independientemente.
+
+
 **Fecha**: 2026-09-13  
 **Propósito**: Documentar fuentes externas usadas en análisis transformativos bajo fair use (investigación, comentario, crítica)
 

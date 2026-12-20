@@ -1,8 +1,26 @@
 # Zeitnus Firma Operaciones Ecotómicas
 
+## Capital básico universal — investigación e integración de diseño
+
+El ensayo de [Nicolas Berggruen y Nathan Gardels](https://www.digitalistpapers.com/vol2/berggruengardels), publicado el 11 de diciembre de 2025, se integra mediante **análisis español original**, contraste de fuentes y un contrato de revisión de RBE/CaaS/cooperativas/vesting. Se distinguen propiedad, ingreso, deuda, contribución y acceso al cómputo. No se activa un fondo, impuesto, cuenta, pago, custodia o conversión TQ.
+
+- [Investigación y decisiones arquitectónicas](docs/capital_basico_universal_integration.md).
+- [Contrato no operativo](openspec/specs/alrac-capital-basico-universal.md).
+- [Supuestos, fórmulas y límites de los experimentos](docs/capital_basico_universal_modelos.md).
+- [Escenarios sintéticos reproducibles](docs/ubc_escenarios_sinteticos.json) y [registro de fuentes/cobertura](docs/capital_basico_universal_fuentes.json).
+
+```bash
+node --test scripts/ubc-modelos.test.mjs
+node scripts/verificar-ubc.mjs
+node scripts/ubc-modelos.mjs --json
+```
+
+Los scripts son herramientas metodológicas sin nuevas dependencias: no una implementación de UBC en producción ni una nueva pantalla/store. Sus resultados no son previsiones, probabilidades, asesoría financiera o evidencia de impacto. Se leyeron las cuatro secciones y se inventariaron las 47 notas del ensayo; eso no significa que se verificaron 47 fuentes independientes. Los fallos globales heredados se registran por separado; esta incorporación no certifica el arranque ni el typecheck general. Publicación y cualquier piloto requieren autorización independiente.
+
+
 > **Consorcio ALRAC** — Arquitectura de Transducción Soberana para la Regeneración Biocultural  
 > Repositorio: https://github.com/Isaacko0/Zeitnus-Firma-Operaciones-Ecotomica  
-> Core ALRAC: TypeScript puro, 0 errores, specs OpenSpec, γ-CARMIS protocol
+> Core ALRAC: TypeScript, specs OpenSpec y protocolo γ-CARMIS; el estado de verificación se informa por tarea
 
 ---
 

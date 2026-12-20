@@ -1,0 +1,721 @@
+{
+  "schema": "hscsg-ubc-thought-experiments-v1",
+  "unit": "UMS",
+  "status": "supuestos_sinteticos_sin_calibracion_sin_probabilidades_sin_pronostico",
+  "sourceDiscussed": "https://www.digitalistpapers.com/vol2/berggruengardels",
+  "authorOfModels": "Implementación metodológica original para HSCSG; no modelos reproducidos de Berggruen/Gardels",
+  "conventions": [
+    "Retorno y comisión anuales neteados en puntos básicos sobre el saldo previo; no simula una tarifa contractual concreta.",
+    "Redondeo nominal hacia abajo por año y deflación al final; la resolución indivisible puede importar en saldos pequeños.",
+    "Aporte inicial por persona exógeno: el origen fiscal y su coste de oportunidad no se omiten de la discusión, pero no se estiman.",
+    "Se omiten impuestos, retiros, aportes posteriores, impagos de contrapartes y riesgos macroeconómicos; no atribuir eficacia causal.",
+    "Préstamo y subvención no se suman como dos activos independientes; el faltante de principal conserva asignación pendiente.",
+    "Cohorte fija e identificadores demo: no demuestra cobertura poblacional ni una identidad verificada."
+  ],
+  "scenarios": [
+    {
+      "unit": "UMS",
+      "assumptions": {
+        "seed": 100000,
+        "years": 18,
+        "annualFeeBps": 0,
+        "annualInflationBps": 200,
+        "annualReturnBps": -500
+      },
+      "nominal": 39716,
+      "realAtInitialPrices": 27807,
+      "grantRecipientAssets": 39716,
+      "loanRepaymentDue": 100000,
+      "loanRepaymentFromAssets": 39716,
+      "loanRecipientResidual": 0,
+      "uncoveredPrincipal": 60284,
+      "history": [
+        {
+          "year": 1,
+          "nominal": 95000
+        },
+        {
+          "year": 2,
+          "nominal": 90250
+        },
+        {
+          "year": 3,
+          "nominal": 85737
+        },
+        {
+          "year": 4,
+          "nominal": 81450
+        },
+        {
+          "year": 5,
+          "nominal": 77377
+        },
+        {
+          "year": 6,
+          "nominal": 73508
+        },
+        {
+          "year": 7,
+          "nominal": 69832
+        },
+        {
+          "year": 8,
+          "nominal": 66340
+        },
+        {
+          "year": 9,
+          "nominal": 63023
+        },
+        {
+          "year": 10,
+          "nominal": 59871
+        },
+        {
+          "year": 11,
+          "nominal": 56877
+        },
+        {
+          "year": 12,
+          "nominal": 54033
+        },
+        {
+          "year": 13,
+          "nominal": 51331
+        },
+        {
+          "year": 14,
+          "nominal": 48764
+        },
+        {
+          "year": 15,
+          "nominal": 46325
+        },
+        {
+          "year": 16,
+          "nominal": 44008
+        },
+        {
+          "year": 17,
+          "nominal": 41807
+        },
+        {
+          "year": 18,
+          "nominal": 39716
+        }
+      ],
+      "liabilityNote": "El faltante no desaparece: la política tendría que asignarlo al deudor, garante o presupuesto. No se modela un préstamo vigente ni una garantía."
+    },
+    {
+      "unit": "UMS",
+      "assumptions": {
+        "seed": 100000,
+        "years": 18,
+        "annualFeeBps": 0,
+        "annualInflationBps": 200,
+        "annualReturnBps": 0
+      },
+      "nominal": 100000,
+      "realAtInitialPrices": 70015,
+      "grantRecipientAssets": 100000,
+      "loanRepaymentDue": 100000,
+      "loanRepaymentFromAssets": 100000,
+      "loanRecipientResidual": 0,
+      "uncoveredPrincipal": 0,
+      "history": [
+        {
+          "year": 1,
+          "nominal": 100000
+        },
+        {
+          "year": 2,
+          "nominal": 100000
+        },
+        {
+          "year": 3,
+          "nominal": 100000
+        },
+        {
+          "year": 4,
+          "nominal": 100000
+        },
+        {
+          "year": 5,
+          "nominal": 100000
+        },
+        {
+          "year": 6,
+          "nominal": 100000
+        },
+        {
+          "year": 7,
+          "nominal": 100000
+        },
+        {
+          "year": 8,
+          "nominal": 100000
+        },
+        {
+          "year": 9,
+          "nominal": 100000
+        },
+        {
+          "year": 10,
+          "nominal": 100000
+        },
+        {
+          "year": 11,
+          "nominal": 100000
+        },
+        {
+          "year": 12,
+          "nominal": 100000
+        },
+        {
+          "year": 13,
+          "nominal": 100000
+        },
+        {
+          "year": 14,
+          "nominal": 100000
+        },
+        {
+          "year": 15,
+          "nominal": 100000
+        },
+        {
+          "year": 16,
+          "nominal": 100000
+        },
+        {
+          "year": 17,
+          "nominal": 100000
+        },
+        {
+          "year": 18,
+          "nominal": 100000
+        }
+      ],
+      "liabilityNote": "El faltante no desaparece: la política tendría que asignarlo al deudor, garante o presupuesto. No se modela un préstamo vigente ni una garantía."
+    },
+    {
+      "unit": "UMS",
+      "assumptions": {
+        "seed": 100000,
+        "years": 18,
+        "annualFeeBps": 0,
+        "annualInflationBps": 200,
+        "annualReturnBps": 300
+      },
+      "nominal": 170234,
+      "realAtInitialPrices": 119190,
+      "grantRecipientAssets": 170234,
+      "loanRepaymentDue": 100000,
+      "loanRepaymentFromAssets": 100000,
+      "loanRecipientResidual": 70234,
+      "uncoveredPrincipal": 0,
+      "history": [
+        {
+          "year": 1,
+          "nominal": 103000
+        },
+        {
+          "year": 2,
+          "nominal": 106090
+        },
+        {
+          "year": 3,
+          "nominal": 109272
+        },
+        {
+          "year": 4,
+          "nominal": 112550
+        },
+        {
+          "year": 5,
+          "nominal": 115926
+        },
+        {
+          "year": 6,
+          "nominal": 119403
+        },
+        {
+          "year": 7,
+          "nominal": 122985
+        },
+        {
+          "year": 8,
+          "nominal": 126674
+        },
+        {
+          "year": 9,
+          "nominal": 130474
+        },
+        {
+          "year": 10,
+          "nominal": 134388
+        },
+        {
+          "year": 11,
+          "nominal": 138419
+        },
+        {
+          "year": 12,
+          "nominal": 142571
+        },
+        {
+          "year": 13,
+          "nominal": 146848
+        },
+        {
+          "year": 14,
+          "nominal": 151253
+        },
+        {
+          "year": 15,
+          "nominal": 155790
+        },
+        {
+          "year": 16,
+          "nominal": 160463
+        },
+        {
+          "year": 17,
+          "nominal": 165276
+        },
+        {
+          "year": 18,
+          "nominal": 170234
+        }
+      ],
+      "liabilityNote": "El faltante no desaparece: la política tendría que asignarlo al deudor, garante o presupuesto. No se modela un préstamo vigente ni una garantía."
+    },
+    {
+      "unit": "UMS",
+      "assumptions": {
+        "seed": 100000,
+        "years": 18,
+        "annualFeeBps": 0,
+        "annualInflationBps": 200,
+        "annualReturnBps": 500
+      },
+      "nominal": 240654,
+      "realAtInitialPrices": 168496,
+      "grantRecipientAssets": 240654,
+      "loanRepaymentDue": 100000,
+      "loanRepaymentFromAssets": 100000,
+      "loanRecipientResidual": 140654,
+      "uncoveredPrincipal": 0,
+      "history": [
+        {
+          "year": 1,
+          "nominal": 105000
+        },
+        {
+          "year": 2,
+          "nominal": 110250
+        },
+        {
+          "year": 3,
+          "nominal": 115762
+        },
+        {
+          "year": 4,
+          "nominal": 121550
+        },
+        {
+          "year": 5,
+          "nominal": 127627
+        },
+        {
+          "year": 6,
+          "nominal": 134008
+        },
+        {
+          "year": 7,
+          "nominal": 140708
+        },
+        {
+          "year": 8,
+          "nominal": 147743
+        },
+        {
+          "year": 9,
+          "nominal": 155130
+        },
+        {
+          "year": 10,
+          "nominal": 162886
+        },
+        {
+          "year": 11,
+          "nominal": 171030
+        },
+        {
+          "year": 12,
+          "nominal": 179581
+        },
+        {
+          "year": 13,
+          "nominal": 188560
+        },
+        {
+          "year": 14,
+          "nominal": 197988
+        },
+        {
+          "year": 15,
+          "nominal": 207887
+        },
+        {
+          "year": 16,
+          "nominal": 218281
+        },
+        {
+          "year": 17,
+          "nominal": 229195
+        },
+        {
+          "year": 18,
+          "nominal": 240654
+        }
+      ],
+      "liabilityNote": "El faltante no desaparece: la política tendría que asignarlo al deudor, garante o presupuesto. No se modela un préstamo vigente ni una garantía."
+    }
+  ],
+  "feeSensitivity": [
+    {
+      "unit": "UMS",
+      "assumptions": {
+        "seed": 100000,
+        "years": 18,
+        "annualFeeBps": 0,
+        "annualInflationBps": 200,
+        "annualReturnBps": 300
+      },
+      "nominal": 170234,
+      "realAtInitialPrices": 119190,
+      "grantRecipientAssets": 170234,
+      "loanRepaymentDue": 100000,
+      "loanRepaymentFromAssets": 100000,
+      "loanRecipientResidual": 70234,
+      "uncoveredPrincipal": 0,
+      "history": [
+        {
+          "year": 1,
+          "nominal": 103000
+        },
+        {
+          "year": 2,
+          "nominal": 106090
+        },
+        {
+          "year": 3,
+          "nominal": 109272
+        },
+        {
+          "year": 4,
+          "nominal": 112550
+        },
+        {
+          "year": 5,
+          "nominal": 115926
+        },
+        {
+          "year": 6,
+          "nominal": 119403
+        },
+        {
+          "year": 7,
+          "nominal": 122985
+        },
+        {
+          "year": 8,
+          "nominal": 126674
+        },
+        {
+          "year": 9,
+          "nominal": 130474
+        },
+        {
+          "year": 10,
+          "nominal": 134388
+        },
+        {
+          "year": 11,
+          "nominal": 138419
+        },
+        {
+          "year": 12,
+          "nominal": 142571
+        },
+        {
+          "year": 13,
+          "nominal": 146848
+        },
+        {
+          "year": 14,
+          "nominal": 151253
+        },
+        {
+          "year": 15,
+          "nominal": 155790
+        },
+        {
+          "year": 16,
+          "nominal": 160463
+        },
+        {
+          "year": 17,
+          "nominal": 165276
+        },
+        {
+          "year": 18,
+          "nominal": 170234
+        }
+      ],
+      "liabilityNote": "El faltante no desaparece: la política tendría que asignarlo al deudor, garante o presupuesto. No se modela un préstamo vigente ni una garantía."
+    },
+    {
+      "unit": "UMS",
+      "assumptions": {
+        "seed": 100000,
+        "years": 18,
+        "annualFeeBps": 100,
+        "annualInflationBps": 200,
+        "annualReturnBps": 300
+      },
+      "nominal": 142816,
+      "realAtInitialPrices": 99993,
+      "grantRecipientAssets": 142816,
+      "loanRepaymentDue": 100000,
+      "loanRepaymentFromAssets": 100000,
+      "loanRecipientResidual": 42816,
+      "uncoveredPrincipal": 0,
+      "history": [
+        {
+          "year": 1,
+          "nominal": 102000
+        },
+        {
+          "year": 2,
+          "nominal": 104040
+        },
+        {
+          "year": 3,
+          "nominal": 106120
+        },
+        {
+          "year": 4,
+          "nominal": 108242
+        },
+        {
+          "year": 5,
+          "nominal": 110406
+        },
+        {
+          "year": 6,
+          "nominal": 112614
+        },
+        {
+          "year": 7,
+          "nominal": 114866
+        },
+        {
+          "year": 8,
+          "nominal": 117163
+        },
+        {
+          "year": 9,
+          "nominal": 119506
+        },
+        {
+          "year": 10,
+          "nominal": 121896
+        },
+        {
+          "year": 11,
+          "nominal": 124333
+        },
+        {
+          "year": 12,
+          "nominal": 126819
+        },
+        {
+          "year": 13,
+          "nominal": 129355
+        },
+        {
+          "year": 14,
+          "nominal": 131942
+        },
+        {
+          "year": 15,
+          "nominal": 134580
+        },
+        {
+          "year": 16,
+          "nominal": 137271
+        },
+        {
+          "year": 17,
+          "nominal": 140016
+        },
+        {
+          "year": 18,
+          "nominal": 142816
+        }
+      ],
+      "liabilityNote": "El faltante no desaparece: la política tendría que asignarlo al deudor, garante o presupuesto. No se modela un préstamo vigente ni una garantía."
+    },
+    {
+      "unit": "UMS",
+      "assumptions": {
+        "seed": 100000,
+        "years": 18,
+        "annualFeeBps": 200,
+        "annualInflationBps": 200,
+        "annualReturnBps": 300
+      },
+      "nominal": 119607,
+      "realAtInitialPrices": 83743,
+      "grantRecipientAssets": 119607,
+      "loanRepaymentDue": 100000,
+      "loanRepaymentFromAssets": 100000,
+      "loanRecipientResidual": 19607,
+      "uncoveredPrincipal": 0,
+      "history": [
+        {
+          "year": 1,
+          "nominal": 101000
+        },
+        {
+          "year": 2,
+          "nominal": 102010
+        },
+        {
+          "year": 3,
+          "nominal": 103030
+        },
+        {
+          "year": 4,
+          "nominal": 104060
+        },
+        {
+          "year": 5,
+          "nominal": 105100
+        },
+        {
+          "year": 6,
+          "nominal": 106151
+        },
+        {
+          "year": 7,
+          "nominal": 107212
+        },
+        {
+          "year": 8,
+          "nominal": 108284
+        },
+        {
+          "year": 9,
+          "nominal": 109366
+        },
+        {
+          "year": 10,
+          "nominal": 110459
+        },
+        {
+          "year": 11,
+          "nominal": 111563
+        },
+        {
+          "year": 12,
+          "nominal": 112678
+        },
+        {
+          "year": 13,
+          "nominal": 113804
+        },
+        {
+          "year": 14,
+          "nominal": 114942
+        },
+        {
+          "year": 15,
+          "nominal": 116091
+        },
+        {
+          "year": 16,
+          "nominal": 117251
+        },
+        {
+          "year": 17,
+          "nominal": 118423
+        },
+        {
+          "year": 18,
+          "nominal": 119607
+        }
+      ],
+      "liabilityNote": "El faltante no desaparece: la política tendría que asignarlo al deudor, garante o presupuesto. No se modela un préstamo vigente ni una garantía."
+    }
+  ],
+  "liquidityCounterexample": {
+    "balance": {
+      "unit": "UMS",
+      "closingAssets": 200000,
+      "netChange": 100000
+    },
+    "distribution": {
+      "unit": "UMS",
+      "maximumDistribution": 0
+    },
+    "interpretation": "Aumentar el valor contable no crea por sí solo flujo de caja distribuible."
+  },
+  "equalEntitlementExample": {
+    "unit": "UMS",
+    "allocations": [
+      {
+        "id": "demo-a",
+        "amount": 2
+      },
+      {
+        "id": "demo-b",
+        "amount": 2
+      },
+      {
+        "id": "demo-c",
+        "amount": 2
+      },
+      {
+        "id": "demo-d",
+        "amount": 2
+      },
+      {
+        "id": "demo-e",
+        "amount": 2
+      }
+    ],
+    "retainedRemainder": 1,
+    "allocated": 10
+  },
+  "relativeInequalityCounterexample": {
+    "before": {
+      "total": 1000000,
+      "gini": {
+        "numerator": "800000",
+        "denominator": "2000000",
+        "decimal": 0.4
+      }
+    },
+    "after": {
+      "total": 2000000,
+      "gini": {
+        "numerator": "1600000",
+        "denominator": "4000000",
+        "decimal": 0.4
+      }
+    },
+    "interpretation": "El crecimiento proporcional uniforme deja el Gini relativo constante aunque suba la brecha absoluta. No refuta el modelo completo de Piketty ni estima un g macroeconómico; impide tratar r > g aislado como condición suficiente universal."
+  }
+}

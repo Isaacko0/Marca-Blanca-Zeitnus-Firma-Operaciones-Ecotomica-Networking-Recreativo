@@ -6,6 +6,13 @@
 ---
 
 ## ÍNDICE
+
+### Incorporación de diseño: capital básico universal
+
+[Investigación crítica del ensayo de Berggruen/Gardels](docs/capital_basico_universal_integration.md) · [contrato arquitectónico no operativo](openspec/specs/alrac-capital-basico-universal.md) · [experimentos metodológicos](docs/capital_basico_universal_modelos.md).
+
+Se añade una frontera explícita entre derecho universal de capital, ingreso, deuda, recompensa contributiva y acceso al cómputo. El piso básico no se sustituye por una recompensa a CDS/ahorro/empleo; RBE/CaaS/cooperativas son puntos de revisión, no equivalencias automáticas. Los cálculos son sintéticos, no activan pagos ni convierten TQ, y no prueban AUT/CDS, solvencia, titularidad o efectos territoriales. No se recalculan ni ratifican los totales y estados históricos del resto del brief.
+
 1. [Contexto y Visión Civilizatoria](#1-contexto-y-visión-civilizatoria)
 2. [Arquitectura Epistemológica: Materialismo Jerárquico + Sistema Alráico](#2-arquitectura-epistemológica)
 3. [Modelo de Negocio: La Cuaternidad Soberana Ampliada](#3-modelo-de-negocio)
