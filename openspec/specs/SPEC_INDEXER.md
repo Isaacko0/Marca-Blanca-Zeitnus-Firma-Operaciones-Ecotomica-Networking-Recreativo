@@ -11,6 +11,11 @@ This index catalogs all OpenSpec specifications for the ALRAC/TQ/Zeitnus regener
 
 ## Original ALRAC Specifications (26)
 
+### Incorporación de revisión: capital básico universal
+
+[alrac-capital-basico-universal.md](alrac-capital-basico-universal.md) es un contrato **no operativo** para distinguir propiedad, ingreso, deuda, contribución y servicios, con conexiones propuestas a RBE/CaaS/cooperativas/vesting. La [investigación](../../docs/capital_basico_universal_integration.md) y los [experimentos originales](../../docs/capital_basico_universal_modelos.md) no activan APIs, fondos, conversiones TQ o pilotos. Los totales históricos anteriores no se recalcularon ni se consideran verificación de este diseño.
+
+
 ### **Capa 0: Epistémica / Normativa** (Originales)
 | # | Archivo | Descripción | Estado |
 |---|---------|-------------|--------|

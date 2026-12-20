@@ -12,6 +12,17 @@ Este índice centraliza **todos los briefs/documentos informativos operacionales
 
 ## Clasificación por Dominio
 
+### Capital básico universal — revisión documental y arquitectura
+
+| Identificador | Documento | Estado y alcance |
+|---|---|---|
+| UBC-INV-01 | [Investigación e integración](capital_basico_universal_integration.md) | Lectura completa, fuentes, discrepancias y decisiones de diseño; no fondo operativo |
+| UBC-MOD-01 | [Experimentos y supuestos](capital_basico_universal_modelos.md) | Cálculos propios reproducibles, no calibrados ni predictivos |
+| UBC-SPEC-01 | [Contrato de revisión](../openspec/specs/alrac-capital-basico-universal.md) | Derechos/patrimonio/caja separados; adaptación RBE/CaaS pendiente de revisión y autorización |
+
+Los estados de las entradas históricas no certifican eficacia causal, instrumentos jurídicos o pilotos de esta incorporación.
+
+
 ### 🏗️ ARQUITECTURA FUNDACIONAL
 | # | Documento | Ubicación | Estado | Descripción |
 |---|-----------|-----------|--------|-------------|

@@ -1,0 +1,2115 @@
+{
+  "schema": "hscsg-ubc-provenance-v1",
+  "fecha_corte": "2026-12-19",
+  "ensayo": {
+    "url": "https://www.digitalistpapers.com/vol2/berggruengardels",
+    "titulo": "Universal Basic Capital: An Idea Whose Time Has Come",
+    "autores_citation": [
+      "Nicolas Berggruen",
+      "Nathan Gardels"
+    ],
+    "publicacion": "2025-12-11",
+    "byline_cms_separada": "Matty Smith",
+    "lectura": "cuatro secciones y las 47 notas; no verificacion independiente de las 47",
+    "permisos": "No se observó licencia abierta en metadatos/footer/enlaces de derechos; análisis original, sin texto o imágenes de la fuente"
+  },
+  "reglas": [
+    "Inventariar no equivale a verificar una afirmación o replicar un estudio.",
+    "Consulta primaria, búsqueda, error y extracción parcial no son estados equivalentes.",
+    "No normalizar tokens originales ni usar una localización independiente para certificarlos.",
+    "Una URL en texto plano puede incluir puntuación de la cita: se conserva y no se presenta como lookup validado.",
+    "Una reforma posterior no describe retroactivamente la situación a la fecha del ensayo.",
+    "No se distribuyen artículos, bases de datos completas, fotografías o documentos legales íntegros en este registro."
+  ],
+  "estadisticas": {
+    "notas_inventariadas": 47,
+    "registros_de_consulta": 89,
+    "urls_literales_distintas_en_registros": 84,
+    "registros_con_segunda_comprobacion_parent": 9,
+    "cobertura_notas": {
+      "contraste_parcial": 12,
+      "no_verificada": 14,
+      "contraste_material": 15,
+      "repetida": 3,
+      "contexto_no_verificado": 3
+    }
+  },
+  "notas": [
+    {
+      "nota": 1,
+      "tema": "Composición de riqueza histórica",
+      "cobertura": "contraste_parcial",
+      "tokens_url_literales": [
+        "https://doi.org/10.1086/708815."
+      ],
+      "evidencia_relacionada": [
+        "eco-S13"
+      ],
+      "limites": "Metadatos y resultados históricos consultados; no réplica de microdatos."
+    },
+    {
+      "nota": 2,
+      "tema": "Opinión citada sobre concentración",
+      "cobertura": "no_verificada",
+      "tokens_url_literales": [
+        "https://berggruen.org/news/weekend-roundup-off-the-charts-inequality-is-too-vast-to-last"
+      ],
+      "evidencia_relacionada": [],
+      "limites": "No se verificó externamente la cita de la entrevista de 2019."
+    },
+    {
+      "nota": 3,
+      "tema": "Gestión patrimonial y desigualdad",
+      "cobertura": "contraste_parcial",
+      "tokens_url_literales": [
+        "https://doi.org/10.59576/sr.1073"
+      ],
+      "evidencia_relacionada": [
+        "eco-S14",
+        "eco-S15",
+        "eco-S16",
+        "eco-S17"
+      ],
+      "limites": "Modelo teórico; DOI discordante también en PDF oficial, sin sustitución del token original."
+    },
+    {
+      "nota": 4,
+      "tema": "Concentración de acciones y denominador",
+      "cobertura": "contraste_parcial",
+      "tokens_url_literales": [
+        "https://www.axios.com/2024/01/10/wealthy-own-record-share-stockmarket"
+      ],
+      "evidencia_relacionada": [
+        "eco-S03",
+        "eco-S04",
+        "eco-S05"
+      ],
+      "limites": "Fuente secundaria rastreada; vintage primario de enero de 2024 no recuperado. Datos actuales no sustituyen ese vintage."
+    },
+    {
+      "nota": 5,
+      "tema": "r > g",
+      "cobertura": "contraste_parcial",
+      "tokens_url_literales": [],
+      "evidencia_relacionada": [
+        "eco-S18"
+      ],
+      "limites": "Aclaración primaria de Piketty de 2015; no lectura completa del libro de 2014 ni teorema causal."
+    },
+    {
+      "nota": 6,
+      "tema": "Productividad y remuneración",
+      "cobertura": "contraste_material",
+      "tokens_url_literales": [
+        "https://www.epi.org/productivity-pay-gap/"
+      ],
+      "evidencia_relacionada": [
+        "eco-S06",
+        "eco-S07",
+        "eco-S08",
+        "eco-S09",
+        "eco-S10"
+      ],
+      "limites": "La edición citada no arroja 86/27; el origen exacto de ese par permanece sin identificar."
+    },
+    {
+      "nota": 7,
+      "tema": "Exposición ocupacional a IA",
+      "cobertura": "contraste_material",
+      "tokens_url_literales": [
+        "https://doi.org/10.5089/9798400262548.006"
+      ],
+      "evidencia_relacionada": [
+        "eco-S11"
+      ],
+      "limites": "Exposición no equivale a empleo perdido ni predicción de desempleo."
+    },
+    {
+      "nota": 8,
+      "tema": "Comunicación de la exposición FMI",
+      "cobertura": "contraste_material",
+      "tokens_url_literales": [
+        "https://www.imf.org/en/Blogs/%20Articles/2024/01/14/ai-will-transform-the-global-economy-lets-make-sure-it-benefits-humanity"
+      ],
+      "evidencia_relacionada": [
+        "eco-S12"
+      ],
+      "limites": "Ruta original con espacio y firma original discordante conservadas; localización independiente separada."
+    },
+    {
+      "nota": 9,
+      "tema": "Referencia repetida al blog FMI",
+      "cobertura": "repetida",
+      "tokens_url_literales": [],
+      "evidencia_relacionada": [
+        "eco-S12"
+      ],
+      "limites": "Repite la nota 8, no es una corroboración independiente."
+    },
+    {
+      "nota": 10,
+      "tema": "Opinión de Altman sobre IA y trabajo",
+      "cobertura": "no_verificada",
+      "tokens_url_literales": [
+        "https://youtu.be/cC4Pm8NS4CA"
+      ],
+      "evidencia_relacionada": [],
+      "limites": "No se verificó íntegramente el vídeo; no se trata como evidencia causal."
+    },
+    {
+      "nota": 11,
+      "tema": "Opinión de Musk sobre renta básica",
+      "cobertura": "no_verificada",
+      "tokens_url_literales": [
+        "https://www.businessinsider.com/elon-musk-universal-basic-income-2017-2"
+      ],
+      "evidencia_relacionada": [],
+      "limites": "No se verificó la entrevista completa; no es proyección calibrada."
+    },
+    {
+      "nota": 12,
+      "tema": "Advertencia de Amodei",
+      "cobertura": "contraste_parcial",
+      "tokens_url_literales": [
+        "https://www.axios.com/2025/05/28/ai-jobs-white-collar-unemployment-anthropic"
+      ],
+      "evidencia_relacionada": [
+        "eco-S27"
+      ],
+      "limites": "Contraste bibliográfico de 2005/2025; no valida la magnitud de pérdida de empleos."
+    },
+    {
+      "nota": 13,
+      "tema": "Opinión distributiva de Dalio",
+      "cobertura": "no_verificada",
+      "tokens_url_literales": [
+        "https://www.businessinsider.com/ray-dalio-ai-downside-society-inequality-ubi-universal-basic-income-2025-9"
+      ],
+      "evidencia_relacionada": [],
+      "limites": "No se confirmó la cita periodística completa ni su magnitud distributiva."
+    },
+    {
+      "nota": 14,
+      "tema": "Universal basic compute",
+      "cobertura": "no_verificada",
+      "tokens_url_literales": [
+        "https://podcasts.apple.com/us/podcast/in-conversation-with-sam-altman/id1502871393?i=1000655220554"
+      ],
+      "evidencia_relacionada": [],
+      "limites": "Propuesta citada, no mecanismo de propiedad acreditado; podcast no reproducido completo."
+    },
+    {
+      "nota": 15,
+      "tema": "Argumento de Autor sobre expertise",
+      "cobertura": "no_verificada",
+      "tokens_url_literales": [
+        "https://www.noemamag.com/how-ai-could-help-rebuild-the-middleclass/"
+      ],
+      "evidencia_relacionada": [],
+      "limites": "Se identifica como argumento alternativo; no se replica evidencia o lectura completa de esta nota."
+    },
+    {
+      "nota": 16,
+      "tema": "China shock como analogía",
+      "cobertura": "no_verificada",
+      "tokens_url_literales": [
+        "https://doi.org/10.3386/w21906"
+      ],
+      "evidencia_relacionada": [],
+      "limites": "La analogía no identifica el efecto causal de IA; paper no replicado."
+    },
+    {
+      "nota": 17,
+      "tema": "Comentario de Hoffman",
+      "cobertura": "no_verificada",
+      "tokens_url_literales": [
+        "https://www.linkedin.com/pulse/possible-david-autor-ais-impact-jobs-expertise-labor-markets-hoffmanuqe7c"
+      ],
+      "evidencia_relacionada": [],
+      "limites": "No es evidencia independiente de que se cumpla una trayectoria laboral."
+    },
+    {
+      "nota": 18,
+      "tema": "Cita de Manyika",
+      "cobertura": "no_verificada",
+      "tokens_url_literales": [
+        "https://www.ft.com/content/5f4c58ca-4320-424c-9afc-7c0bf5667169"
+      ],
+      "evidencia_relacionada": [],
+      "limites": "No se verificó la entrevista completa de Financial Times."
+    },
+    {
+      "nota": 19,
+      "tema": "Entrevista Stiglitz/Dalio",
+      "cobertura": "contraste_parcial",
+      "tokens_url_literales": [
+        "https://www.noemamag.com/joe-stiglitz-ray-dalio-share-the-wealth-%20as-we-recover-health/"
+      ],
+      "evidencia_relacionada": [
+        "eco-S26"
+      ],
+      "limites": "Título, fecha y localización independiente; conservar Wealth/Health y espacio del original. No prueba de solidaridad."
+    },
+    {
+      "nota": 20,
+      "tema": "Rerum Novarum",
+      "cobertura": "contexto_no_verificado",
+      "tokens_url_literales": [
+        "https://www.noemamag.com/how-pope-leo-xiv-can-address-distributive-justice-in-the-age-of-ai/"
+      ],
+      "evidencia_relacionada": [],
+      "limites": "Referencia histórica/normativa; no evidencia de eficacia económica."
+    },
+    {
+      "nota": 21,
+      "tema": "Referencia repetida a encíclica",
+      "cobertura": "repetida",
+      "tokens_url_literales": [],
+      "evidencia_relacionada": [],
+      "limites": "Remite a la nota 20; no se verificó la cita íntegra."
+    },
+    {
+      "nota": 22,
+      "tema": "Discurso de León XIV",
+      "cobertura": "contexto_no_verificado",
+      "tokens_url_literales": [
+        "https://www.vatican.va/content/leo-xiv/en/speeches/2025/may/documents/20250510-collegio-cardinalizio.html"
+      ],
+      "evidencia_relacionada": [],
+      "limites": "No se usa como prueba de efecto económico de UBC."
+    },
+    {
+      "nota": 23,
+      "tema": "Conferencia vaticana",
+      "cobertura": "contexto_no_verificado",
+      "tokens_url_literales": [],
+      "evidencia_relacionada": [],
+      "limites": "Evento citado; no evaluación causal ni legitimación de política."
+    },
+    {
+      "nota": 24,
+      "tema": "Noruega GPFG",
+      "cobertura": "contraste_material",
+      "tokens_url_literales": [
+        "https://www.regjeringen.no/en/topics/the-economy/the-government-pension-fund/id1441/"
+      ],
+      "evidencia_relacionada": [
+        "int-NO01",
+        "int-NO02",
+        "int-NO03"
+      ],
+      "limites": "Fondo estatal y presupuesto; no cuenta individual. Saldo USD del ensayo no reconstruido."
+    },
+    {
+      "nota": 25,
+      "tema": "Alaska PFD",
+      "cobertura": "contraste_material",
+      "tokens_url_literales": [
+        "https://pfd.alaska.gov/"
+      ],
+      "evidencia_relacionada": [
+        "int-AK01",
+        "int-AK02",
+        "int-AK03"
+      ],
+      "limites": "Elegibilidad y financiación verificadas; no titularidad individual del principal ni eficacia causal."
+    },
+    {
+      "nota": 26,
+      "tema": "Singapur CPF",
+      "cobertura": "contraste_parcial",
+      "tokens_url_literales": [
+        "https://www.cpf.gov.sg/member/cpf-overview"
+      ],
+      "evidencia_relacionada": [
+        "int-SG01",
+        "int-SG02",
+        "int-SG03",
+        "int-SG04",
+        "int-SG05"
+      ],
+      "limites": "Moneda y fecha del 594 no corroboradas; retiro y usos difieren por cuenta/regla."
+    },
+    {
+      "nota": 27,
+      "tema": "TSP y saldo medio",
+      "cobertura": "contraste_parcial",
+      "tokens_url_literales": [
+        "https://www.frtib.gov/pdf/reading-room/congress/annual/TSP-Annual-Report_2024.pdf"
+      ],
+      "evidencia_relacionada": [
+        "usa-E01",
+        "usa-E02"
+      ],
+      "limites": "Alcance laboral y base del aporte verificados; 190515 y agregado de cuentas no corroborados aquí."
+    },
+    {
+      "nota": 28,
+      "tema": "Australia superannuation",
+      "cobertura": "contraste_material",
+      "tokens_url_literales": [
+        "https://www.ato.gov.au/individuals-and-families/super-for-individuals-and-families/super"
+      ],
+      "evidencia_relacionada": [
+        "int-AU01",
+        "int-AU02",
+        "int-AU03"
+      ],
+      "limites": "Sistema de fondos, obligación patronal y acceso; no prueba de causalidad distributiva."
+    },
+    {
+      "nota": 29,
+      "tema": "Agregado de activos australianos",
+      "cobertura": "contraste_parcial",
+      "tokens_url_literales": [
+        "https://www.marketscreener.com/news/australiaa-s-superannuation-a-rising-global-powerhouse-in-pensionfunds-ce7d5adadc8bf121"
+      ],
+      "evidencia_relacionada": [
+        "int-AU01"
+      ],
+      "limites": "No se sustituye 4.2 sin fecha/moneda por otro saldo; comparación PIB no verificada."
+    },
+    {
+      "nota": 30,
+      "tema": "Riqueza media australiana",
+      "cobertura": "no_verificada",
+      "tokens_url_literales": [
+        "https://www.savings.com.au/savings-accounts/how-wealthy-areaustralians"
+      ],
+      "evidencia_relacionada": [],
+      "limites": "No se verificó promedio ni nexo causal; se conserva discrepancia de URL visible/href."
+    },
+    {
+      "nota": 31,
+      "tema": "NISA: reglas",
+      "cobertura": "contraste_material",
+      "tokens_url_literales": [
+        "https://www.reuters.com/markets/asia/what-is-japans-nisa-tax-free-investment-scheme-2023-11-30/"
+      ],
+      "evidencia_relacionada": [
+        "int-JP01"
+      ],
+      "limites": "FSA consultada independientemente; no deducción del aporte ni semilla pública por abrir cuenta."
+    },
+    {
+      "nota": 32,
+      "tema": "Referencia repetida NISA",
+      "cobertura": "repetida",
+      "tokens_url_literales": [],
+      "evidencia_relacionada": [
+        "int-JP01"
+      ],
+      "limites": "Repite la nota 31; no constituye evidencia adicional."
+    },
+    {
+      "nota": 33,
+      "tema": "Número de cuentas NISA",
+      "cobertura": "contraste_parcial",
+      "tokens_url_literales": [
+        "https://www.statista.com/statistics/1236506/japan-number-of-nisa-accounts-by-type/"
+      ],
+      "evidencia_relacionada": [
+        "int-JP02",
+        "int-JP03"
+      ],
+      "limites": "FSA permite contraste de cierre de 2024; no se reprodujo el conjunto Statista."
+    },
+    {
+      "nota": 34,
+      "tema": "Memorando Blue Sky y recaudación",
+      "cobertura": "no_verificada",
+      "tokens_url_literales": [],
+      "evidencia_relacionada": [
+        "eco-S20",
+        "eco-S21"
+      ],
+      "limites": "Original 2022 y anexos no localizados. Otro documento de datos no valida 434 millones."
+    },
+    {
+      "nota": 35,
+      "tema": "Extensión TSP",
+      "cobertura": "contraste_material",
+      "tokens_url_literales": [
+        "https://www.tsp.gov/"
+      ],
+      "evidencia_relacionada": [
+        "usa-E03",
+        "usa-E04",
+        "usa-E05"
+      ],
+      "limites": "S.1526 introducido, programa separado; bases 1% sueldo/ingreso/ahorro no intercambiables."
+    },
+    {
+      "nota": 36,
+      "tema": "CalPERS",
+      "cobertura": "contraste_parcial",
+      "tokens_url_literales": [
+        "https://www.calpers.ca.gov/"
+      ],
+      "evidencia_relacionada": [
+        "usa-E10"
+      ],
+      "limites": "Beneficio definido; apertura general propuesta, no oferta vigente acreditada; saldo 588 no corroborado."
+    },
+    {
+      "nota": 37,
+      "tema": "CalSavers",
+      "cobertura": "contraste_material",
+      "tokens_url_literales": [
+        "https://www.calsavers.com/"
+      ],
+      "evidencia_relacionada": [
+        "usa-E06",
+        "usa-E07",
+        "usa-E08",
+        "usa-E09"
+      ],
+      "limites": "Roth posimpuestos, sin aporte patronal permitido; condiciones y adhesión individual."
+    },
+    {
+      "nota": 38,
+      "tema": "Encuesta de ahorro de hogares",
+      "cobertura": "no_verificada",
+      "tokens_url_literales": [
+        "https://www.nasdaq.com/articles/how-much-money-do-americans-have-their-bank-accounts-2025"
+      ],
+      "evidencia_relacionada": [],
+      "limites": "No se verificó metodología/denominador; no se incorpora como estadística consolidada."
+    },
+    {
+      "nota": 39,
+      "tema": "CalKIDS",
+      "cobertura": "contraste_material",
+      "tokens_url_literales": [
+        "https://calkids.org/"
+      ],
+      "evidencia_relacionada": [
+        "usa-E11",
+        "usa-E12",
+        "usa-E13"
+      ],
+      "limites": "Cohortes, beca y máximo condicionado; no cuenta privada 529."
+    },
+    {
+      "nota": 40,
+      "tema": "ScholarShare 529: tratamiento",
+      "cobertura": "contraste_material",
+      "tokens_url_literales": [
+        "https://www.scholarshare529.com/learn/how-does-a-529-plan-work/"
+      ],
+      "evidencia_relacionada": [
+        "usa-E14"
+      ],
+      "limites": "Exenciones sujetas a usos/requisitos; no se extrapolan sin condiciones."
+    },
+    {
+      "nota": 41,
+      "tema": "ScholarShare: saldos y cuentas",
+      "cobertura": "no_verificada",
+      "tokens_url_literales": [
+        "https://www.scholarshare529.com/"
+      ],
+      "evidencia_relacionada": [
+        "usa-E14",
+        "usa-E15"
+      ],
+      "limites": "Agregados históricos 17.7 mil millones/467000 no corroborados; prospecto leído parcialmente."
+    },
+    {
+      "nota": 42,
+      "tema": "Trump Accounts y aporte federal",
+      "cobertura": "contraste_material",
+      "tokens_url_literales": [
+        "https://www.kiplinger.com/taxes/gop-proposes-maga-savings-accounts."
+      ],
+      "evidencia_relacionada": [
+        "usa-E16",
+        "usa-E17",
+        "usa-E18",
+        "usa-E19"
+      ],
+      "limites": "Cuenta y piloto tienen elegibilidad distinta; cohorte federal 2025–2028 y elección, no todo menor de ocho."
+    },
+    {
+      "nota": 43,
+      "tema": "Retiros de Trump Accounts",
+      "cobertura": "contraste_material",
+      "tokens_url_literales": [
+        "https://www.kiplinger.com/taxes/capital-gains-tax/602224/capital-gains-tax-rates"
+      ],
+      "evidencia_relacionada": [
+        "usa-E16",
+        "usa-E17",
+        "usa-E20"
+      ],
+      "limites": "No rige la tabla 18/25/30 ni tributación general como plusvalías de la nota."
+    },
+    {
+      "nota": 44,
+      "tema": "Cita política del senador Cruz",
+      "cobertura": "no_verificada",
+      "tokens_url_literales": [
+        "https://www.semafor.com/article/05/12/2025/the-new-republican-maga-account-has-a-surprising-architect-ted-cruz"
+      ],
+      "evidencia_relacionada": [],
+      "limites": "No se usa como prueba de derechos aprobados ni de éxito distributivo."
+    },
+    {
+      "nota": 45,
+      "tema": "Child Trust Fund",
+      "cobertura": "contraste_parcial",
+      "tokens_url_literales": [
+        "https://www.noemamag.com/everyone-needs-a-trust-fund/"
+      ],
+      "evidencia_relacionada": [
+        "int-UK01",
+        "int-UK02",
+        "int-UK03",
+        "int-UK04"
+      ],
+      "limites": "Inicio operativo 2005 y cohortes; saldo exacto abril2023 y éxito causal no corroborados."
+    },
+    {
+      "nota": 46,
+      "tema": "Alemania Frühstart-Rente",
+      "cobertura": "contraste_material",
+      "tokens_url_literales": [
+        "https://economictimes.indiatimes.com/magazines/panache/this-european-country-germany-is-planning-for-6-year-olds-to-start-saving-for-retirement-is-this-the-future-of-financial-freedom/articleshow/121464593.cms"
+      ],
+      "evidencia_relacionada": [
+        "int-DE01",
+        "int-DE02",
+        "int-DE03",
+        "int-DE04"
+      ],
+      "limites": "Separar propuesta2025, ley2026, vigencia2027 y cohortes; no exención perpetua ni pago observado."
+    },
+    {
+      "nota": 47,
+      "tema": "Trentino-Alto Adige/Südtirol",
+      "cobertura": "contraste_material",
+      "tokens_url_literales": [
+        "https://italien.news/en/local/news-south-tyrol/additionalpension-for-newborns-region-gives-families-more-time/"
+      ],
+      "evidencia_relacionada": [
+        "int-IT01",
+        "int-IT02"
+      ],
+      "limites": "Jurisdicción regional, requisitos y coaportación; URL secundaria original404, fuente oficial alternativa."
+    }
+  ],
+  "fuentes": [
+    {
+      "id": "eco-S01",
+      "url_consultada_literal": "https://www.digitalistpapers.com/vol2/berggruengardels",
+      "titulo": "Universal Basic Capital: An Idea Whose Time Has Come",
+      "tipo": "ensayo normativo",
+      "fecha_consulta": "2026-12-19",
+      "fecha_publicacion_o_version": null,
+      "estado_reportado": "consultada",
+      "sustento_acotado": "Objeto de auditoría, texto local completo y 47 notas.",
+      "limites": [],
+      "error_reportado": null,
+      "comprobacion_directa_parent": false
+    },
+    {
+      "id": "eco-S02",
+      "url_consultada_literal": "https://www.federalreserve.gov/releases/z1/dataviz/dfa/distribute/table/",
+      "titulo": "Distribution of Household Wealth in the U.S. since 1989",
+      "tipo": "estadística primaria",
+      "fecha_consulta": "2026-12-19",
+      "fecha_publicacion_o_version": null,
+      "estado_reportado": "consultada",
+      "sustento_acotado": "Marco de percentiles de riqueza y actualización 2026-12-18.",
+      "limites": [
+        "Tabla dinámica; no es una instantánea de la publicación de enero de 2024."
+      ],
+      "error_reportado": null,
+      "comprobacion_directa_parent": false
+    },
+    {
+      "id": "eco-S03",
+      "url_consultada_literal": "https://www.federalreserve.gov/releases/z1/dataviz/download/zips/dfa.zip",
+      "titulo": "Distributional Financial Accounts: descarga CSV y definiciones",
+      "tipo": "datos primarios",
+      "fecha_consulta": "2026-12-19",
+      "fecha_publicacion_o_version": null,
+      "estado_reportado": "consultada",
+      "sustento_acotado": "Recalcular concentración de acciones/fondos por riqueza, y distinguir pensiones.",
+      "limites": [],
+      "error_reportado": null,
+      "comprobacion_directa_parent": true
+    },
+    {
+      "id": "eco-S04",
+      "url_consultada_literal": "https://www.federalreserve.gov/releases/z1/dataviz/dfa/announcements/",
+      "titulo": "DFA Announcements",
+      "tipo": "metodología primaria",
+      "fecha_consulta": "2026-12-19",
+      "fecha_publicacion_o_version": null,
+      "estado_reportado": "consultada",
+      "sustento_acotado": "Corrección de 2024-03-22; incorporación SCF 2025 en 2026-12-18; definiciones de activos.",
+      "limites": [
+        "No permite atribuir por separado toda la diferencia 93%/87,13% a una revisión concreta."
+      ],
+      "error_reportado": null,
+      "comprobacion_directa_parent": false
+    },
+    {
+      "id": "eco-S05",
+      "url_consultada_literal": "https://www.axios.com/2024/01/10/wealthy-own-record-share-stock-market",
+      "titulo": "The rich now own a record share of stocks",
+      "tipo": "periodismo secundario",
+      "fecha_consulta": "2026-12-19",
+      "fecha_publicacion_o_version": null,
+      "estado_reportado": "consultada",
+      "sustento_acotado": "Rastrear 93% y corrección editorial del denominador.",
+      "limites": [
+        "URL original de nota 4 devuelve 404; la localización independiente tiene otro token.",
+        "No se recuperó la instantánea primaria DFA de enero de 2024."
+      ],
+      "error_reportado": null,
+      "comprobacion_directa_parent": false
+    },
+    {
+      "id": "eco-S06",
+      "url_consultada_literal": "https://www.epi.org/productivity-pay-gap/",
+      "titulo": "The Productivity–Pay Gap",
+      "tipo": "análisis primario de datos BLS/BEA",
+      "fecha_consulta": "2026-12-19",
+      "fecha_publicacion_o_version": null,
+      "estado_reportado": "consultada",
+      "sustento_acotado": "Poblaciones, remuneración con prestaciones y deflactor común.",
+      "limites": [],
+      "error_reportado": null,
+      "comprobacion_directa_parent": false
+    },
+    {
+      "id": "eco-S07",
+      "url_consultada_literal": "https://raw.githubusercontent.com/Economic/productivity_pay_gap/5c7afb51d2266c1e7429243a2654da32a8afe6da/release/epi_productivity_pay_gap_web_stats.csv",
+      "titulo": "EPI estadísticas web, versión 2025-09-03",
+      "tipo": "datos primarios versionados",
+      "fecha_consulta": "2026-12-19",
+      "fecha_publicacion_o_version": null,
+      "estado_reportado": "consultada",
+      "sustento_acotado": "Verificar exactamente la edición citada por el ensayo.",
+      "limites": [],
+      "error_reportado": null,
+      "comprobacion_directa_parent": true
+    },
+    {
+      "id": "eco-S08",
+      "url_consultada_literal": "https://raw.githubusercontent.com/Economic/productivity_pay_gap/5c7afb51d2266c1e7429243a2654da32a8afe6da/release/epi_productivity_pay_gap.csv",
+      "titulo": "EPI datos completos, versión 2025-09-03",
+      "tipo": "datos primarios versionados",
+      "fecha_consulta": "2026-12-19",
+      "fecha_publicacion_o_version": null,
+      "estado_reportado": "consultada",
+      "sustento_acotado": "Comprobación adicional anual 1979–2024.",
+      "limites": [],
+      "error_reportado": null,
+      "comprobacion_directa_parent": false
+    },
+    {
+      "id": "eco-S09",
+      "url_consultada_literal": "https://raw.githubusercontent.com/Economic/productivity_pay_gap/5c7afb51d2266c1e7429243a2654da32a8afe6da/R/combine.R",
+      "titulo": "EPI combine.R, lectura histórica",
+      "tipo": "metodología primaria",
+      "fecha_consulta": "2026-12-19",
+      "fecha_publicacion_o_version": null,
+      "estado_reportado": "consultada",
+      "sustento_acotado": "Ambas series usan el mismo CPI; remuneración imputada con ratio agregado de prestaciones.",
+      "limites": [],
+      "error_reportado": null,
+      "comprobacion_directa_parent": false
+    },
+    {
+      "id": "eco-S10",
+      "url_consultada_literal": "https://raw.githubusercontent.com/Economic/productivity_pay_gap/5c7afb51d2266c1e7429243a2654da32a8afe6da/R/prices.R",
+      "titulo": "EPI prices.R, lectura histórica",
+      "tipo": "metodología primaria",
+      "fecha_consulta": "2026-12-19",
+      "fecha_publicacion_o_version": null,
+      "estado_reportado": "consultada",
+      "sustento_acotado": "Serie c_cpi_u_extended común en versión histórica.",
+      "limites": [],
+      "error_reportado": null,
+      "comprobacion_directa_parent": false
+    },
+    {
+      "id": "eco-S11",
+      "url_consultada_literal": "https://www.imf.org/-/media/files/publications/sdn/2024/english/sdnea2024001.pdf",
+      "titulo": "Gen-AI: Artificial Intelligence and the Future of Work",
+      "tipo": "nota de investigación primaria con modelos",
+      "fecha_consulta": "2026-12-19",
+      "fecha_publicacion_o_version": null,
+      "estado_reportado": "consultada",
+      "sustento_acotado": "Exposición ocupacional, complementariedad y escenarios distributivos.",
+      "limites": [
+        "Documento de discusión: opiniones de autores, no pronóstico oficial de desempleo ni efecto causal estimado."
+      ],
+      "error_reportado": null,
+      "comprobacion_directa_parent": false
+    },
+    {
+      "id": "eco-S12",
+      "url_consultada_literal": "https://www.imf.org/en/blogs/articles/2024/01/14/ai-will-transform-the-global-economy-lets-make-sure-it-benefits-humanity",
+      "titulo": "AI Will Transform the Global Economy. Let’s Make Sure It Benefits Humanity.",
+      "tipo": "explicación institucional primaria",
+      "fecha_consulta": "2026-12-19",
+      "fecha_publicacion_o_version": null,
+      "estado_reportado": "consultada",
+      "sustento_acotado": "Interpretación del 60%, autoría Georgieva.",
+      "limites": [],
+      "error_reportado": null,
+      "comprobacion_directa_parent": false
+    },
+    {
+      "id": "eco-S13",
+      "url_consultada_literal": "https://researchdatabase.minneapolisfed.org/concern/publications/ft848q758",
+      "titulo": "Income and Wealth Inequality in America, 1949-2016",
+      "tipo": "repositorio primario y ficha de investigación",
+      "fecha_consulta": "2026-12-19",
+      "fecha_publicacion_o_version": null,
+      "estado_reportado": "consultada",
+      "sustento_acotado": "Carteras, precios de activos, metadatos JPE 128(9).",
+      "limites": [
+        "DOI editorial respondió 403; evidencia consultada en repositorio Fed, no reestimación de microdatos."
+      ],
+      "error_reportado": null,
+      "comprobacion_directa_parent": false
+    },
+    {
+      "id": "eco-S14",
+      "url_consultada_literal": "https://www.newyorkfed.org/research/staff_reports/sr1072",
+      "titulo": "Capital Management and Wealth Inequality",
+      "tipo": "modelo teórico primario",
+      "fecha_consulta": "2026-12-19",
+      "fecha_publicacion_o_version": null,
+      "estado_reportado": "consultada",
+      "sustento_acotado": "Mecanismo de economías de escala en gestión patrimonial.",
+      "limites": [],
+      "error_reportado": null,
+      "comprobacion_directa_parent": true
+    },
+    {
+      "id": "eco-S15",
+      "url_consultada_literal": "https://www.newyorkfed.org/medialibrary/media/research/staff_reports/sr1072.pdf",
+      "titulo": "Capital Management and Wealth Inequality, PDF oficial",
+      "tipo": "documento primario",
+      "fecha_consulta": "2026-12-19",
+      "fecha_publicacion_o_version": null,
+      "estado_reportado": "consultada",
+      "sustento_acotado": "Identificar que el propio PDF imprime el DOI discordante.",
+      "limites": [],
+      "error_reportado": null,
+      "comprobacion_directa_parent": false
+    },
+    {
+      "id": "eco-S16",
+      "url_consultada_literal": "https://api.crossref.org/works/10.59576/sr.1072",
+      "titulo": "Crossref: Capital Management and Wealth Inequality",
+      "tipo": "registro bibliográfico",
+      "fecha_consulta": "2026-12-19",
+      "fecha_publicacion_o_version": null,
+      "estado_reportado": "consultada",
+      "sustento_acotado": "Confirmar DOI del trabajo Best/Dogra.",
+      "limites": [],
+      "error_reportado": null,
+      "comprobacion_directa_parent": false
+    },
+    {
+      "id": "eco-S17",
+      "url_consultada_literal": "https://api.crossref.org/works/10.59576/sr.1073",
+      "titulo": "Crossref: Runs and Flights to Safety: Are Stablecoins the New Money Market Funds?",
+      "tipo": "registro bibliográfico",
+      "fecha_consulta": "2026-12-19",
+      "fecha_publicacion_o_version": null,
+      "estado_reportado": "consultada",
+      "sustento_acotado": "Mostrar que el DOI original pertenece a otro trabajo; no se investigó ese trabajo.",
+      "limites": [],
+      "error_reportado": null,
+      "comprobacion_directa_parent": false
+    },
+    {
+      "id": "eco-S18",
+      "url_consultada_literal": "http://piketty.pse.ens.fr/files/Piketty2015JEP.pdf",
+      "titulo": "Putting Distribution Back at the Center of Economics: Reflections on Capital in the Twenty-First Century",
+      "tipo": "artículo primario de aclaración teórica",
+      "fecha_consulta": "2026-12-19",
+      "fecha_publicacion_o_version": null,
+      "estado_reportado": "consultada",
+      "sustento_acotado": "r>g no equivale a aumento inevitable de desigualdad.",
+      "limites": [],
+      "error_reportado": null,
+      "comprobacion_directa_parent": false
+    },
+    {
+      "id": "eco-S19",
+      "url_consultada_literal": "https://www.aeaweb.org/articles?id=10.1257/pol.20190299",
+      "titulo": "The Labor Market Impacts of Universal and Permanent Cash Transfers: Evidence from the Alaska Permanent Fund",
+      "tipo": "investigación empírica cuasiexperimental",
+      "fecha_consulta": "2026-12-19",
+      "fecha_publicacion_o_version": null,
+      "estado_reportado": "consultada",
+      "sustento_acotado": "UBI y fondo público pueden coexistir; límites de inferencias sobre empleo.",
+      "limites": [
+        "Control sintético, no ensayo aleatorizado. No extrapolar a UBI de subsistencia ni a economías sin rentas petroleras.",
+        "Se consultó ficha y resumen, no paquete de replicación."
+      ],
+      "error_reportado": null,
+      "comprobacion_directa_parent": false
+    },
+    {
+      "id": "eco-S20",
+      "url_consultada_literal": "https://nickmvincent.com/static/Data-Dividend_final.pdf",
+      "titulo": "A Data Dividend that Works: Steps Toward Building an Equitable Data Economy",
+      "tipo": "propuesta de política primaria distinta",
+      "fecha_consulta": "2026-12-19",
+      "fecha_publicacion_o_version": null,
+      "estado_reportado": "consultada",
+      "sustento_acotado": "Corroborar existencia de diseños de dividendo de datos, NO la cifra 434 millones.",
+      "limites": [
+        "No identificado como memorando Blue Sky 2022; no usar como sustituto.",
+        "No se confirmó fecha de esta copia ni se leyó completa."
+      ],
+      "error_reportado": null,
+      "comprobacion_directa_parent": false
+    },
+    {
+      "id": "eco-S21",
+      "url_consultada_literal": "https://www.datadividends.org/",
+      "titulo": "The Data Dividends Initiative",
+      "tipo": "sitio primario de grupo de trabajo",
+      "fecha_consulta": "2026-12-19",
+      "fecha_publicacion_o_version": null,
+      "estado_reportado": "consultada",
+      "sustento_acotado": "Contexto público de la propuesta alternativa, no validación recaudatoria.",
+      "limites": [],
+      "error_reportado": null,
+      "comprobacion_directa_parent": false
+    },
+    {
+      "id": "eco-S22",
+      "url_consultada_literal": "https://www.irs.gov/trumpaccounts",
+      "titulo": "Trump Accounts",
+      "tipo": "guía oficial primaria",
+      "fecha_consulta": "2026-12-19",
+      "fecha_publicacion_o_version": null,
+      "estado_reportado": "consultada",
+      "sustento_acotado": "Distinguir apertura de cuentas y elegibilidad del aporte de USD 1.000.",
+      "limites": [],
+      "error_reportado": null,
+      "comprobacion_directa_parent": false
+    },
+    {
+      "id": "eco-S23",
+      "url_consultada_literal": "https://www.irs.gov/instructions/i4547",
+      "titulo": "Instructions for Form 4547 (12/2025)",
+      "tipo": "instrucciones fiscales primarias",
+      "fecha_consulta": "2026-12-19",
+      "fecha_publicacion_o_version": null,
+      "estado_reportado": "consultada",
+      "sustento_acotado": "IRA tradicional; período de crecimiento y reglas de retiro posteriores.",
+      "limites": [
+        "No sustituye análisis jurídico individual."
+      ],
+      "error_reportado": null,
+      "comprobacion_directa_parent": false
+    },
+    {
+      "id": "eco-S24",
+      "url_consultada_literal": "https://www.regjeringen.no/en/topics/the-economy/the-government-pension-fund/id1441/",
+      "titulo": "The Government Pension Fund",
+      "tipo": "descripción oficial primaria",
+      "fecha_consulta": "2026-12-19",
+      "fecha_publicacion_o_version": null,
+      "estado_reportado": "consultada",
+      "sustento_acotado": "Propósito intergeneracional; no confundir fondo estatal con cuenta individual.",
+      "limites": [],
+      "error_reportado": null,
+      "comprobacion_directa_parent": false
+    },
+    {
+      "id": "eco-S25",
+      "url_consultada_literal": "https://regjeringen.no/en/documents/meld.-st.-1-2025-2026/id3126584?ch=3",
+      "titulo": "Meld. St. 1 (2025-2026), capítulo 3",
+      "tipo": "documento presupuestario primario",
+      "fecha_consulta": "2026-12-19",
+      "fecha_publicacion_o_version": null,
+      "estado_reportado": "localizada y consultada en resultado de búsqueda; lectura completa no realizada",
+      "sustento_acotado": "Canal presupuestario y guía fiscal noruega de retorno real esperado del 3%.",
+      "limites": [
+        "El 3% es supuesto/regla fiscal, no rentabilidad garantizada."
+      ],
+      "error_reportado": null,
+      "comprobacion_directa_parent": false
+    },
+    {
+      "id": "eco-S26",
+      "url_consultada_literal": "https://noemamag.com/wp-json/wp/v2/wpm-article/6782",
+      "titulo": "Noēma: metadatos Share The Wealth As We Recover Health",
+      "tipo": "metadatos editoriales primarios",
+      "fecha_consulta": "2026-12-19",
+      "fecha_publicacion_o_version": null,
+      "estado_reportado": "consultada",
+      "sustento_acotado": "Verificar título y fecha de nota 19.",
+      "limites": [],
+      "error_reportado": null,
+      "comprobacion_directa_parent": false
+    },
+    {
+      "id": "eco-S27",
+      "url_consultada_literal": "https://www.axios.com/2025/05/28/ai-jobs-white-collar-unemployment-anthropic",
+      "titulo": "Behind the Curtain: A White-Collar Bloodbath",
+      "tipo": "entrevista periodística",
+      "fecha_consulta": "2026-12-19",
+      "fecha_publicacion_o_version": null,
+      "estado_reportado": "consultada",
+      "sustento_acotado": "Auditar el año y el carácter especulativo de la advertencia Amodei.",
+      "limites": [
+        "Opinión prospectiva de ejecutivo; no estimación causal validada."
+      ],
+      "error_reportado": null,
+      "comprobacion_directa_parent": false
+    },
+    {
+      "id": "usa-E00",
+      "url_consultada_literal": "https://www.digitalistpapers.com/vol2/berggruengardels",
+      "titulo": "Universal Basic Capital: An Idea Whose Time Has Come",
+      "tipo": "fuente primaria del argumento",
+      "fecha_consulta": "2026-12-19",
+      "fecha_publicacion_o_version": "2025-12-11",
+      "estado_reportado": "ver alcance y limites",
+      "sustento_acotado": [
+        "Afirmaciones contrastadas en secciones IV, extensión de fondos públicos, CalSavers, CalKIDS, Trump Accounts y nota 43.",
+        "Lectura íntegra de copia local de 264 líneas; HTML live confirma datePublished 2025-12-11T01:13:00-0500."
+      ],
+      "limites": [
+        "Ensayo de propuesta de política, no norma. No se observó licencia abierta.",
+        "Matty Smith aparece en byline editorial; autores Nicolas Berggruen y Nathan Gardels según contexto y encabezado del ensayo.",
+        "Metadato dateModified observado: 2025-12-07T22:23:32-0500, anterior a datePublished; se conserva como dato del sitio, no se normaliza."
+      ],
+      "error_reportado": null,
+      "comprobacion_directa_parent": false
+    },
+    {
+      "id": "usa-E01",
+      "url_consultada_literal": "https://www.frtib.gov/pdf/reading-room/congress/annual/TSP-Annual-Report_2024.pdf",
+      "titulo": "Annual Report of the Thrift Savings Plan Required by §105 of the TSP Enhancement Act of 2009",
+      "tipo": "fuente oficial primaria",
+      "fecha_consulta": "2026-12-19",
+      "fecha_publicacion_o_version": "2025-06-30",
+      "estado_reportado": "ver alcance y limites",
+      "sustento_acotado": [
+        "Plan para empleados civiles federales y servicios uniformados.",
+        "Descripción de fondos y alcance del análisis de participantes FERS activos."
+      ],
+      "limites": [
+        "Datos de 2024, no estadística corriente de diciembre de 2026.",
+        "No se corroboró el saldo medio USD 190.515 en el texto consultado."
+      ],
+      "error_reportado": null,
+      "comprobacion_directa_parent": false
+    },
+    {
+      "id": "usa-E02",
+      "url_consultada_literal": "https://www.gpo.gov/who-we-are/careers/employee-benefits/benefits-new-employees/thrift-savings-plan",
+      "titulo": "Benefits - New Employees - Thrift Savings Plan",
+      "tipo": "fuente oficial primaria",
+      "fecha_consulta": "2026-12-19",
+      "fecha_publicacion_o_version": null,
+      "estado_reportado": "ver alcance y limites",
+      "sustento_acotado": [
+        "Automatic agency contribution FERS: 1% de gross basic pay incluso sin aporte del trabajador.",
+        "Match de los primeros 3% a la par y los siguientes 2% a la mitad; CSRS no recibe esos aportes."
+      ],
+      "limites": [
+        "Página de prestaciones para empleados GPO; no trata todas las situaciones de servicios uniformados.",
+        "Contiene referencias antiguas en otros apartados; no se usa para límites tributarios actuales."
+      ],
+      "error_reportado": null,
+      "comprobacion_directa_parent": false
+    },
+    {
+      "id": "usa-E03",
+      "url_consultada_literal": "https://www.congress.gov/bill/119th-congress/senate-bill/1526",
+      "titulo": "S.1526 - Retirement Savings for Americans Act of 2025",
+      "tipo": "registro legislativo oficial",
+      "fecha_consulta": "2026-12-19",
+      "fecha_publicacion_o_version": "2025-04-30",
+      "estado_reportado": "ver alcance y limites",
+      "sustento_acotado": [
+        "Estado observado: Introduced.",
+        "Última actuación mostrada: 2025-04-30, Read twice and referred to the Committee on Finance."
+      ],
+      "limites": [
+        "Estado de este proyecto concreto; no es certificación exhaustiva de todos los vehículos legislativos."
+      ],
+      "error_reportado": null,
+      "comprobacion_directa_parent": true
+    },
+    {
+      "id": "usa-E04",
+      "url_consultada_literal": "https://www.hickenlooper.senate.gov/press_releases/hickenlooper-tillis-smucker-sewell-reintroduce-bipartisan-bill-to-help-americans-save-for-retirement/",
+      "titulo": "Hickenlooper, Tillis, Smucker, Sewell Reintroduce Bipartisan Bill to Help Americans Save for Retirement",
+      "tipo": "comunicado oficial del patrocinador",
+      "fecha_consulta": "2026-12-19",
+      "fecha_publicacion_o_version": "2025-05-01",
+      "estado_reportado": "ver alcance y limites",
+      "sustento_acotado": [
+        "Programa nuevo inspirado en TSP, adhesión por defecto de 3%, trabajadores sin plan e independientes elegibles.",
+        "Aporte propuesto de 1% automático y hasta 4% de match para trabajadores de ingresos bajos/moderados."
+      ],
+      "limites": [
+        "Comunicado del patrocinador: explica propuesta, no acredita ley vigente.",
+        "Para la base exacta del porcentaje se contrasta con texto legislativo E05."
+      ],
+      "error_reportado": null,
+      "comprobacion_directa_parent": false
+    },
+    {
+      "id": "usa-E05",
+      "url_consultada_literal": "https://www.govinfo.gov/content/pkg/BILLS-119s1526is/html/BILLS-119s1526is.htm",
+      "titulo": "S.1526, introduced text — Retirement Savings for Americans Act of 2025",
+      "tipo": "texto legislativo oficial",
+      "fecha_consulta": "2026-12-19",
+      "fecha_publicacion_o_version": "2025-04-30",
+      "estado_reportado": "ver alcance y limites",
+      "sustento_acotado": [
+        "American Worker Retirement Fund separado.",
+        "Sección 104: autoaportación 3% de compensation.",
+        "Sección 301, §25F(a): 1 percent of eligible individual gross income; match con límites y phaseout."
+      ],
+      "limites": [
+        "Texto introducido, no promulgado.",
+        "HTML íntegro recuperado y secciones pertinentes leídas; no se aplicó la fórmula a contribuyentes reales."
+      ],
+      "error_reportado": null,
+      "comprobacion_directa_parent": false
+    },
+    {
+      "id": "usa-E06",
+      "url_consultada_literal": "https://www.treasurer.ca.gov/calsavers",
+      "titulo": "CalSavers Retirement Savings Board — About CalSavers",
+      "tipo": "fuente oficial primaria",
+      "fecha_consulta": "2026-12-19",
+      "fecha_publicacion_o_version": null,
+      "estado_reportado": "ver alcance y limites",
+      "sustento_acotado": [
+        "Legislación de 2016, administración privada bajo consejo público.",
+        "Encabezado operativo informa mandato de uno o más empleados desde 2026-01-01."
+      ],
+      "limites": [
+        "La página conserva también un párrafo inferior referido a cinco empleados; no se lo usa como umbral vigente ni se oculta la heterogeneidad editorial."
+      ],
+      "error_reportado": null,
+      "comprobacion_directa_parent": false
+    },
+    {
+      "id": "usa-E07",
+      "url_consultada_literal": "https://saver.calsavers.com/home/savers/program-details.html",
+      "titulo": "Saver Program Details",
+      "tipo": "fuente oficial primaria",
+      "fecha_consulta": "2026-12-19",
+      "fecha_publicacion_o_version": null,
+      "estado_reportado": "ver alcance y limites",
+      "sustento_acotado": [
+        "Roth IRA post tax; requisitos de edad 18, SSN/ITIN e ingresos.",
+        "Adhesión por empleador o individual; 5% predeterminado y aumento anual hasta 8%, salvo elección.",
+        "Acceso de autónomos o empleados de empleadores no facilitadores."
+      ],
+      "limites": [
+        "Página operativa modificable.",
+        "No equivale a aprobación individual de elegibilidad Roth ni a garantía de rendimiento."
+      ],
+      "error_reportado": null,
+      "comprobacion_directa_parent": false
+    },
+    {
+      "id": "usa-E08",
+      "url_consultada_literal": "https://www.calsavers.com/home/frequently-asked-questions.html",
+      "titulo": "Frequently Asked Questions — CalSavers",
+      "tipo": "fuente oficial primaria",
+      "fecha_consulta": "2026-12-19",
+      "fecha_publicacion_o_version": null,
+      "estado_reportado": "ver alcance y limites",
+      "sustento_acotado": [
+        "No se permite contribución patronal ni matching; el empleador remite aportes del trabajador.",
+        "Puede haber incorporación individual de gig workers, autónomos y empleados de empleadores no participantes."
+      ],
+      "limites": [
+        "Extracción de 50.000 caracteres: se leyeron los apartados pertinentes disponibles, no todo el FAQ.",
+        "Los requisitos legales y tributarios siguen aplicando."
+      ],
+      "error_reportado": null,
+      "comprobacion_directa_parent": false
+    },
+    {
+      "id": "usa-E09",
+      "url_consultada_literal": "https://www.irs.gov/taxtopics/tc309",
+      "titulo": "Topic no. 309 — Roth IRAs",
+      "tipo": "fuente oficial primaria",
+      "fecha_consulta": "2026-12-19",
+      "fecha_publicacion_o_version": null,
+      "estado_reportado": "ver alcance y limites",
+      "sustento_acotado": [
+        "Aportes Roth no deducibles.",
+        "Distribuciones calificadas no incluidas en ingreso.",
+        "Requiere compensación gravable y límites de modified adjusted gross income."
+      ],
+      "limites": [
+        "Resumen tributario general; no valoración personalizada ni cálculo de excepciones."
+      ],
+      "error_reportado": null,
+      "comprobacion_directa_parent": false
+    },
+    {
+      "id": "usa-E10",
+      "url_consultada_literal": "https://www.calpers.ca.gov/documents/new-member-public-agency-guide/download",
+      "titulo": "Welcome to CalPERS: A Benefits Guide for Public Agency Members (PUB 5)",
+      "tipo": "fuente oficial primaria",
+      "fecha_consulta": "2026-12-19",
+      "fecha_publicacion_o_version": "2026-02",
+      "estado_reportado": "ver alcance y limites",
+      "sustento_acotado": [
+        "Pensión de beneficio definido frente a aportación definida.",
+        "Membresía vinculada a empleo público cubierto.",
+        "Aportes de miembros, empleadores e ingresos de inversión."
+      ],
+      "limites": [
+        "Guía general sujeta a PERL y leyes aplicables; no sustituye ley.",
+        "No acredita por sí sola inexistencia de todo proyecto de apertura pública."
+      ],
+      "error_reportado": null,
+      "comprobacion_directa_parent": false
+    },
+    {
+      "id": "usa-E11",
+      "url_consultada_literal": "https://calkids.org/",
+      "titulo": "CalKIDS — What you need to know",
+      "tipo": "fuente oficial primaria",
+      "fecha_consulta": "2026-12-19",
+      "fecha_publicacion_o_version": null,
+      "estado_reportado": "ver alcance y limites",
+      "sustento_acotado": [
+        "Niños nacidos en California desde 2022-07-01; depósitos 25/100 y bonos 25/50 según cohorte/acciones.",
+        "Cohortes escolares inicial 1–12 en 2021–2022 y primer grado desde 2022–2023.",
+        "USD 500 base por bajos ingresos o English Learner; suplementos foster/homeless hasta USD 1.500.",
+        "No admite aportes privados directos; ScholarShare es cuenta separada."
+      ],
+      "limites": [
+        "Descripción operativa vigente al consultar, no archivo histórico de diciembre de 2025.",
+        "Sitio usa formulaciones abreviadas en otras líneas; se retiene el criterio específico de nacimiento en California."
+      ],
+      "error_reportado": null,
+      "comprobacion_directa_parent": false
+    },
+    {
+      "id": "usa-E12",
+      "url_consultada_literal": "https://calkids.org/need-help/",
+      "titulo": "CalKIDS — FAQs / Need Help",
+      "tipo": "fuente oficial primaria",
+      "fecha_consulta": "2026-12-19",
+      "fecha_publicacion_o_version": null,
+      "estado_reportado": "ver alcance y limites",
+      "sustento_acotado": [
+        "Depósitos iniciales por cohortes de nacimiento.",
+        "Bonos adicionales y USD 1.500 como máximo condicionado, no monto base.",
+        "Advierte que financiación/montos pueden cambiar."
+      ],
+      "limites": [
+        "Resumen operativo sin fecha visible; no garantiza fondos futuros."
+      ],
+      "error_reportado": null,
+      "comprobacion_directa_parent": false
+    },
+    {
+      "id": "usa-E13",
+      "url_consultada_literal": "https://calkids.org/wp-content/uploads/2023/08/CalKIDS-Program-Information-Guide-8.1.23.pdf",
+      "titulo": "CalKIDS Program Information Guide",
+      "tipo": "fuente oficial primaria",
+      "fecha_consulta": "2026-12-19",
+      "fecha_publicacion_o_version": "2023-08-01",
+      "estado_reportado": "ver alcance y limites",
+      "sustento_acotado": [
+        "Cuenta CalKIDS separada del ahorro familiar ScholarShare 529.",
+        "Distribución desde edad 17 con matrícula elegible, residencia previa y pago a institución.",
+        "Fondos no usados antes de 26 sujetos a pérdida y posibilidad de apelación.",
+        "Posibles consecuencias fiscales en ciertos usos, reintegros o alojamiento; cheques como beca, no retiro individual 529."
+      ],
+      "limites": [
+        "Guía histórica enlazada por sitio operativo; reglas de trámite deben revalidarse antes de una aplicación actual.",
+        "No se usa para negar cambios posteriores, incluido alcance escolar vigente."
+      ],
+      "error_reportado": null,
+      "comprobacion_directa_parent": false
+    },
+    {
+      "id": "usa-E14",
+      "url_consultada_literal": "https://www.scholarshare529.com/learn/how-does-a-529-plan-work/",
+      "titulo": "How Our 529 Plan Works",
+      "tipo": "fuente oficial primaria",
+      "fecha_consulta": "2026-12-19",
+      "fecha_publicacion_o_version": null,
+      "estado_reportado": "ver alcance y limites",
+      "sustento_acotado": [
+        "Cuenta de ahorro 529; titular, beneficiario y aportantes son roles distintos.",
+        "Aportes no deducibles a nivel federal; crecimiento con diferimiento y retiros calificados con ventajas fiscales.",
+        "Advertencias expresas sobre diferencias federal/California para usos K–12 y otros."
+      ],
+      "limites": [
+        "Página operativa actual, no foto de junio de 2025.",
+        "No se corroboran agregados históricos de USD 17.700 millones / 467.000 cuentas."
+      ],
+      "error_reportado": null,
+      "comprobacion_directa_parent": false
+    },
+    {
+      "id": "usa-E15",
+      "url_consultada_literal": "https://scholarshare529.com/documents/ca_plan_description.pdf",
+      "titulo": "ScholarShare College Savings Plan — Plan Description and Participation Agreement",
+      "tipo": "documentación oficial del plan",
+      "fecha_consulta": "2026-12-19",
+      "fecha_publicacion_o_version": "2025-05-16; suplemento observado 2026-07-24",
+      "estado_reportado": "ver alcance y limites",
+      "sustento_acotado": [
+        "Identificación de versión del prospecto y suplementos."
+      ],
+      "limites": [
+        "Solo extracción parcial de 50.000 caracteres; no se atribuyen a este documento cláusulas tributarias no leídas."
+      ],
+      "error_reportado": null,
+      "comprobacion_directa_parent": false
+    },
+    {
+      "id": "usa-E16",
+      "url_consultada_literal": "https://www.govinfo.gov/content/pkg/PLAW-119publ21/html/PLAW-119publ21.htm",
+      "titulo": "Public Law 119-21, section 70204 — Trump Accounts and Contribution Pilot Program",
+      "tipo": "ley federal promulgada",
+      "fecha_consulta": "2026-12-19",
+      "fecha_publicacion_o_version": "2025-07-04",
+      "estado_reportado": "ver alcance y limites",
+      "sustento_acotado": [
+        "§530A: elegibilidad de cuenta, periodo de crecimiento, aportes, excepciones de retiro, inversiones y reglas IRA.",
+        "§6434: USD 1.000 para qualifying child, nacimientos 2025–2028, ciudadanía, elección no duplicada y SSN.",
+        "§128: aportes patronales con exclusión limitada a USD 2.500 por empleado.",
+        "Fecha de contribución no anterior a doce meses tras promulgación; efectos tributarios posteriores a 2025-12-31.",
+        "La contribución del piloto no se define como préstamo retornable a la familia."
+      ],
+      "limites": [
+        "Texto promulgado original: para implementación administrativa posterior se consulta E21 y páginas IRS actuales.",
+        "Extracción web inicial truncó antes de la sección; se recuperó HTML completo por HTTPS directo y se leyó íntegra la sección 70204."
+      ],
+      "error_reportado": null,
+      "comprobacion_directa_parent": false
+    },
+    {
+      "id": "usa-E17",
+      "url_consultada_literal": "https://www.irs.gov/instructions/i4547",
+      "titulo": "Instructions for Form 4547 (12/2025) — Trump Account Election(s)",
+      "tipo": "fuente oficial primaria",
+      "fecha_consulta": "2026-12-19",
+      "fecha_publicacion_o_version": "2025-12",
+      "estado_reportado": "ver alcance y limites",
+      "sustento_acotado": [
+        "Diferencia cuenta/piloto, SSN válido, qualifying child y elección.",
+        "Contribuciones desde 2026-07-04, límite 5.000, tratamiento de base y aportes patronales.",
+        "Retiros desde 1 de enero del año de 18; después aplican generalmente reglas de IRA tradicional."
+      ],
+      "limites": [
+        "Instrucciones iniciales: el proceso de apertura debe cotejarse con autoinscripción implementada en octubre de 2026.",
+        "No determinan la elegibilidad de una familia real."
+      ],
+      "error_reportado": null,
+      "comprobacion_directa_parent": false
+    },
+    {
+      "id": "usa-E18",
+      "url_consultada_literal": "https://www.irs.gov/trumpaccounts",
+      "titulo": "Trump Accounts — Internal Revenue Service",
+      "tipo": "fuente oficial primaria",
+      "fecha_consulta": "2026-12-19",
+      "fecha_publicacion_o_version": null,
+      "estado_reportado": "ver alcance y limites",
+      "sustento_acotado": [
+        "Cuenta para menores elegibles con SSN; piloto federal solo ciudadanía y nacimientos 2025-01-01 a 2028-12-31.",
+        "Autoinscripción desde 2026-10-01; reclamar cuenta y elegir piloto siguen siendo acciones distintas."
+      ],
+      "limites": [
+        "Página viva sin fecha editorial visible en extracción; refleja estado observado 2026-12-19.",
+        "Acredita explicación operativa, no depósitos individuales."
+      ],
+      "error_reportado": null,
+      "comprobacion_directa_parent": true
+    },
+    {
+      "id": "usa-E19",
+      "url_consultada_literal": "https://www.irs.gov/faqs/trump-accounts-frequently-asked-questions",
+      "titulo": "Trump Accounts — Frequently Asked Questions",
+      "tipo": "fuente oficial primaria",
+      "fecha_consulta": "2026-12-19",
+      "fecha_publicacion_o_version": null,
+      "estado_reportado": "ver alcance y limites",
+      "sustento_acotado": [
+        "Confirma autoinscripción desde 2026-10-01, necesidad de reclamar/activar y elección específica de semilla.",
+        "USD 1.000 para cohorte de ciudadanía/nacimiento indicada, aunque la cuenta ya exista."
+      ],
+      "limites": [
+        "FAQ operativo, no ley ni demostración de ejecución de cada cuenta."
+      ],
+      "error_reportado": null,
+      "comprobacion_directa_parent": true
+    },
+    {
+      "id": "usa-E20",
+      "url_consultada_literal": "https://www.congress.gov/crs-product/R48910",
+      "titulo": "Trump Accounts: Overview and Policy Considerations",
+      "tipo": "análisis legislativo oficial secundario",
+      "fecha_consulta": "2026-12-19",
+      "fecha_publicacion_o_version": "2026-06-15",
+      "estado_reportado": "ver alcance y limites",
+      "sustento_acotado": [
+        "Síntesis de IRA tradicional con reglas especiales de crecimiento.",
+        "Aportes ordinarios, piloto, aportes patronales y fiscalidad posterior a crecimiento.",
+        "Contraste con otras cuentas y límites del alcance distributivo."
+      ],
+      "limites": [
+        "Análisis CRS previo a autoinscripción de octubre de 2026.",
+        "Extracción de 50.000 caracteres; se usan solo apartados sustantivos efectivamente leídos."
+      ],
+      "error_reportado": null,
+      "comprobacion_directa_parent": false
+    },
+    {
+      "id": "usa-E21",
+      "url_consultada_literal": "https://federalregister.gov/documents/2026/09/30/2026-20026/trump-accounts",
+      "titulo": "Trump Accounts — Temporary regulations",
+      "tipo": "reglamento temporal oficial",
+      "fecha_consulta": "2026-12-19",
+      "fecha_publicacion_o_version": "2026-09-30",
+      "estado_reportado": "ver alcance y limites",
+      "sustento_acotado": [
+        "Reglamento temporal vigente desde 2026-09-30.",
+        "Implementa auto accounts mediante elección del Secretario alrededor de 2026-10-01 y periódicamente después.",
+        "Distingue cuenta inicial automática y cuenta reclamada."
+      ],
+      "limites": [
+        "Extracción parcial; se utilizan encabezado, autoridad y explicación de autoinscripción leídos.",
+        "No se confunde con propuesta de reglamento de título semejante."
+      ],
+      "error_reportado": null,
+      "comprobacion_directa_parent": false
+    },
+    {
+      "id": "usa-E22",
+      "url_consultada_literal": "https://home.treasury.gov/news/press-releases/sb0642",
+      "titulo": "Treasury Announces the Completion of Automatic Enrollment Today for Trump Accounts",
+      "tipo": "comunicado oficial Treasury",
+      "fecha_consulta": "2026-12-19",
+      "fecha_publicacion_o_version": "2026-10-01",
+      "estado_reportado": "ver alcance y limites",
+      "sustento_acotado": [
+        "Anuncia autoinscripción completada; se requiere reclamar cuenta para administrarla.",
+        "Distingue población con cuenta y beneficiarios de la semilla elegible."
+      ],
+      "limites": [
+        "Comunicado de ejecución administrativa, no auditoría de depósitos.",
+        "La fecha se verificó en HTML: time datetime=2026-10-01T15:30:00Z."
+      ],
+      "error_reportado": null,
+      "comprobacion_directa_parent": false
+    },
+    {
+      "id": "usa-E23",
+      "url_consultada_literal": "https://www.irs.gov/irb/2025-52_IRB",
+      "titulo": "Internal Revenue Bulletin 2025-52 — Notice 2025-68",
+      "tipo": "fuente oficial primaria",
+      "fecha_consulta": "2026-12-19",
+      "fecha_publicacion_o_version": "2025-12-22",
+      "estado_reportado": "ver alcance y limites",
+      "sustento_acotado": [
+        "Identifica orientación inicial sobre §530A; antecedente posterior al ensayo."
+      ],
+      "limites": [
+        "Extracción head/tail truncada; no se usa en lugar de la sección legal completa ni de E17–E19.",
+        "La fecha de emisión del Notice no se infiere automáticamente de la fecha del boletín."
+      ],
+      "error_reportado": null,
+      "comprobacion_directa_parent": false
+    },
+    {
+      "id": "usa-E24",
+      "url_consultada_literal": "https://uscode.house.gov/view.xhtml?req=granuleid:USC-prelim-title26-section6434&num=0&edition=prelim",
+      "titulo": "Intento de consulta US Code preliminar — §6434",
+      "tipo": "registro de error de recuperación",
+      "fecha_consulta": "2026-12-19",
+      "fecha_publicacion_o_version": null,
+      "estado_reportado": "ver alcance y limites",
+      "sustento_acotado": [],
+      "limites": [
+        "HTTP 404 recibido; no fuente sustantiva.",
+        "No se modifica el token para simular éxito; alternativa explícita E16."
+      ],
+      "error_reportado": "HTTP 404 from origin: The page does not exist at this URL. Check that the URL is correct.",
+      "comprobacion_directa_parent": false
+    },
+    {
+      "id": "int-UBC01",
+      "url_consultada_literal": "https://www.digitalistpapers.com/vol2/berggruengardels",
+      "titulo": "Universal Basic Capital: An Idea Whose Time Has Come",
+      "tipo": "ensayo_objeto_de_contraste",
+      "fecha_consulta": "2026-12-19",
+      "fecha_publicacion_o_version": "2025-12-11",
+      "estado_reportado": "leido_completo",
+      "sustento_acotado": [
+        "Se contrastaron ocho ejemplos internacionales y sus referencias sin alterar tokens."
+      ],
+      "limites": "Fecha y autores corroborados por metadatos aportados por el contexto; Matty Smith aparece como operador editorial, no se reasigna autoría; no licencia abierta observada en el contexto, sin nueva revisión jurídica completa.",
+      "error_reportado": null,
+      "comprobacion_directa_parent": false
+    },
+    {
+      "id": "int-NO01",
+      "url_consultada_literal": "https://www.regjeringen.no/en/topics/the-economy/the-government-pension-fund/id1441/",
+      "titulo": "The Government Pension Fund",
+      "tipo": "fuente_primaria_oficial",
+      "fecha_consulta": "2026-12-19",
+      "fecha_publicacion_o_version": null,
+      "estado_reportado": "contenido_recuperado",
+      "sustento_acotado": [
+        "Ahorro estatal y gestión de ingresos petroleros para generaciones presentes y futuras."
+      ],
+      "limites": "Página general sin fecha editorial visible.",
+      "error_reportado": null,
+      "comprobacion_directa_parent": true
+    },
+    {
+      "id": "int-AK01",
+      "url_consultada_literal": "https://pfd.alaska.gov/",
+      "titulo": "Alaska Department of Revenue - Permanent Fund Dividend",
+      "tipo": "fuente_primaria_oficial",
+      "fecha_consulta": "2026-12-19",
+      "fecha_publicacion_o_version": "2026-09-21",
+      "estado_reportado": "contenido_recuperado",
+      "sustento_acotado": [
+        "USD 1.200 de pago total anunciado; incluye USD 200 de alivio energético."
+      ],
+      "limites": "Portal dinámico; anuncio no equivale a verificación individual de pagos.",
+      "error_reportado": null,
+      "comprobacion_directa_parent": false
+    },
+    {
+      "id": "int-AK02",
+      "url_consultada_literal": "https://pfd.alaska.gov/eligibility/eligibility-requirements",
+      "titulo": "Permanent Fund Dividend - Eligibility Requirements",
+      "tipo": "fuente_primaria_oficial",
+      "fecha_consulta": "2026-12-19",
+      "fecha_publicacion_o_version": null,
+      "estado_reportado": "contenido_recuperado",
+      "sustento_acotado": [
+        "Residencia anual, intención de permanencia, presencia física, ausencias y exclusiones penales."
+      ],
+      "limites": "No se revisaron expedientes ni todas las reglas de casos especiales.",
+      "error_reportado": null,
+      "comprobacion_directa_parent": false
+    },
+    {
+      "id": "int-AU01",
+      "url_consultada_literal": "https://www.apra.gov.au/news-and-publications/apra-releases-superannuation-statistics-june-2025",
+      "titulo": "APRA releases superannuation statistics for June 2025",
+      "tipo": "fuente_primaria_oficial",
+      "fecha_consulta": "2026-12-19",
+      "fecha_publicacion_o_version": null,
+      "estado_reportado": "contenido_recuperado",
+      "sustento_acotado": [
+        "Activos totales AUD 4.330,1 miles de millones; regulados APRA AUD 3.039,5 miles de millones; universos de las tablas no idénticos."
+      ],
+      "limites": "Fecha editorial no expuesta en extracción; estadísticas descriptivas, no inferencia causal; el HTML contiene una frase truncada y se utilizan los cuadros numéricos.",
+      "error_reportado": null,
+      "comprobacion_directa_parent": false
+    },
+    {
+      "id": "int-IT02",
+      "url_consultada_literal": "https://www.regione.taa.it/Servizi/Incentivo-all-iscrizione-a-forme-di-previdenza-complementare-di-nuovi-e-nati-e",
+      "titulo": "Incentivo all'iscrizione a forme di previdenza complementare di nuovi/e nati/e",
+      "tipo": "fuente_primaria_oficial",
+      "fecha_consulta": "2026-12-19",
+      "fecha_publicacion_o_version": "2025-11-12",
+      "estado_reportado": "contenido_recuperado",
+      "sustento_acotado": [
+        "EUR 1.100 nominales; EUR 100 de coaporte en años posteriores; residencia, solicitud, adhesión previsional y término transitorio 2027-12-31."
+      ],
+      "limites": "No se inspeccionaron expedientes, resultados ni el texto íntegro de la ley regional.",
+      "error_reportado": null,
+      "comprobacion_directa_parent": false
+    },
+    {
+      "id": "int-IT01",
+      "url_consultada_literal": "https://www.regione.taa.it/News/Comunicati-stampa/UN-FONDO-PENSIONE-DALLA-NASCITA-LA-REGIONE-APPROVA-LA-PRIMA-LEGGE-IN-ITALIA-SULLA-PREVIDENZA-COMPLEMENTARE-INFANTILE",
+      "titulo": "UN FONDO PENSIONE DALLA NASCITA: LA REGIONE APPROVA LA PRIMA LEGGE IN ITALIA SULLA PREVIDENZA COMPLEMENTARE INFANTILE",
+      "tipo": "fuente_primaria_oficial",
+      "fecha_consulta": "2026-12-19",
+      "fecha_publicacion_o_version": "2025-09-17",
+      "estado_reportado": "contenido_recuperado",
+      "sustento_acotado": [
+        "Medida regional de previsión complementaria infantil; EUR 300 iniciales y cuatro anualidades de EUR 200 condicionadas a coaporte."
+      ],
+      "limites": "Comunicado oficial no es evaluación causal; el aviso Dominio pubblico se observó solo para este artefacto.",
+      "error_reportado": null,
+      "comprobacion_directa_parent": false
+    },
+    {
+      "id": "int-SG06",
+      "url_consultada_literal": "https://www.cpf.gov.sg/member/cpf-overview",
+      "titulo": "CPFB | CPF overview",
+      "tipo": "fuente_primaria_oficial",
+      "fecha_consulta": "2026-12-19",
+      "fecha_publicacion_o_version": null,
+      "estado_reportado": "contenido_recuperado",
+      "sustento_acotado": [
+        "Cuentas y usos distintos; tasas según edad y condición laboral."
+      ],
+      "limites": "Extracción no recuperó todo el contenido interactivo; sustituida para afirmaciones críticas por fichas específicas.",
+      "error_reportado": null,
+      "comprobacion_directa_parent": false
+    },
+    {
+      "id": "int-AUX-SG-ANUALES",
+      "url_consultada_literal": "https://www.cpf.gov.sg/member/infohub/reports-and-statistics/annual-reports",
+      "titulo": "CPFB | Annual reports",
+      "tipo": "fuente_primaria_oficial",
+      "fecha_consulta": "2026-12-19",
+      "fecha_publicacion_o_version": null,
+      "estado_reportado": "contenido_recuperado",
+      "sustento_acotado": [
+        "Se localizó índice, no se leyeron íntegramente informes financieros por esta vía."
+      ],
+      "limites": "No se utiliza como prueba de cifra anual específica.",
+      "error_reportado": null,
+      "comprobacion_directa_parent": false
+    },
+    {
+      "id": "int-INTENTO-09",
+      "url_consultada_literal": "https://fsa.go.jp/policy/nisa2/know",
+      "titulo": "Título no recuperado",
+      "tipo": "intento_sin_contenido",
+      "fecha_consulta": "2026-12-19",
+      "fecha_publicacion_o_version": null,
+      "estado_reportado": "fallo_recuperacion",
+      "sustento_acotado": [],
+      "limites": "Consulta fallida; no se emplea como evidencia sustantiva.",
+      "error_reportado": "Blocked: URL targets a private or internal network address",
+      "comprobacion_directa_parent": false
+    },
+    {
+      "id": "int-JP03",
+      "url_consultada_literal": "https://www.fsa.go.jp/common/conference/danwa/20250303.pdf",
+      "titulo": "Promoting Japan as a Leading Asset Management Center",
+      "tipo": "fuente_primaria_oficial",
+      "fecha_consulta": "2026-12-19",
+      "fecha_publicacion_o_version": "2025-03-03",
+      "estado_reportado": "contenido_recuperado",
+      "sustento_acotado": [
+        "Presentación titulada Promoting Japan as a Leading Asset Management Center; cuenta 25,60 millones a cierre 2024."
+      ],
+      "limites": "El expositor advierte que su contenido no refleja necesariamente la posición oficial de FSA; lectura selectiva, extracción limitada; corroboración numérica principal JP02.",
+      "error_reportado": null,
+      "comprobacion_directa_parent": false
+    },
+    {
+      "id": "int-NO03",
+      "url_consultada_literal": "https://www.nbim.no/en/news-and-insights/reports/2024/annual-report-2024/web-report-annual-report-2024/",
+      "titulo": "Web report Annual report 2024",
+      "tipo": "fuente_primaria_oficial",
+      "fecha_consulta": "2026-12-19",
+      "fecha_publicacion_o_version": "2025-02-25",
+      "estado_reportado": "contenido_recuperado",
+      "sustento_acotado": [
+        "Valor del fondo NOK 19.742 miles de millones; retorno 13,1% antes de costes medido en cesta de monedas; componentes distintos de variación del saldo."
+      ],
+      "limites": "Extracción parcial head/tail; se utilizaron solo apartados iniciales Results visibles, no todas las notas.",
+      "error_reportado": null,
+      "comprobacion_directa_parent": false
+    },
+    {
+      "id": "int-DE02",
+      "url_consultada_literal": "https://bundesfinanzministerium.de/Content/DE/FAQ/fruehstart-rente.html",
+      "titulo": "Fragen und Antworten zur Frühstartrente - Bundesfinanzministerium - Service",
+      "tipo": "fuente_primaria_oficial",
+      "fecha_consulta": "2026-12-19",
+      "fecha_publicacion_o_version": "2026-10-22",
+      "estado_reportado": "contenido_recuperado",
+      "sustento_acotado": [
+        "Comienzo 2027 y retroactividad para cohorte 2020; cohorte 2021 en 2027; pagos previsionales generalmente desde 65; imposición diferida."
+      ],
+      "limites": "FAQ no sustituye ley final; para promulgación y vigencia prevalecen DE03/DE04.",
+      "error_reportado": null,
+      "comprobacion_directa_parent": false
+    },
+    {
+      "id": "int-DE01",
+      "url_consultada_literal": "https://bundesregierung.de/breg-de/aktuelles/kabinett-fruehstart-rente-2399880",
+      "titulo": "Kabinett beschließt Eckpunkte für Frühstart-Rente | Bundesregierung",
+      "tipo": "fuente_primaria_oficial",
+      "fecha_consulta": "2026-12-19",
+      "fecha_publicacion_o_version": "2025-12-17",
+      "estado_reportado": "contenido_recuperado",
+      "sustento_acotado": [
+        "Eckpunkte como base de futuro proyecto de ley; primera cohorte 2020 y objetivo retroactivo 2026; exención durante acumulación."
+      ],
+      "limites": "Documento histórico de propuesta; no usar como ley final de 2026.",
+      "error_reportado": null,
+      "comprobacion_directa_parent": false
+    },
+    {
+      "id": "int-JP01",
+      "url_consultada_literal": "https://www.fsa.go.jp/policy/nisa2/know/",
+      "titulo": "NISAを知る：NISA特設ウェブサイト：金融庁",
+      "tipo": "fuente_primaria_oficial",
+      "fecha_consulta": "2026-12-19",
+      "fecha_publicacion_o_version": null,
+      "estado_reportado": "contenido_recuperado",
+      "sustento_acotado": [
+        "Exención de rendimientos; cuotas anuales JPY 1,2 y 2,4 millones, total 3,6 millones; tenencia total JPY 18 millones a coste; residentes adultos."
+      ],
+      "limites": "Página en japonés; paráfrasis propia; no deducir una exención general de aportaciones ni atribuir a 2026 reformas no descritas.",
+      "error_reportado": null,
+      "comprobacion_directa_parent": true
+    },
+    {
+      "id": "int-SG07",
+      "url_consultada_literal": "https://www.cpf.gov.sg/member/infohub/reports-and-statistics/cpf-statistics",
+      "titulo": "CPFB | CPF statistics",
+      "tipo": "fuente_primaria_oficial",
+      "fecha_consulta": "2026-12-19",
+      "fecha_publicacion_o_version": null,
+      "estado_reportado": "contenido_recuperado",
+      "sustento_acotado": [
+        "Resumen de saldos cercano a S$701 mil millones en septiembre 2026; distingue flujos trimestrales e intereses anuales."
+      ],
+      "limites": "Cifras redondeadas; no mezclar trimestres, año y saldo.",
+      "error_reportado": null,
+      "comprobacion_directa_parent": false
+    },
+    {
+      "id": "int-AU02",
+      "url_consultada_literal": "https://ato.gov.au/businesses-and-organisations/super-for-employers/work-out-if-you-have-to-pay-super",
+      "titulo": "Work out if you have to pay super",
+      "tipo": "fuente_primaria_oficial",
+      "fecha_consulta": "2026-12-19",
+      "fecha_publicacion_o_version": null,
+      "estado_reportado": "contenido_recuperado",
+      "sustento_acotado": [
+        "Obligación patronal; 12% general; elegibilidad de empleados incluidos temporales y residentes temporales; condiciones para menores."
+      ],
+      "limites": "No se adopta un ejemplo de la página como prueba de todas las reglas históricas de 1992 o de 2025.",
+      "error_reportado": null,
+      "comprobacion_directa_parent": false
+    },
+    {
+      "id": "int-UK01",
+      "url_consultada_literal": "https://nao.org.uk/reports/investigation-into-child-trust-funds",
+      "titulo": "Investigation into Child Trust Funds - NAO report",
+      "tipo": "fuente_primaria_oficial",
+      "fecha_consulta": "2026-12-19",
+      "fecha_publicacion_o_version": "2023-03-14",
+      "estado_reportado": "contenido_recuperado",
+      "sustento_acotado": [
+        "6,3 millones de beneficiarios; más de GBP 2.000 millones públicos; aportaciones privadas desiguales y fondos maduros no reclamados."
+      ],
+      "limites": "NAO identifica lagunas de datos; no concluye eficacia causal general.",
+      "error_reportado": null,
+      "comprobacion_directa_parent": false
+    },
+    {
+      "id": "int-UK02",
+      "url_consultada_literal": "https://www.gov.uk/government/news/teenagers-could-be-missing-out-on-a-stash-of-cash",
+      "titulo": "Teenagers could be missing out on a stash of cash",
+      "tipo": "fuente_primaria_oficial",
+      "fecha_consulta": "2026-12-19",
+      "fecha_publicacion_o_version": null,
+      "estado_reportado": "contenido_recuperado",
+      "sustento_acotado": [
+        "Aproximadamente GBP 9.000 millones; cuentas de menores, control a 16 y retiro a 18; cierre a nuevas cohortes en 2011."
+      ],
+      "limites": "La extracción no expone fecha editorial; no valida saldo exactamente a abril 2023.",
+      "error_reportado": null,
+      "comprobacion_directa_parent": false
+    },
+    {
+      "id": "int-SG02",
+      "url_consultada_literal": "https://www.cpf.gov.sg/member/infohub/reports-and-statistics/cpf-statistics/balances-statistics",
+      "titulo": "CPFB | Balances statistics",
+      "tipo": "fuente_primaria_oficial",
+      "fecha_consulta": "2026-12-19",
+      "fecha_publicacion_o_version": null,
+      "estado_reportado": "contenido_recuperado",
+      "sustento_acotado": [
+        "2024: S$609.461,6 millones; 2026 Q3: S$700.877,2 millones; la unidad oficial es millones de SGD."
+      ],
+      "limites": "No identifica el período al que se refería el 594 del ensayo; no convertir a USD ni equiparar saldo a retorno.",
+      "error_reportado": null,
+      "comprobacion_directa_parent": false
+    },
+    {
+      "id": "int-SG03",
+      "url_consultada_literal": "https://www.cpf.gov.sg/member/infohub/educational-resources/cpf-answers-why-cant-i-make-a-withdrawal-for-all-my-cpf-savings-at-age-55",
+      "titulo": "CPFB | CPF answers: why can’t I make a withdrawal for all my CPF savings at age 55?",
+      "tipo": "fuente_primaria_oficial",
+      "fecha_consulta": "2026-12-19",
+      "fecha_publicacion_o_version": "2024-03-04",
+      "estado_reportado": "contenido_recuperado",
+      "sustento_acotado": [
+        "Reserva de suma de retiro; condiciones para retiro parcial desde 55; pagos de retiro desde edad elegible 65."
+      ],
+      "limites": "Documento explicativo de 2024: no usar su descripción contable de SA como toda la norma vigente en 2026.",
+      "error_reportado": null,
+      "comprobacion_directa_parent": false
+    },
+    {
+      "id": "int-DE03",
+      "url_consultada_literal": "https://recht.bund.de/bgbl/1/2026/371/VO.html?nn=197276",
+      "titulo": "Bundesgesetzblatt Teil I - Gesetz zur Einführung einer Frühstartrente",
+      "tipo": "fuente_primaria_oficial",
+      "fecha_consulta": "2026-12-19",
+      "fecha_publicacion_o_version": "2026-12-11",
+      "estado_reportado": "contenido_recuperado",
+      "sustento_acotado": [
+        "Ficha oficial de Gesetz zur Einführung einer Frühstartrente; enlace al PDF normativo."
+      ],
+      "limites": "Ficha confirma publicación, no actividad de pago.",
+      "error_reportado": null,
+      "comprobacion_directa_parent": false
+    },
+    {
+      "id": "int-UK03",
+      "url_consultada_literal": "https://www.gov.uk/government/statistics/annual-savings-statistics-2024/commentary-for-annual-savings-statistics-september-2024",
+      "titulo": "Commentary for Annual savings statistics: September 2024",
+      "tipo": "fuente_primaria_oficial",
+      "fecha_consulta": "2026-12-19",
+      "fecha_publicacion_o_version": "2024-12-04",
+      "estado_reportado": "contenido_recuperado",
+      "sustento_acotado": [
+        "Distingue cuentas abiertas, maduras, reclamadas y transferidas; valor medio 2024 GBP 2.212 y 2023 GBP 2.060."
+      ],
+      "limites": "Lectura focalizada del apartado CTF; las tablas originales descargables no se reprocesaron; actualización publicada en diciembre.",
+      "error_reportado": null,
+      "comprobacion_directa_parent": false
+    },
+    {
+      "id": "int-AK03",
+      "url_consultada_literal": "https://apfc.org/the-fund/fund-structure",
+      "titulo": "Fund Structure - Alaska Permanent Fund Corporation",
+      "tipo": "fuente_primaria_oficial",
+      "fecha_consulta": "2026-12-19",
+      "fecha_publicacion_o_version": null,
+      "estado_reportado": "contenido_recuperado",
+      "sustento_acotado": [
+        "Principal protegido y ERA gastable por apropiación; ingresos realizados; retiro POMV del 5% con promedio plurianual."
+      ],
+      "limites": "Página institucional dinámica; la propuesta de fondo único no se toma como derecho vigente.",
+      "error_reportado": null,
+      "comprobacion_directa_parent": false
+    },
+    {
+      "id": "int-SG04",
+      "url_consultada_literal": "https://cpf.gov.sg/member/infohub/cpf-clarifies/clarifications/what-are-cpf-monies-invested-in",
+      "titulo": "CPFB | What are CPF monies invested in, and how are CPF interest rates determined?",
+      "tipo": "fuente_primaria_oficial",
+      "fecha_consulta": "2026-12-19",
+      "fecha_publicacion_o_version": "2025-05-20",
+      "estado_reportado": "contenido_recuperado",
+      "sustento_acotado": [
+        "SSGS garantizados; tasas acreditadas no ligadas a retorno de GIC; CPFIS separado y con riesgo."
+      ],
+      "limites": "No es evaluación de suficiencia del ahorro ni pronóstico; tasas de ejemplo se refieren a Q2 2025.",
+      "error_reportado": null,
+      "comprobacion_directa_parent": false
+    },
+    {
+      "id": "int-INTENTO-25",
+      "url_consultada_literal": "https://www.regjeringen.no/en/topics/the-economy/the-government-pension-fund/the-norwegian-fiscal-policy-framework/id2707943/",
+      "titulo": "Título no recuperado",
+      "tipo": "intento_sin_contenido",
+      "fecha_consulta": "2026-12-19",
+      "fecha_publicacion_o_version": null,
+      "estado_reportado": "fallo_recuperacion",
+      "sustento_acotado": [],
+      "limites": "Consulta fallida; no se emplea como evidencia sustantiva.",
+      "error_reportado": "HTTP 404 from origin: The page does not exist at this URL. Check that the URL is correct.",
+      "comprobacion_directa_parent": false
+    },
+    {
+      "id": "int-DE04",
+      "url_consultada_literal": "https://www.recht.bund.de/bgbl/1/2026/371/regelungstext.pdf?__blob=publicationFile&v=1",
+      "titulo": "Gesetz zur Einführung einer Frühstartrente — texto normativo",
+      "tipo": "fuente_primaria_oficial",
+      "fecha_consulta": "2026-12-19",
+      "fecha_publicacion_o_version": "2026-12-11",
+      "estado_reportado": "contenido_recuperado",
+      "sustento_acotado": [
+        "Se leyeron §§1–3, 29–30 y artículo 8; EUR 10 por mes, requisitos, cohortes y régimen tributario; no todos los menores desde 2026."
+      ],
+      "limites": "Lectura normativa focalizada; se recuperó el medio inicialmente truncado mediante lectura del caché completo; no se verificó operación ni actos de pago.",
+      "error_reportado": null,
+      "comprobacion_directa_parent": true
+    },
+    {
+      "id": "int-UK04",
+      "url_consultada_literal": "https://www.gov.uk/government/statistics/annual-savings-statistics-2025/commentary-for-annual-savings-statistics-september-2025",
+      "titulo": "Commentary for Annual savings statistics: September 2025",
+      "tipo": "fuente_primaria_oficial",
+      "fecha_consulta": "2026-12-19",
+      "fecha_publicacion_o_version": "2025-09-18",
+      "estado_reportado": "contenido_recuperado",
+      "sustento_acotado": [
+        "Aproximadamente 3,5 millones de cuentas abiertas; 758.000 maduras aún como CTF."
+      ],
+      "limites": "No confundir con los 6,3 millones históricos; no se declara última serie disponible en 2026.",
+      "error_reportado": null,
+      "comprobacion_directa_parent": false
+    },
+    {
+      "id": "int-INTENTO-28",
+      "url_consultada_literal": "https://italien.news/en/local/news-south-tyrol/additionalpension-for-newborns-region-gives-families-more-time/",
+      "titulo": "Título no recuperado",
+      "tipo": "intento_sin_contenido",
+      "fecha_consulta": "2026-12-19",
+      "fecha_publicacion_o_version": null,
+      "estado_reportado": "fallo_recuperacion",
+      "sustento_acotado": [],
+      "limites": "Consulta fallida; no se emplea como evidencia sustantiva.",
+      "error_reportado": "HTTP 404 from origin: The page does not exist at this URL. Check that the URL is correct.",
+      "comprobacion_directa_parent": false
+    },
+    {
+      "id": "int-AU03",
+      "url_consultada_literal": "https://ato.gov.au/individuals-and-families/super-for-individuals-and-families/super/withdrawing-and-using-your-super/super-withdrawal-options",
+      "titulo": "When you can withdraw your super",
+      "tipo": "fuente_primaria_oficial",
+      "fecha_consulta": "2026-12-19",
+      "fecha_publicacion_o_version": null,
+      "estado_reportado": "contenido_recuperado",
+      "sustento_acotado": [
+        "Edad de preservación, jubilación, 65 años y excepciones de acceso anticipado."
+      ],
+      "limites": "No se analizan productos, comisiones ni rentabilidad personal.",
+      "error_reportado": null,
+      "comprobacion_directa_parent": false
+    },
+    {
+      "id": "int-NO02",
+      "url_consultada_literal": "https://regjeringen.no/en/documents/meld.-st2.-22-20242025/id3119577?ch=1",
+      "titulo": "Meld. St. 22 (2024–2025) - regjeringen.no",
+      "tipo": "fuente_primaria_oficial",
+      "fecha_consulta": "2026-12-19",
+      "fecha_publicacion_o_version": "2025",
+      "estado_reportado": "contenido_recuperado",
+      "sustento_acotado": [
+        "Propiedad estatal; integración presupuestaria; transferencias para déficit no petrolero; referencia de rendimiento real esperado del 3%."
+      ],
+      "limites": "Lectura de los apartados institucionales y fiscales del capítulo; no auditoría del fondo.",
+      "error_reportado": null,
+      "comprobacion_directa_parent": false
+    },
+    {
+      "id": "int-SG01",
+      "url_consultada_literal": "https://cpf.gov.sg/employer/employer-obligations/who-should-receive-cpf-contributions",
+      "titulo": "CPFB | Who should receive CPF contributions",
+      "tipo": "fuente_primaria_oficial",
+      "fecha_consulta": "2026-12-19",
+      "fecha_publicacion_o_version": null,
+      "estado_reportado": "contenido_recuperado",
+      "sustento_acotado": [
+        "Contribución patronal para empleados ciudadanos o residentes permanentes con salarios superiores a S$50 mensuales; excepciones."
+      ],
+      "limites": "No comprende en detalle todos los esquemas para autónomos.",
+      "error_reportado": null,
+      "comprobacion_directa_parent": false
+    },
+    {
+      "id": "int-INTENTO-32",
+      "url_consultada_literal": "https://apra.gov.au/superannuation-australia-a-timeline?:~:text=1980s_1996",
+      "titulo": "Título no recuperado",
+      "tipo": "intento_sin_contenido",
+      "fecha_consulta": "2026-12-19",
+      "fecha_publicacion_o_version": null,
+      "estado_reportado": "fallo_recuperacion",
+      "sustento_acotado": [],
+      "limites": "Consulta fallida; no se emplea como evidencia sustantiva.",
+      "error_reportado": "HTTP 404 from origin: The page does not exist at this URL. Check that the URL is correct.",
+      "comprobacion_directa_parent": false
+    },
+    {
+      "id": "int-INTENTO-33",
+      "url_consultada_literal": "https://fsa.go.jp/common/ronten/202502/06.pdf",
+      "titulo": "Título no recuperado",
+      "tipo": "intento_sin_contenido",
+      "fecha_consulta": "2026-12-19",
+      "fecha_publicacion_o_version": null,
+      "estado_reportado": "fallo_recuperacion",
+      "sustento_acotado": [],
+      "limites": "Consulta fallida; no se emplea como evidencia sustantiva.",
+      "error_reportado": "Blocked: URL targets a private or internal network address",
+      "comprobacion_directa_parent": false
+    },
+    {
+      "id": "int-INTENTO-34",
+      "url_consultada_literal": "https://apra.gov.au/superannuation-australia-a-timeline",
+      "titulo": "Título no recuperado",
+      "tipo": "intento_sin_contenido",
+      "fecha_consulta": "2026-12-19",
+      "fecha_publicacion_o_version": null,
+      "estado_reportado": "fallo_recuperacion",
+      "sustento_acotado": [],
+      "limites": "Consulta fallida; no se emplea como evidencia sustantiva.",
+      "error_reportado": "HTTP 404 from origin: The page does not exist at this URL. Check that the URL is correct.",
+      "comprobacion_directa_parent": false
+    },
+    {
+      "id": "int-SG05",
+      "url_consultada_literal": "https://cpf.gov.sg/service/article/how-much-ordinary-account-oa-savings-can-i-use-under-the-cpf-education-loan-scheme",
+      "titulo": "How much Ordinary Account (OA) savings can I use under the CPF Education Loan Scheme?",
+      "tipo": "fuente_primaria_oficial",
+      "fecha_consulta": "2026-12-19",
+      "fecha_publicacion_o_version": null,
+      "estado_reportado": "contenido_recuperado",
+      "sustento_acotado": [
+        "OA sujeto al menor de límite del 40% acumulado y saldo remanente; requisitos adicionales desde 55."
+      ],
+      "limites": "No se consultó el dashboard personal ni se inició sesión; no cubrir todas las condiciones del préstamo.",
+      "error_reportado": null,
+      "comprobacion_directa_parent": false
+    },
+    {
+      "id": "int-JP02",
+      "url_consultada_literal": "https://www.fsa.go.jp/common/ronten/202502/06.pdf",
+      "titulo": "業界団体との意見交換会において金融庁が提起した主な論点 ［2025 年２月 26 日開催 日本投資顧問業協会］",
+      "tipo": "fuente_primaria_oficial",
+      "fecha_consulta": "2026-12-19",
+      "fecha_publicacion_o_version": "2025-02-26",
+      "estado_reportado": "contenido_recuperado",
+      "sustento_acotado": [
+        "Aproximadamente 25,60 millones de cuentas NISA y compras acumuladas aproximadas JPY 53 billones."
+      ],
+      "limites": "Se utiliza exclusivamente el apartado 1 de NISA; otras materias del documento quedan fuera del contraste.",
+      "error_reportado": null,
+      "comprobacion_directa_parent": false
+    }
+  ],
+  "incidencias_bibliograficas": [
+    {
+      "note": 1,
+      "original_volume": "18",
+      "original_doi": "https://doi.org/10.1086/708815",
+      "issue": "Volumen sospechoso: verificar independientemente sin cambiar el token original.",
+      "independent_verified_volume": "128",
+      "evidence": [
+        "S13"
+      ],
+      "status": "error confirmado"
+    },
+    {
+      "note": 3,
+      "original_report": "1072",
+      "original_doi": "https://doi.org/10.59576/sr.1073",
+      "issue": "Discordancia aparente del DOI con el número de informe; resolver por fuente primaria.",
+      "independent_verified_doi": "https://doi.org/10.59576/sr.1072",
+      "evidence": [
+        "S14",
+        "S15",
+        "S16",
+        "S17"
+      ],
+      "status": "discordancia confirmada, también presente en PDF oficial; no atribuible únicamente al ensayo",
+      "other_work_for_original_doi": "Runs and Flights to Safety: Are Stablecoins the New Money Market Funds?"
+    },
+    {
+      "note": 8,
+      "original_author": "Kristalina Georgiev",
+      "original_url_display": "https://www.imf.org/en/Blogs/ Articles/2024/01/14/ai-will-transform-the-global-economy-lets-make-sure-it-benefits-humanity",
+      "original_url_href": "https://www.imf.org/en/Blogs/%20Articles/2024/01/14/ai-will-transform-the-global-economy-lets-make-sure-it-benefits-humanity",
+      "issue": "Espacio literal en URL visible; espacio codificado en destino. Registrar antes de búsqueda independiente del título.",
+      "independent_author": "Kristalina Georgieva",
+      "independent_url": "https://www.imf.org/en/blogs/articles/2024/01/14/ai-will-transform-the-global-economy-lets-make-sure-it-benefits-humanity",
+      "status": "espacio y nombre contrastados",
+      "evidence": [
+        "S12"
+      ]
+    },
+    {
+      "note": 12,
+      "original_date": "May 28, 2005",
+      "original_url": "https://www.axios.com/2025/05/28/ai-jobs-white-collar-unemployment-anthropic",
+      "issue": "Fecha bibliográfica y ruta difieren veinte años; verificar.",
+      "independent_year": "2025",
+      "status": "discordancia 2005/2025 confirmada por artículo localizado",
+      "evidence": [
+        "S27"
+      ]
+    },
+    {
+      "note": 19,
+      "original_title": "Share the Wealth as We Recover Wealth",
+      "original_url_display": "https://www.noemamag.com/joe-stiglitz-ray-dalio-share-the-wealth- as-we-recover-health/",
+      "original_url_href": "https://www.noemamag.com/joe-stiglitz-ray-dalio-share-the-wealth-%20as-we-recover-health/",
+      "issue": "Espacio y discordancia Wealth/Health; no normalizar el original.",
+      "independent_url": "https://www.noemamag.com/joe-stiglitz-ray-dalio-share-the-wealth-as-we-recover-health",
+      "independent_title": "Share The Wealth As We Recover Health",
+      "status": "título y ruta independientes verificados",
+      "evidence": [
+        "S26"
+      ]
+    },
+    {
+      "note": 30,
+      "original_url_display": "https://www.savings.com.au/savings-accounts/how-wealthy-are-australians",
+      "original_url_href": "https://www.savings.com.au/savings-accounts/how-wealthy-areaustralians",
+      "issue": "Difieren texto y destino, falta aparente de guion en href; no sustituir.",
+      "status": "discordancia literal comprobada; destino correcto no verificado independientemente"
+    },
+    {
+      "note": 34,
+      "original_title": "Memorandum: Data Dependence Tax — Possible Structure",
+      "original_date": "August 17, 2022",
+      "original_url": null,
+      "issue": "No URL/DOI en el ensayo; localizar documento o marcar no verificado.",
+      "status": "documento no localizado; no verificado",
+      "evidence": [
+        "S01",
+        "S20",
+        "S21"
+      ]
+    },
+    {
+      "note": 4,
+      "original_url": "https://www.axios.com/2024/01/10/wealthy-own-record-share-stockmarket",
+      "observed_status": "HTTP 404",
+      "independent_url": "https://www.axios.com/2024/01/10/wealthy-own-record-share-stock-market",
+      "status": "ruta independiente localizada por título, original conservado",
+      "evidence": [
+        "S05"
+      ]
+    },
+    {
+      "notes": [
+        42,
+        43
+      ],
+      "issue": "Confusión de propuestas y reglas efectivas en población del aporte y retiros; no es mera errata tipográfica.",
+      "evidence": [
+        "S22",
+        "S23"
+      ],
+      "status": "incompatibilidad material con instrucciones oficiales consultadas"
+    }
+  ],
+  "pendientes_criticos": [
+    "Memorando Blue Sky de 2022 y anexos: 434 millones no verificados.",
+    "Vintage DFA de enero de 2024 para reproducir el 93%; no reemplazar con datos actuales.",
+    "Origen exacto de 86%/27%; no coincide con archivo EPI de la fecha citada.",
+    "Agregados históricos CPF/TSP/CalPERS/ScholarShare/CTF y cifras australianas no corroborados cuando así se indica.",
+    "No se efectuó evaluación jurídica exhaustiva, estudio causal ni piloto territorial."
+  ]
+}
