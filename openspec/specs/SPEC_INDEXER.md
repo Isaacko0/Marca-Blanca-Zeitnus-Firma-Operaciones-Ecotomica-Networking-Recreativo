@@ -1,5 +1,9 @@
 # SPEC INDEXER: ALRAC/TQ/Zeitnus Specification Catalog
 
+## Cuidados y acuerdos comunitarios · prototipo metodológico
+
+[alrac-acuerdos-de-cuidado](alrac-acuerdos-de-cuidado.md) · [análisis](../../docs/regen_good_roots_integration.md) · [pruebas](../../src/core/lib/acuerdosDeCuidado.test.ts). R1–R8: consentimiento, no duplicación, revisión, estancia, promesa, diario, sensibilidad y aislamiento. Sin conexión financiera ni validación territorial.
+
 ## Overview
 This index catalogs all OpenSpec specifications for the ALRAC/TQ/Zeitnus regenerative economics stack. Each spec maps external sources (OASA, DisCO, Closer, ElizaOS, ValueFlows, Aragon, etc.) to TypeScript implementations in `src/core/lib/`.
 

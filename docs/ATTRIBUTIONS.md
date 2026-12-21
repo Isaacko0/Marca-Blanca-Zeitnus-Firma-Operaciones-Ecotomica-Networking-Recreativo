@@ -20,6 +20,12 @@
 
 ## Registros
 
+### Regen Good Roots · referencia crítica, 2026-12-20
+
+[Portada](https://regengoodroots.org/es/) de Regen Good Roots (fundador indicado: Gustavo S. Roa); [términos](https://regengoodroots.org/es/terms/) del operador Gustavo Ignacio Segovia Roa y [aviso de la demostración](https://sandbox.regengoodroots.org/sandbox/privacy). El nombre identifica la fuente; no existe afiliación ni aval implícito. No se identificó en esas páginas permiso abierto para redistribuir código, prosa, imágenes, identidad gráfica o registros. Esos artefactos se excluyen. La facultad de recuperar datos propios no autoriza publicar datos ajenos.
+
+Uso: [análisis y decisiones originales](regen_good_roots_integration.md), experimento inventado y código local; sin adaptar código del servicio, extraer participantes ni reproducir pantallas. [Ficha por fuente y alcance de lectura](regen_good_roots_fuentes.json), incluidas atribuciones científicas y técnicas. La cabecera histórica de este archivo no constituye una determinación de *fair use* para esta entrada. Revisar cualquier ampliación de uso y la licencia del anfitrión antes de distribuir.
+
 ### 1. Brian Oblinger — Community-Led Growth (CLG)
 | Campo | Valor |
 |-------|-------|
