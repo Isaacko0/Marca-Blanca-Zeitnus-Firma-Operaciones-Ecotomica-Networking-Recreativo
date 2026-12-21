@@ -5,6 +5,12 @@
 
 ---
 
+## Nota de investigación · el cuidado no es una moneda
+
+Una comunidad puede necesitar constancia de una tarea sin convertirla en obligación financiera. La propuesta separa el reconocimiento de tiempo de la autorización para ocupar una plaza y del cumplimiento de un compromiso. Un desacuerdo vuelve a abrir la conversación; no sirve para reasignar unilateralmente la plaza de otra persona.
+
+[Análisis de Regen Good Roots](docs/regen_good_roots_integration.md) · [Contrato](openspec/specs/alrac-acuerdos-de-cuidado.md) · [Experimento reproducible](scripts/ensayo-cuidados.mjs). Ámbito: casos sintéticos, sin prueba territorial, emisión o custodia.
+
 ## ÍNDICE
 1. [Contexto y Visión Civilizatoria](#1-contexto-y-visión-civilizatoria)
 2. [Arquitectura Epistemológica: Materialismo Jerárquico + Sistema Alráico](#2-arquitectura-epistemológica)

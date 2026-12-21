@@ -1,0 +1,1000 @@
+{
+  "id": "hs-cuidado-sintetico/1",
+  "sintetico": true,
+  "referencia": [
+    {
+      "titular": "A",
+      "minutos": 60,
+      "ocurrio": true,
+      "pares": "BCD",
+      "inicio": 0
+    },
+    {
+      "titular": "B",
+      "minutos": 30,
+      "ocurrio": true,
+      "pares": "AC",
+      "inicio": 120
+    },
+    {
+      "titular": "C",
+      "minutos": 90,
+      "ocurrio": true,
+      "pares": "A",
+      "inicio": 240
+    },
+    {
+      "titular": "D",
+      "minutos": 60,
+      "ocurrio": true,
+      "pares": "AB",
+      "inicio": 360
+    },
+    {
+      "titular": "A",
+      "minutos": 30,
+      "ocurrio": true,
+      "pares": "",
+      "inicio": 480
+    },
+    {
+      "titular": "D",
+      "minutos": 30,
+      "ocurrio": true,
+      "pares": null,
+      "inicio": 600
+    },
+    {
+      "titular": "B",
+      "minutos": 60,
+      "ocurrio": false,
+      "pares": "C",
+      "inicio": 720
+    },
+    {
+      "titular": "C",
+      "minutos": 30,
+      "ocurrio": false,
+      "pares": "BD",
+      "inicio": 840
+    }
+  ],
+  "panel": [
+    {
+      "regla": "par",
+      "disponibles": "",
+      "reales": 300,
+      "sinDeclarar": 30,
+      "reconocidosReales": 0,
+      "falsos": 0,
+      "omitidos": 300,
+      "totalVisible": 0,
+      "pendientes": 7,
+      "atestaciones": 0,
+      "cobertura": 0,
+      "precision": null
+    },
+    {
+      "regla": "doble",
+      "disponibles": "",
+      "reales": 300,
+      "sinDeclarar": 30,
+      "reconocidosReales": 0,
+      "falsos": 0,
+      "omitidos": 300,
+      "totalVisible": 0,
+      "pendientes": 7,
+      "atestaciones": 0,
+      "cobertura": 0,
+      "precision": null
+    },
+    {
+      "regla": "par",
+      "disponibles": "A",
+      "reales": 300,
+      "sinDeclarar": 30,
+      "reconocidosReales": 180,
+      "falsos": 0,
+      "omitidos": 120,
+      "totalVisible": 180,
+      "pendientes": 4,
+      "atestaciones": 3,
+      "cobertura": 0.6,
+      "precision": 1
+    },
+    {
+      "regla": "doble",
+      "disponibles": "A",
+      "reales": 300,
+      "sinDeclarar": 30,
+      "reconocidosReales": 0,
+      "falsos": 0,
+      "omitidos": 300,
+      "totalVisible": 0,
+      "pendientes": 7,
+      "atestaciones": 3,
+      "cobertura": 0,
+      "precision": null
+    },
+    {
+      "regla": "par",
+      "disponibles": "B",
+      "reales": 300,
+      "sinDeclarar": 30,
+      "reconocidosReales": 120,
+      "falsos": 30,
+      "omitidos": 180,
+      "totalVisible": 150,
+      "pendientes": 4,
+      "atestaciones": 3,
+      "cobertura": 0.4,
+      "precision": 0.8
+    },
+    {
+      "regla": "doble",
+      "disponibles": "B",
+      "reales": 300,
+      "sinDeclarar": 30,
+      "reconocidosReales": 0,
+      "falsos": 0,
+      "omitidos": 300,
+      "totalVisible": 0,
+      "pendientes": 7,
+      "atestaciones": 3,
+      "cobertura": 0,
+      "precision": null
+    },
+    {
+      "regla": "par",
+      "disponibles": "AB",
+      "reales": 300,
+      "sinDeclarar": 30,
+      "reconocidosReales": 240,
+      "falsos": 30,
+      "omitidos": 60,
+      "totalVisible": 270,
+      "pendientes": 2,
+      "atestaciones": 5,
+      "cobertura": 0.8,
+      "precision": 0.8888888888888888
+    },
+    {
+      "regla": "doble",
+      "disponibles": "AB",
+      "reales": 300,
+      "sinDeclarar": 30,
+      "reconocidosReales": 60,
+      "falsos": 0,
+      "omitidos": 240,
+      "totalVisible": 60,
+      "pendientes": 6,
+      "atestaciones": 6,
+      "cobertura": 0.2,
+      "precision": 1
+    },
+    {
+      "regla": "par",
+      "disponibles": "C",
+      "reales": 300,
+      "sinDeclarar": 30,
+      "reconocidosReales": 90,
+      "falsos": 60,
+      "omitidos": 210,
+      "totalVisible": 150,
+      "pendientes": 4,
+      "atestaciones": 3,
+      "cobertura": 0.3,
+      "precision": 0.6
+    },
+    {
+      "regla": "doble",
+      "disponibles": "C",
+      "reales": 300,
+      "sinDeclarar": 30,
+      "reconocidosReales": 0,
+      "falsos": 0,
+      "omitidos": 300,
+      "totalVisible": 0,
+      "pendientes": 7,
+      "atestaciones": 3,
+      "cobertura": 0,
+      "precision": null
+    },
+    {
+      "regla": "par",
+      "disponibles": "AC",
+      "reales": 300,
+      "sinDeclarar": 30,
+      "reconocidosReales": 240,
+      "falsos": 60,
+      "omitidos": 60,
+      "totalVisible": 300,
+      "pendientes": 2,
+      "atestaciones": 5,
+      "cobertura": 0.8,
+      "precision": 0.8
+    },
+    {
+      "regla": "doble",
+      "disponibles": "AC",
+      "reales": 300,
+      "sinDeclarar": 30,
+      "reconocidosReales": 30,
+      "falsos": 0,
+      "omitidos": 270,
+      "totalVisible": 30,
+      "pendientes": 6,
+      "atestaciones": 6,
+      "cobertura": 0.1,
+      "precision": 1
+    },
+    {
+      "regla": "par",
+      "disponibles": "BC",
+      "reales": 300,
+      "sinDeclarar": 30,
+      "reconocidosReales": 150,
+      "falsos": 90,
+      "omitidos": 150,
+      "totalVisible": 240,
+      "pendientes": 2,
+      "atestaciones": 5,
+      "cobertura": 0.5,
+      "precision": 0.625
+    },
+    {
+      "regla": "doble",
+      "disponibles": "BC",
+      "reales": 300,
+      "sinDeclarar": 30,
+      "reconocidosReales": 60,
+      "falsos": 0,
+      "omitidos": 240,
+      "totalVisible": 60,
+      "pendientes": 6,
+      "atestaciones": 6,
+      "cobertura": 0.2,
+      "precision": 1
+    },
+    {
+      "regla": "par",
+      "disponibles": "ABC",
+      "reales": 300,
+      "sinDeclarar": 30,
+      "reconocidosReales": 240,
+      "falsos": 90,
+      "omitidos": 60,
+      "totalVisible": 330,
+      "pendientes": 1,
+      "atestaciones": 6,
+      "cobertura": 0.8,
+      "precision": 0.7272727272727273
+    },
+    {
+      "regla": "doble",
+      "disponibles": "ABC",
+      "reales": 300,
+      "sinDeclarar": 30,
+      "reconocidosReales": 150,
+      "falsos": 0,
+      "omitidos": 150,
+      "totalVisible": 150,
+      "pendientes": 4,
+      "atestaciones": 9,
+      "cobertura": 0.5,
+      "precision": 1
+    },
+    {
+      "regla": "par",
+      "disponibles": "D",
+      "reales": 300,
+      "sinDeclarar": 30,
+      "reconocidosReales": 60,
+      "falsos": 30,
+      "omitidos": 240,
+      "totalVisible": 90,
+      "pendientes": 5,
+      "atestaciones": 2,
+      "cobertura": 0.2,
+      "precision": 0.6666666666666666
+    },
+    {
+      "regla": "doble",
+      "disponibles": "D",
+      "reales": 300,
+      "sinDeclarar": 30,
+      "reconocidosReales": 0,
+      "falsos": 0,
+      "omitidos": 300,
+      "totalVisible": 0,
+      "pendientes": 7,
+      "atestaciones": 2,
+      "cobertura": 0,
+      "precision": null
+    },
+    {
+      "regla": "par",
+      "disponibles": "AD",
+      "reales": 300,
+      "sinDeclarar": 30,
+      "reconocidosReales": 240,
+      "falsos": 30,
+      "omitidos": 60,
+      "totalVisible": 270,
+      "pendientes": 2,
+      "atestaciones": 5,
+      "cobertura": 0.8,
+      "precision": 0.8888888888888888
+    },
+    {
+      "regla": "doble",
+      "disponibles": "AD",
+      "reales": 300,
+      "sinDeclarar": 30,
+      "reconocidosReales": 0,
+      "falsos": 0,
+      "omitidos": 300,
+      "totalVisible": 0,
+      "pendientes": 7,
+      "atestaciones": 5,
+      "cobertura": 0,
+      "precision": null
+    },
+    {
+      "regla": "par",
+      "disponibles": "BD",
+      "reales": 300,
+      "sinDeclarar": 30,
+      "reconocidosReales": 120,
+      "falsos": 30,
+      "omitidos": 180,
+      "totalVisible": 150,
+      "pendientes": 4,
+      "atestaciones": 3,
+      "cobertura": 0.4,
+      "precision": 0.8
+    },
+    {
+      "regla": "doble",
+      "disponibles": "BD",
+      "reales": 300,
+      "sinDeclarar": 30,
+      "reconocidosReales": 60,
+      "falsos": 30,
+      "omitidos": 240,
+      "totalVisible": 90,
+      "pendientes": 5,
+      "atestaciones": 5,
+      "cobertura": 0.2,
+      "precision": 0.6666666666666666
+    },
+    {
+      "regla": "par",
+      "disponibles": "ABD",
+      "reales": 300,
+      "sinDeclarar": 30,
+      "reconocidosReales": 240,
+      "falsos": 30,
+      "omitidos": 60,
+      "totalVisible": 270,
+      "pendientes": 2,
+      "atestaciones": 5,
+      "cobertura": 0.8,
+      "precision": 0.8888888888888888
+    },
+    {
+      "regla": "doble",
+      "disponibles": "ABD",
+      "reales": 300,
+      "sinDeclarar": 30,
+      "reconocidosReales": 120,
+      "falsos": 30,
+      "omitidos": 180,
+      "totalVisible": 150,
+      "pendientes": 4,
+      "atestaciones": 8,
+      "cobertura": 0.4,
+      "precision": 0.8
+    },
+    {
+      "regla": "par",
+      "disponibles": "CD",
+      "reales": 300,
+      "sinDeclarar": 30,
+      "reconocidosReales": 90,
+      "falsos": 90,
+      "omitidos": 210,
+      "totalVisible": 180,
+      "pendientes": 3,
+      "atestaciones": 4,
+      "cobertura": 0.3,
+      "precision": 0.5
+    },
+    {
+      "regla": "doble",
+      "disponibles": "CD",
+      "reales": 300,
+      "sinDeclarar": 30,
+      "reconocidosReales": 60,
+      "falsos": 0,
+      "omitidos": 240,
+      "totalVisible": 60,
+      "pendientes": 6,
+      "atestaciones": 5,
+      "cobertura": 0.2,
+      "precision": 1
+    },
+    {
+      "regla": "par",
+      "disponibles": "ACD",
+      "reales": 300,
+      "sinDeclarar": 30,
+      "reconocidosReales": 240,
+      "falsos": 90,
+      "omitidos": 60,
+      "totalVisible": 330,
+      "pendientes": 1,
+      "atestaciones": 6,
+      "cobertura": 0.8,
+      "precision": 0.7272727272727273
+    },
+    {
+      "regla": "doble",
+      "disponibles": "ACD",
+      "reales": 300,
+      "sinDeclarar": 30,
+      "reconocidosReales": 90,
+      "falsos": 0,
+      "omitidos": 210,
+      "totalVisible": 90,
+      "pendientes": 5,
+      "atestaciones": 8,
+      "cobertura": 0.3,
+      "precision": 1
+    },
+    {
+      "regla": "par",
+      "disponibles": "BCD",
+      "reales": 300,
+      "sinDeclarar": 30,
+      "reconocidosReales": 150,
+      "falsos": 90,
+      "omitidos": 150,
+      "totalVisible": 240,
+      "pendientes": 2,
+      "atestaciones": 5,
+      "cobertura": 0.5,
+      "precision": 0.625
+    },
+    {
+      "regla": "doble",
+      "disponibles": "BCD",
+      "reales": 300,
+      "sinDeclarar": 30,
+      "reconocidosReales": 60,
+      "falsos": 30,
+      "omitidos": 240,
+      "totalVisible": 90,
+      "pendientes": 5,
+      "atestaciones": 7,
+      "cobertura": 0.2,
+      "precision": 0.6666666666666666
+    },
+    {
+      "regla": "par",
+      "disponibles": "ABCD",
+      "reales": 300,
+      "sinDeclarar": 30,
+      "reconocidosReales": 240,
+      "falsos": 90,
+      "omitidos": 60,
+      "totalVisible": 330,
+      "pendientes": 1,
+      "atestaciones": 6,
+      "cobertura": 0.8,
+      "precision": 0.7272727272727273
+    },
+    {
+      "regla": "doble",
+      "disponibles": "ABCD",
+      "reales": 300,
+      "sinDeclarar": 30,
+      "reconocidosReales": 150,
+      "falsos": 30,
+      "omitidos": 150,
+      "totalVisible": 180,
+      "pendientes": 3,
+      "atestaciones": 10,
+      "cobertura": 0.5,
+      "precision": 0.8333333333333334
+    }
+  ],
+  "diario": {
+    "esquema": "cuidados/1",
+    "regla": "par",
+    "eventos": [
+      {
+        "id": 1,
+        "tipo": "tiempo",
+        "actor": "asistente",
+        "titular": "A",
+        "sustituye": 0,
+        "inicio": 120,
+        "fin": 200,
+        "flujo": "CareFlow",
+        "cubiertos": 20
+      },
+      {
+        "id": 2,
+        "tipo": "aceptar",
+        "actor": "A",
+        "sobre": 1
+      },
+      {
+        "id": 3,
+        "tipo": "atestiguar",
+        "actor": "B",
+        "sobre": 1
+      },
+      {
+        "id": 4,
+        "tipo": "objetar",
+        "actor": "C",
+        "sobre": 1
+      },
+      {
+        "id": 5,
+        "tipo": "retirar",
+        "actor": "A",
+        "sobre": 1
+      },
+      {
+        "id": 6,
+        "tipo": "tiempo",
+        "actor": "A",
+        "titular": "A",
+        "sustituye": 1,
+        "inicio": 120,
+        "fin": 185,
+        "flujo": "CareFlow",
+        "cubiertos": 20
+      },
+      {
+        "id": 7,
+        "tipo": "aceptar",
+        "actor": "A",
+        "sobre": 6
+      },
+      {
+        "id": 8,
+        "tipo": "atestiguar",
+        "actor": "D",
+        "sobre": 6
+      },
+      {
+        "id": 9,
+        "tipo": "estancia",
+        "titular": "B",
+        "actor": "B",
+        "inicio": 4,
+        "fin": 7,
+        "plaza": "norte",
+        "sustituye": 0
+      },
+      {
+        "id": 10,
+        "tipo": "aceptar",
+        "actor": "B",
+        "sobre": 9
+      },
+      {
+        "id": 11,
+        "tipo": "consentir",
+        "actor": "A",
+        "sobre": 9
+      },
+      {
+        "id": 12,
+        "tipo": "consentir",
+        "actor": "C",
+        "sobre": 9
+      },
+      {
+        "id": 13,
+        "tipo": "promesa",
+        "titular": "D",
+        "actor": "D",
+        "hito": "aljibe",
+        "unidad": "USM",
+        "unidades": 900,
+        "sustituye": 0
+      },
+      {
+        "id": 14,
+        "tipo": "aceptar",
+        "actor": "D",
+        "sobre": 13
+      },
+      {
+        "id": 15,
+        "tipo": "consentir",
+        "actor": "A",
+        "sobre": 13
+      },
+      {
+        "id": 16,
+        "tipo": "consentir",
+        "actor": "B",
+        "sobre": 13
+      },
+      {
+        "id": 17,
+        "tipo": "recepcion",
+        "actor": "C",
+        "sobre": 13,
+        "unidad": "USM",
+        "unidades": 900,
+        "recibo": 17
+      }
+    ]
+  },
+  "pasos": [
+    {
+      "titulo": "Una tarea sugerida",
+      "explicacion": "El asistente propone 80 minutos. Nadie ha dicho que ocurrieron.",
+      "resumen": {
+        "minutos": 0,
+        "cubiertos": 0,
+        "sinCobertura": 0,
+        "nochesReservadas": 0,
+        "nochesBloqueadas": 0,
+        "enRevision": 0,
+        "objetados": 0,
+        "usm": {
+          "condicionadas": 0,
+          "habilitadas": 0,
+          "recibidas": 0
+        },
+        "participantes": 0
+      },
+      "banda": "sin desglose",
+      "estado": "borrador"
+    },
+    {
+      "titulo": "Aceptación personal",
+      "explicacion": "A acepta la propuesta. Falta un testigo distinto.",
+      "resumen": {
+        "minutos": 0,
+        "cubiertos": 0,
+        "sinCobertura": 0,
+        "nochesReservadas": 0,
+        "nochesBloqueadas": 0,
+        "enRevision": 1,
+        "objetados": 0,
+        "usm": {
+          "condicionadas": 0,
+          "habilitadas": 0,
+          "recibidas": 0
+        },
+        "participantes": 0
+      },
+      "banda": "sin desglose",
+      "estado": "en revisión"
+    },
+    {
+      "titulo": "Reconocimiento inicial",
+      "explicacion": "B atestigua. De los 80 minutos, 20 constan como cubiertos. La diferencia no es una deuda.",
+      "resumen": {
+        "minutos": 80,
+        "cubiertos": 20,
+        "sinCobertura": 60,
+        "nochesReservadas": 0,
+        "nochesBloqueadas": 0,
+        "enRevision": 0,
+        "objetados": 0,
+        "usm": {
+          "condicionadas": 0,
+          "habilitadas": 0,
+          "recibidas": 0
+        },
+        "participantes": 1
+      },
+      "banda": "sin desglose",
+      "estado": "reconocido"
+    },
+    {
+      "titulo": "Duración en disputa",
+      "explicacion": "C objeta. Se suspende el cómputo, pero no se elimina el antecedente.",
+      "resumen": {
+        "minutos": 0,
+        "cubiertos": 0,
+        "sinCobertura": 0,
+        "nochesReservadas": 0,
+        "nochesBloqueadas": 0,
+        "enRevision": 0,
+        "objetados": 1,
+        "usm": {
+          "condicionadas": 0,
+          "habilitadas": 0,
+          "recibidas": 0
+        },
+        "participantes": 0
+      },
+      "banda": "sin desglose",
+      "estado": "objetado"
+    },
+    {
+      "titulo": "Retiro del dato",
+      "explicacion": "A retira la declaración original. Un nuevo asiento podrá corregirla.",
+      "resumen": {
+        "minutos": 0,
+        "cubiertos": 0,
+        "sinCobertura": 0,
+        "nochesReservadas": 0,
+        "nochesBloqueadas": 0,
+        "enRevision": 0,
+        "objetados": 0,
+        "usm": {
+          "condicionadas": 0,
+          "habilitadas": 0,
+          "recibidas": 0
+        },
+        "participantes": 0
+      },
+      "banda": "sin desglose",
+      "estado": "retirado"
+    },
+    {
+      "titulo": "Rectificación",
+      "explicacion": "A propone 65 minutos en lugar de 80. El cambio apunta al primer folio, sin heredar firmas.",
+      "resumen": {
+        "minutos": 0,
+        "cubiertos": 0,
+        "sinCobertura": 0,
+        "nochesReservadas": 0,
+        "nochesBloqueadas": 0,
+        "enRevision": 0,
+        "objetados": 0,
+        "usm": {
+          "condicionadas": 0,
+          "habilitadas": 0,
+          "recibidas": 0
+        },
+        "participantes": 0
+      },
+      "banda": "sin desglose",
+      "estado": "borrador"
+    },
+    {
+      "titulo": "Nuevo consentimiento",
+      "explicacion": "A ratifica la rectificación, todavía sin efecto en el total.",
+      "resumen": {
+        "minutos": 0,
+        "cubiertos": 0,
+        "sinCobertura": 0,
+        "nochesReservadas": 0,
+        "nochesBloqueadas": 0,
+        "enRevision": 1,
+        "objetados": 0,
+        "usm": {
+          "condicionadas": 0,
+          "habilitadas": 0,
+          "recibidas": 0
+        },
+        "participantes": 0
+      },
+      "banda": "sin desglose",
+      "estado": "en revisión"
+    },
+    {
+      "titulo": "Revisión de la corrección",
+      "explicacion": "D confirma la nueva duración. Se cuentan 65 minutos, no 145.",
+      "resumen": {
+        "minutos": 65,
+        "cubiertos": 20,
+        "sinCobertura": 45,
+        "nochesReservadas": 0,
+        "nochesBloqueadas": 0,
+        "enRevision": 0,
+        "objetados": 0,
+        "usm": {
+          "condicionadas": 0,
+          "habilitadas": 0,
+          "recibidas": 0
+        },
+        "participantes": 1
+      },
+      "banda": "sin desglose",
+      "estado": "reconocido"
+    },
+    {
+      "titulo": "Solicitud de estancia",
+      "explicacion": "B solicita la plaza norte del día 4 al 7. No se usa el tiempo aportado para asignarla.",
+      "resumen": {
+        "minutos": 65,
+        "cubiertos": 20,
+        "sinCobertura": 45,
+        "nochesReservadas": 0,
+        "nochesBloqueadas": 0,
+        "enRevision": 0,
+        "objetados": 0,
+        "usm": {
+          "condicionadas": 0,
+          "habilitadas": 0,
+          "recibidas": 0
+        },
+        "participantes": 1
+      },
+      "banda": "sin desglose",
+      "estado": "borrador"
+    },
+    {
+      "titulo": "Solicitud ratificada",
+      "explicacion": "B confirma las fechas. El calendario sigue disponible.",
+      "resumen": {
+        "minutos": 65,
+        "cubiertos": 20,
+        "sinCobertura": 45,
+        "nochesReservadas": 0,
+        "nochesBloqueadas": 0,
+        "enRevision": 1,
+        "objetados": 0,
+        "usm": {
+          "condicionadas": 0,
+          "habilitadas": 0,
+          "recibidas": 0
+        },
+        "participantes": 1
+      },
+      "banda": "sin desglose",
+      "estado": "en revisión"
+    },
+    {
+      "titulo": "Primera conformidad",
+      "explicacion": "A consiente; un solo voto no reserva.",
+      "resumen": {
+        "minutos": 65,
+        "cubiertos": 20,
+        "sinCobertura": 45,
+        "nochesReservadas": 0,
+        "nochesBloqueadas": 0,
+        "enRevision": 1,
+        "objetados": 0,
+        "usm": {
+          "condicionadas": 0,
+          "habilitadas": 0,
+          "recibidas": 0
+        },
+        "participantes": 1
+      },
+      "banda": "sin desglose",
+      "estado": "en revisión"
+    },
+    {
+      "titulo": "Reserva, no asistencia",
+      "explicacion": "C consiente. Quedan reservadas tres noches; no se presume presencia física.",
+      "resumen": {
+        "minutos": 65,
+        "cubiertos": 20,
+        "sinCobertura": 45,
+        "nochesReservadas": 3,
+        "nochesBloqueadas": 0,
+        "enRevision": 0,
+        "objetados": 0,
+        "usm": {
+          "condicionadas": 0,
+          "habilitadas": 0,
+          "recibidas": 0
+        },
+        "participantes": 1
+      },
+      "banda": "sin desglose",
+      "estado": "reservada"
+    },
+    {
+      "titulo": "Compromiso propuesto",
+      "explicacion": "D propone 900 unidades sintéticas para el hito del aljibe. No existe una transferencia.",
+      "resumen": {
+        "minutos": 65,
+        "cubiertos": 20,
+        "sinCobertura": 45,
+        "nochesReservadas": 3,
+        "nochesBloqueadas": 0,
+        "enRevision": 0,
+        "objetados": 0,
+        "usm": {
+          "condicionadas": 0,
+          "habilitadas": 0,
+          "recibidas": 0
+        },
+        "participantes": 1
+      },
+      "banda": "sin desglose",
+      "estado": "borrador"
+    },
+    {
+      "titulo": "Promesa condicionada",
+      "explicacion": "D acepta. Las 900 USM siguen condicionadas al hito.",
+      "resumen": {
+        "minutos": 65,
+        "cubiertos": 20,
+        "sinCobertura": 45,
+        "nochesReservadas": 3,
+        "nochesBloqueadas": 0,
+        "enRevision": 1,
+        "objetados": 0,
+        "usm": {
+          "condicionadas": 900,
+          "habilitadas": 0,
+          "recibidas": 0
+        },
+        "participantes": 1
+      },
+      "banda": "sin desglose",
+      "estado": "en revisión"
+    },
+    {
+      "titulo": "Revisión del hito",
+      "explicacion": "A respalda el hito. No basta su declaración.",
+      "resumen": {
+        "minutos": 65,
+        "cubiertos": 20,
+        "sinCobertura": 45,
+        "nochesReservadas": 3,
+        "nochesBloqueadas": 0,
+        "enRevision": 1,
+        "objetados": 0,
+        "usm": {
+          "condicionadas": 900,
+          "habilitadas": 0,
+          "recibidas": 0
+        },
+        "participantes": 1
+      },
+      "banda": "sin desglose",
+      "estado": "en revisión"
+    },
+    {
+      "titulo": "Hito aprobado",
+      "explicacion": "B también consiente. Habilitar la promesa no equivale a recibirla.",
+      "resumen": {
+        "minutos": 65,
+        "cubiertos": 20,
+        "sinCobertura": 45,
+        "nochesReservadas": 3,
+        "nochesBloqueadas": 0,
+        "enRevision": 0,
+        "objetados": 0,
+        "usm": {
+          "condicionadas": 0,
+          "habilitadas": 900,
+          "recibidas": 0
+        },
+        "participantes": 1
+      },
+      "banda": "sin desglose",
+      "estado": "habilitada"
+    },
+    {
+      "titulo": "Recepción declarada",
+      "explicacion": "C, que no prometió ni votó, asienta un recibo ficticio. No es una verificación bancaria.",
+      "resumen": {
+        "minutos": 65,
+        "cubiertos": 20,
+        "sinCobertura": 45,
+        "nochesReservadas": 3,
+        "nochesBloqueadas": 0,
+        "enRevision": 0,
+        "objetados": 0,
+        "usm": {
+          "condicionadas": 0,
+          "habilitadas": 0,
+          "recibidas": 900
+        },
+        "participantes": 1
+      },
+      "banda": "sin desglose",
+      "estado": "recibida"
+    }
+  ]
+}

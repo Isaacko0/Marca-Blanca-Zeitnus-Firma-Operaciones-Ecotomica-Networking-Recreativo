@@ -6,6 +6,23 @@
 
 ---
 
+## Cuidados y acuerdos comunitarios · laboratorio local
+
+¿Cuánto trabajo deja fuera una segunda confirmación? [Investigación de Regen Good Roots](docs/regen_good_roots_integration.md) · [Evidencia y límites](docs/regen_good_roots_fuentes.json) · [Contrato R1–R8](openspec/specs/alrac-acuerdos-de-cuidado.md).
+
+El [núcleo de ensayo](src/core/lib/acuerdosDeCuidado.ts) separa minutos reconocidos, reserva de plaza y promesas por hito. Los cuatro actores son ficticios. No escribe en el estado del OS, mueve fondos ni concede derechos. El informe autónomo no requiere arrancar la aplicación.
+
+```bash
+# Node 24, desde la raíz, en Git Bash
+node scripts/verificar-cuidados.mjs
+node scripts/informe-cuidados.mjs > Cuidados-HSCSG.html
+# Con las dependencias del proyecto disponibles
+node node_modules/typescript/bin/tsc -p tsconfig.cuidados.json
+node node_modules/vitest/vitest.mjs run src/core/lib/acuerdosDeCuidado.test.ts
+```
+
+Abre el HTML local. Prueba **Solo A y C**: el total correcto puede esconder tantos minutos omitidos como inventados. **Solo B y D** muestra por qué más firmas no siempre mejoran la precisión. La verificación focal no acredita la salud de toda la aplicación.
+
 ## 🎯 ¿Qué es este repositorio?
 
 **Zeitnus Firma Operaciones Ecotómicas** es el **núcleo técnico (Core ALRAC)** del Consorcio de Transducción Soberana — una arquitectura de 5 capas + capa 0 epistémica para federar proyectos regenerativos sin fusionarlos, operando bajo principios postmonetarios/anfibios (ZNU/CaaS/TQ).

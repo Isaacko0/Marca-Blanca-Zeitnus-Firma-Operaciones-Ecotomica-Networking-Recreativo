@@ -5,6 +5,10 @@
 
 ---
 
+## Investigación aplicada · cuidados y acuerdos comunitarios
+
+[Regen Good Roots: reconocimiento, consentimiento y límites](regen_good_roots_integration.md) — 2026-12-20. Diferencia entre lo que sucedió y lo que puede registrarse. Contrasta las condiciones de la demostración con las del servicio. Incluye [fuentes](regen_good_roots_fuentes.json), [resultados sintéticos](ensayo_cuidados.json) y [especificación](../openspec/specs/alrac-acuerdos-de-cuidado.md). No es un piloto.
+
 ## Propósito
 Este índice centraliza **todos los briefs/documentos informativos operacionales** del ecosistema HSCSG, clasificados por dominio, con trazabilidad a fuentes primarias, estado de asimilación y términos equivalentes entre proyectos. Sirve como mapa de navegación para agentes, desarrolladores y stakeholders.
 

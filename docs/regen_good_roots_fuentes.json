@@ -1,0 +1,277 @@
+{
+  "corte": "2026-12-20",
+  "base": "47f4d61e38f5b94c0ab2fef79ea752856b5db499",
+  "alcance": "Revisión dirigida; no sistemática. Las rutas web pueden variar. Ninguna ficha otorga licencia de reutilización.",
+  "fuentes": [
+    {
+      "id": "R01",
+      "autor": "Regen Good Roots · Gustavo S. Roa (fundador indicado)",
+      "url": "https://regengoodroots.org/es/",
+      "lectura": "portada en español",
+      "hallazgo": "Cinco ámbitos, acompañamiento por etapas, reglas locales, registros compensatorios y asistente propuesto.",
+      "limite": "Promesas del servicio, no prueba de ejecución de Hyphae ni de beneficios sociales.",
+      "uso": "referencia y análisis propio, sin reproducir activos"
+    },
+    {
+      "id": "R02",
+      "autor": "Regen Good Roots",
+      "url": "https://regengoodroots.org/es/start/#welcome",
+      "lectura": "inicio público",
+      "hallazgo": "Preparación del lugar a partir de opciones iniciales.",
+      "limite": "No se completó registro ni se envió información.",
+      "uso": "referencia y análisis propio, sin reproducir activos"
+    },
+    {
+      "id": "R03",
+      "autor": "Regen Good Roots · Gustavo Ignacio Segovia Roa (operador indicado)",
+      "url": "https://regengoodroots.org/es/terms/",
+      "lectura": "términos 20-11-2026, §§2–10, 13",
+      "hallazgo": "Servicio temprano; prueba mínima de 30 días desde el aviso de preparación; registro sin custodia; muestra ficticia; ley portuguesa con salvedades.",
+      "limite": "Conservar la titularidad de las cargas de la comunidad no licencia la aplicación.",
+      "uso": "referencia y análisis propio, sin reproducir activos"
+    },
+    {
+      "id": "R04",
+      "autor": "Regen Good Roots",
+      "url": "https://regengoodroots.org/es/privacy/",
+      "lectura": "privacidad 28-11-2026",
+      "hallazgo": "Describe acceso por correo, conteos, proveedores, IA, conservación y derechos.",
+      "limite": "Declaración, no auditoría; no extrapolar a todas las bases de datos.",
+      "uso": "referencia y análisis propio, sin reproducir activos"
+    },
+    {
+      "id": "R05",
+      "autor": "Regen Good Roots",
+      "url": "https://sandbox.regengoodroots.org/",
+      "lectura": "índice público de la demo",
+      "hallazgo": "Comunidad y precios ficticios, seis enlaces funcionales anunciados; para participar se indica Google.",
+      "limite": "El índice respondió; no se probaron cuentas ni participación.",
+      "uso": "referencia y análisis propio, sin reproducir activos"
+    },
+    {
+      "id": "R06",
+      "autor": "Regen Good Roots",
+      "url": "https://sandbox.regengoodroots.org/sandbox/privacy",
+      "lectura": "privacidad específica del sandbox",
+      "hallazgo": "El aviso distingue datos de cuenta, actividad pública descargable, registros persistentes y texto retirable.",
+      "limite": "No asumir que las condiciones del ejemplo sean las de una instancia privada.",
+      "uso": "referencia y análisis propio, sin reproducir activos"
+    },
+    {
+      "id": "R07",
+      "autor": "Regen Good Roots",
+      "url": "https://regengoodroots.substack.com/p/who-did-the-dishes",
+      "lectura": "boletín del autor, 01-12-2026",
+      "hallazgo": "El ejemplo de una cocina contrapone saldos personales y vista colectiva sin clasificación.",
+      "limite": "Narrativa del mismo proyecto, no evidencia independiente.",
+      "uso": "referencia y análisis propio, sin reproducir activos"
+    },
+    {
+      "id": "S01",
+      "autor": "Regen Good Roots",
+      "url": "https://sandbox.regengoodroots.org/sandbox/mosiak/daily-care",
+      "lectura": "página enlazada en demo; dos métodos de lectura",
+      "hallazgo": "HTTP 500 en la consulta pública.",
+      "limite": "No se pudo verificar la función. No implica interrupción permanente.",
+      "uso": "solo constancia de acceso"
+    },
+    {
+      "id": "S02",
+      "autor": "Regen Good Roots",
+      "url": "https://sandbox.regengoodroots.org/sandbox/mosiak/stays",
+      "lectura": "página enlazada en demo; dos métodos de lectura",
+      "hallazgo": "HTTP 500 en la consulta pública.",
+      "limite": "No se pudo verificar la función. No implica interrupción permanente.",
+      "uso": "solo constancia de acceso"
+    },
+    {
+      "id": "S03",
+      "autor": "Regen Good Roots",
+      "url": "https://sandbox.regengoodroots.org/sandbox/mosiak/decisions",
+      "lectura": "página enlazada en demo; dos métodos de lectura",
+      "hallazgo": "HTTP 500 en la consulta pública.",
+      "limite": "No se pudo verificar la función. No implica interrupción permanente.",
+      "uso": "solo constancia de acceso"
+    },
+    {
+      "id": "S04",
+      "autor": "Regen Good Roots",
+      "url": "https://sandbox.regengoodroots.org/sandbox/mosiak/contributions",
+      "lectura": "página enlazada en demo; dos métodos de lectura",
+      "hallazgo": "HTTP 500 en la consulta pública.",
+      "limite": "No se pudo verificar la función. No implica interrupción permanente.",
+      "uso": "solo constancia de acceso"
+    },
+    {
+      "id": "S05",
+      "autor": "Regen Good Roots",
+      "url": "https://sandbox.regengoodroots.org/sandbox/mosiak/funding",
+      "lectura": "página enlazada en demo; dos métodos de lectura",
+      "hallazgo": "HTTP 500 en la consulta pública.",
+      "limite": "No se pudo verificar la función. No implica interrupción permanente.",
+      "uso": "solo constancia de acceso"
+    },
+    {
+      "id": "S06",
+      "autor": "Regen Good Roots",
+      "url": "https://sandbox.regengoodroots.org/sandbox/mosiak/ledger",
+      "lectura": "página enlazada en demo; dos métodos de lectura",
+      "hallazgo": "HTTP 500 en la consulta pública.",
+      "limite": "No se pudo verificar la función. No implica interrupción permanente.",
+      "uso": "solo constancia de acceso"
+    },
+    {
+      "id": "E01",
+      "autor": "Slough et al. (2021)",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/34253604/",
+      "lectura": "resumen indexado · 10.1073/pnas.2015367118",
+      "hallazgo": "Seis ensayos armonizados: mejoras agregadas modestas en gestión de recursos comunes.",
+      "limite": "No se estudió este software ni la distribución de cuidados.",
+      "uso": "referencia y análisis propio, sin reproducir activos"
+    },
+    {
+      "id": "E02",
+      "autor": "Eisenbarth et al. (2021)",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/34253600/",
+      "lectura": "resumen indexado · 10.1073/pnas.2015172118",
+      "hallazgo": "Uganda: sin efecto en índice principal; incremento relativo de pérdida forestal en zonas no monitorizadas.",
+      "limite": "Desplazamiento como explicación tentativa; no sumar como réplica independiente del agregado.",
+      "uso": "referencia y análisis propio, sin reproducir activos"
+    },
+    {
+      "id": "E03",
+      "autor": "Ariely, Bracha y Meier (2009)",
+      "url": "https://www.aeaweb.org/articles?id=10.1257/aer.99.1.544",
+      "lectura": "resumen editorial · 10.1257/aer.99.1.544",
+      "hallazgo": "La visibilidad condiciona los efectos motivacionales de incentivos monetarios.",
+      "limite": "No predice el efecto de reconocer cuidados en un lugar particular.",
+      "uso": "referencia y análisis propio, sin reproducir activos"
+    },
+    {
+      "id": "E04",
+      "autor": "Deci, Koestner y Ryan (1999)",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/10589297/",
+      "lectura": "resumen indexado · 10.1037/0033-2909.125.6.627",
+      "hallazgo": "En 128 estudios, recompensas y retroalimentación tienen efectos diferentes según condiciones y desenlace.",
+      "limite": "Heterogeneidad de contextos; no se infiere que pagar por trabajo sea perjudicial.",
+      "uso": "referencia y análisis propio, sin reproducir activos"
+    },
+    {
+      "id": "E05",
+      "autor": "División de Estadística de las Naciones Unidas",
+      "url": "https://unstats.un.org/sdgs/metadata/files/Metadata-05-04-01.pdf",
+      "lectura": "metadatos ODS 5.4.1: métodos y límites",
+      "hallazgo": "Distingue diarios y preguntas retrospectivas; la actividad simultánea puede quedar fuera.",
+      "limite": "El indicador poblacional de uso del tiempo no es una cuenta individual.",
+      "uso": "referencia y análisis propio, sin reproducir activos"
+    },
+    {
+      "id": "A01",
+      "autor": "W3C",
+      "url": "https://www.w3.org/TR/prov-dm/",
+      "lectura": "PROV-DM, agentes, entidades e invalidación",
+      "hallazgo": "Atribución y revisión son relaciones separables.",
+      "limite": "Guía conceptual, no implementación de PROV.",
+      "uso": "referencia y análisis propio, sin reproducir activos"
+    },
+    {
+      "id": "A02",
+      "autor": "Microsoft Azure Architecture Center",
+      "url": "https://learn.microsoft.com/en-us/azure/architecture/patterns/event-sourcing",
+      "lectura": "Event Sourcing, compensación y versiones",
+      "hallazgo": "Reconstrucción secuencial y eventos compensatorios; coste de versionar y conservar.",
+      "limite": "Patrón de diseño; no se adopta Azure ni se garantiza distribución.",
+      "uso": "referencia y análisis propio, sin reproducir activos"
+    },
+    {
+      "id": "A03",
+      "autor": "IETF · Desruisseaux (2009)",
+      "url": "https://www.rfc-editor.org/info/rfc5545/",
+      "lectura": "RFC 5545 §3.6.1",
+      "hallazgo": "El final del intervalo de un evento es no inclusivo.",
+      "limite": "Se usan días ordinales, no se implementa iCalendar.",
+      "uso": "referencia y análisis propio, sin reproducir activos"
+    },
+    {
+      "id": "A04",
+      "autor": "Alianza Cooperativa Internacional",
+      "url": "https://www.ica.coop/en/cooperatives/cooperative-identity",
+      "lectura": "identidad cooperativa, principios 2 y 3",
+      "hallazgo": "Control democrático y participación económica son dimensiones distintas.",
+      "limite": "No equivale a estatutos ni prescribe el umbral del ensayo.",
+      "uso": "referencia y análisis propio, sin reproducir activos"
+    },
+    {
+      "id": "A05",
+      "autor": "Parlamento Europeo y Consejo",
+      "url": "https://eur-lex.europa.eu/eli/reg/2016/679/oj/eng#d1e2241-1-1",
+      "lectura": "Reglamento (UE) 2016/679, arts. 5, 16–20 y 25",
+      "hallazgo": "Minimización, rectificación, supresión y portabilidad tienen alcance y condiciones.",
+      "limite": "Referencia de diseño, no dictamen de jurisdicción o cumplimiento.",
+      "uso": "referencia y análisis propio, sin reproducir activos"
+    },
+    {
+      "id": "A06",
+      "autor": "Pérez-Leguizamo y Godínez-Borja (2017)",
+      "url": "https://api.crossref.org/works/10.1109/ISADS.2017.27",
+      "lectura": "metadatos Crossref · 10.1109/ISADS.2017.27",
+      "hallazgo": "Referencia ADSOA de la metodología anfitriona.",
+      "limite": "No se verificaron benchmarks ni el texto íntegro.",
+      "uso": "referencia y análisis propio, sin reproducir activos"
+    },
+    {
+      "id": "A07",
+      "autor": "Pérez-Leguizamo et al. (2016)",
+      "url": "https://api.crossref.org/works/10.1587/transcom.2015ADP0003",
+      "lectura": "metadatos Crossref · 10.1587/transcom.2015ADP0003",
+      "hallazgo": "Referencia ADSOA sobre sistemas críticos.",
+      "limite": "Se verificó la ficha, no que el prototipo sea tolerante a fallos.",
+      "uso": "referencia y análisis propio, sin reproducir activos"
+    },
+    {
+      "id": "L01",
+      "autor": "Cox, Arnold y Villamayor Tomás (2010)",
+      "url": "https://ecologyandsociety.org/vol15/iss4/art38/",
+      "lectura": "recuperación insuficiente",
+      "hallazgo": "Página sin cuerpo sustantivo en la extracción.",
+      "limite": "Excluida de las inferencias.",
+      "uso": "solo constancia de acceso"
+    },
+    {
+      "id": "E06",
+      "autor": "Cox, Arnold y Villamayor Tomás (2010)",
+      "url": "https://ecologyandsociety.org/vol15/iss4/art38/ES-2010-3704.pdf",
+      "lectura": "PDF, resumen, resultados y reformulación · 10.5751/ES-03704-150438",
+      "hallazgo": "Síntesis de 91 estudios sobre gestión de recursos comunes: distinguen el objeto del monitoreo y la responsabilidad de quien observa.",
+      "limite": "Apoyo contextual; no identifica efectos del número de testigos en cuidados.",
+      "uso": "referencia y análisis propio, sin reproducir activos"
+    },
+    {
+      "id": "J01",
+      "autor": "OMPI",
+      "url": "https://www.wipo.int/en/web/copyright/protection",
+      "lectura": "guía de protección autoral",
+      "hallazgo": "Distingue las ideas y los métodos de su expresión.",
+      "limite": "No es una autorización específica.",
+      "uso": "referencia y análisis propio, sin reproducir activos"
+    },
+    {
+      "id": "J02",
+      "autor": "Cámara de Diputados de México",
+      "url": "https://www.diputados.gob.mx/LeyesBiblio/pdf/LFDA.pdf",
+      "lectura": "LFDA, texto con reforma 14-05-2026; arts. 13–14, 101–102, 107–108",
+      "hallazgo": "Diferencia ideas de expresión y contempla programas y bases de datos.",
+      "limite": "No resuelve aplicación transfronteriza, titularidad ni licencias de terceros.",
+      "uso": "referencia y análisis propio, sin reproducir activos"
+    },
+    {
+      "id": "J03",
+      "autor": "Cámara de Diputados de México",
+      "url": "https://www.diputados.gob.mx/LeyesBiblio/pdf/LFPDPPP.pdf",
+      "lectura": "LFPDPPP, texto con reforma 14-11-2025, arts. 5–9, 14–20 y 21–26; PDF directo",
+      "hallazgo": "Principios, consentimiento y excepciones, aviso, medidas de seguridad y derechos ARCO.",
+      "limite": "Se requiere analizar responsable, jurisdicción y tratamiento concreto antes de usar datos reales.",
+      "uso": "referencia y análisis propio, sin reproducir activos"
+    }
+  ]
+}
