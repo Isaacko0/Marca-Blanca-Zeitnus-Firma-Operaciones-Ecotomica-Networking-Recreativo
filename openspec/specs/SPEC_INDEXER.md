@@ -1,5 +1,11 @@
 # SPEC INDEXER: ALRAC/TQ/Zeitnus Specification Catalog
 
+### Contratos experimentales · capa 2
+
+- [VPR-01 · Virginia × PoSE](alrac-virginia-pose.md): reparto de prueba, alcance del retorno y señal de necesidad.
+- [SPP/0.2 · Aprovisionamiento simbiótico](alrac-aprovisionamiento-simbiotico.md): cobertura, prestaciones y retirada de nodos. Sin liquidación ni adopción como política. [Contraste](../../docs/virginia_pose_integration.md).
+
+
 ## Overview
 This index catalogs all OpenSpec specifications for the ALRAC/TQ/Zeitnus regenerative economics stack. Each spec maps external sources (OASA, DisCO, Closer, ElizaOS, ValueFlows, Aragon, etc.) to TypeScript implementations in `src/core/lib/`.
 

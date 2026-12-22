@@ -4,6 +4,11 @@
 > Repositorio: https://github.com/Isaacko0/Zeitnus-Firma-Operaciones-Ecotomica  
 > Core ALRAC: TypeScript puro, 0 errores, specs OpenSpec, γ-CARMIS protocol
 
+### Laboratorio · ¿Qué parte de una misión llega al hogar?
+
+[Virginia y aprovisionamiento simbiótico](docs/virginia_pose_integration.md) · [Cuaderno de campo](docs/virginia_pose_protocolo.md) · [Fuentes y versiones](docs/virginia_pose_fuentes.json). Ensayo local sin pagos. El reparto IE y la revisión de cobertura son controles distintos. Para generar un visor independiente con las dependencias del proyecto: `node scripts/virginia/federacion.cjs --comprobar --visor Casa.html`.
+
+
 ---
 
 ## 🎯 ¿Qué es este repositorio?
