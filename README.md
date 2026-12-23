@@ -1,17 +1,8 @@
 # Zeitnus Firma Operaciones Ecotómicas
 
 > **Consorcio ALRAC** — Arquitectura de Transducción Soberana para la Regeneración Biocultural  
-> Repositorio: https://github.com/Isaacko0/Zeitnus-Firma-Operaciones-Ecotomica  
-## 🌟 **Con todo el corazón: este proyecto no existiría sin [Pepe Sevilla](https://www.instagram.com/sevillamx/?hl=es).** Su visión, acompañamiento y empuje son la chispa de la que nace Cosateca OS. Gracias, Pepe. 🌟   [![Ask DeepWiki](https://deepwiki.com/badge.svg)]([https://deepwiki.com/Isaacko0/HSCSG_v15_OS](https://deepwiki.com/Isaacko0/Marca-Blanca-Zeitnus-Firma-Operaciones-Ecotomica-Networking-Recreativo/)
+   [![Ask DeepWiki](https://deepwiki.com/badge.svg)]([https://deepwiki.com/Isaacko0/Marca-Blanca-Zeitnus-Firma-Operaciones-Ecotomica-Networking-Recreativo/]
 
-**Nodo Cosateca v0.1** — Sistema operativo comunitario postmonetario construido sobre el *Materialismo Jerárquico* (Leyes I/II/III) y el *CaaS* (Comunidad como Servicio). Fork de Cosateca OS, ampliado por asimilación de **31+ repositorios/datos externos** como módulos vivos, más una **capa científica** (8 documentos EBD) y un **orquestador nativo del Sistema Alráico** (`loopEngine` + `/simulador`).
-
-> Repositorio: https://github.com/Isaacko0/HSCSG_v15_OS
-> Preview local: http://localhost:4173/
-> Deploy (Vercel): https://hscsg-v15-os.vercel.app/
-> Skills del proyecto en `skills/` (asimilación + ciencia + vasos comunicantes): `hscsg-repo-assimilation`, `hscsg-scientific-papers`, `hscsg-unified-assimilation-science`, `hscsg-next-steps-orchestrator`, `hscsg-gaia-mycelium-integration`, `brief-detector-recommender`
-
----
 
 ## Herramienta de Desarrollo: Hermes Agent
 
