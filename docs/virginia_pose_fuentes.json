@@ -1,0 +1,421 @@
+{
+  "corte": "2026-12-21",
+  "base": "47f4d61e38f5b94c0ab2fef79ea752856b5db499",
+  "uso": "Fichas originales de alcance acotado. Z: código o documentación del caso, R/A: revisión estática; G/C/M: páginas o pasajes leídos, P: fichas antecedentes. No supone autorización de redistribución ni de operación.",
+  "referencias": [
+    {
+      "id": "Z01",
+      "fuente": "Isaacko0 · docs/VIRGINIA_NETWORK_RECREATIVO_IE_v2.md",
+      "url": "https://github.com/Isaacko0/Marca-Blanca-Zeitnus-Firma-Operaciones-Ecotomica-Networking-Recreativo/blob/47f4d61e38f5b94c0ab2fef79ea752856b5db499/docs/VIRGINIA_NETWORK_RECREATIVO_IE_v2.md#L69-L95",
+      "alcance": "Topología y multiplicador nominal, no ventas."
+    },
+    {
+      "id": "Z02",
+      "fuente": "Isaacko0 · src/core/lib/virginiaNetwork.ts",
+      "url": "https://github.com/Isaacko0/Marca-Blanca-Zeitnus-Firma-Operaciones-Ecotomica-Networking-Recreativo/blob/47f4d61e38f5b94c0ab2fef79ea752856b5db499/src/core/lib/virginiaNetwork.ts#L178-L279",
+      "alcance": "Acumulación, prueba MJ y alta sintética de flujo."
+    },
+    {
+      "id": "Z03",
+      "fuente": "Isaacko0 · src/core/lib/virginiaNetwork.ts",
+      "url": "https://github.com/Isaacko0/Marca-Blanca-Zeitnus-Firma-Operaciones-Ecotomica-Networking-Recreativo/blob/47f4d61e38f5b94c0ab2fef79ea752856b5db499/src/core/lib/virginiaNetwork.ts#L301-L337",
+      "alcance": "Reparto por factor común antes de redondear."
+    },
+    {
+      "id": "Z04",
+      "fuente": "Isaacko0 · docs/ECOSYSTEM_REVENUE_SHARING.md",
+      "url": "https://github.com/Isaacko0/Marca-Blanca-Zeitnus-Firma-Operaciones-Ecotomica-Networking-Recreativo/blob/47f4d61e38f5b94c0ab2fef79ea752856b5db499/docs/ECOSYSTEM_REVENUE_SHARING.md#L111-L136",
+      "alcance": "VTR documentado en ZNU. La base de caja es una hipótesis nueva."
+    },
+    {
+      "id": "Z05",
+      "fuente": "Isaacko0 · src/core/lib/tq-virginia.ts",
+      "url": "https://github.com/Isaacko0/Marca-Blanca-Zeitnus-Firma-Operaciones-Ecotomica-Networking-Recreativo/blob/47f4d61e38f5b94c0ab2fef79ea752856b5db499/src/core/lib/tq-virginia.ts#L232-L283",
+      "alcance": "Ponderación de nodo; reputación provisional."
+    },
+    {
+      "id": "Z06",
+      "fuente": "Isaacko0 · src/core/lib/whatmatters.ts",
+      "url": "https://github.com/Isaacko0/Marca-Blanca-Zeitnus-Firma-Operaciones-Ecotomica-Networking-Recreativo/blob/47f4d61e38f5b94c0ab2fef79ea752856b5db499/src/core/lib/whatmatters.ts#L148-L247",
+      "alcance": "Ciclos de compensación, no encuesta."
+    },
+    {
+      "id": "Z07",
+      "fuente": "Isaacko0 · src/core/lib/ie-protocol.ts",
+      "url": "https://github.com/Isaacko0/Marca-Blanca-Zeitnus-Firma-Operaciones-Ecotomica-Networking-Recreativo/blob/47f4d61e38f5b94c0ab2fef79ea752856b5db499/src/core/lib/ie-protocol.ts#L254-L307",
+      "alcance": "Prorrateo entero y resto de tramo."
+    },
+    {
+      "id": "Z08",
+      "fuente": "Isaacko0 · src/core/lib/ie-protocol.ts",
+      "url": "https://github.com/Isaacko0/Marca-Blanca-Zeitnus-Firma-Operaciones-Ecotomica-Networking-Recreativo/blob/47f4d61e38f5b94c0ab2fef79ea752856b5db499/src/core/lib/ie-protocol.ts#L342-L408",
+      "alcance": "Aprobación y cálculo de liberación, no recibo de banco."
+    },
+    {
+      "id": "Z09",
+      "fuente": "Isaacko0 · src/core/lib/ie-rce-math.ts",
+      "url": "https://github.com/Isaacko0/Marca-Blanca-Zeitnus-Firma-Operaciones-Ecotomica-Networking-Recreativo/blob/47f4d61e38f5b94c0ab2fef79ea752856b5db499/src/core/lib/ie-rce-math.ts#L20-L78",
+      "alcance": "Tamaño, coeficientes y cuota de referencia."
+    },
+    {
+      "id": "Z10",
+      "fuente": "Isaacko0 · src/core/lib/ie-protocol-fee.ts",
+      "url": "https://github.com/Isaacko0/Marca-Blanca-Zeitnus-Firma-Operaciones-Ecotomica-Networking-Recreativo/blob/47f4d61e38f5b94c0ab2fef79ea752856b5db499/src/core/lib/ie-protocol-fee.ts#L11-L49",
+      "alcance": "Comisión previa y segundo verificador de conservación."
+    },
+    {
+      "id": "Z11",
+      "fuente": "Isaacko0 · src/core/lib/ie-constants.ts",
+      "url": "https://github.com/Isaacko0/Marca-Blanca-Zeitnus-Firma-Operaciones-Ecotomica-Networking-Recreativo/blob/47f4d61e38f5b94c0ab2fef79ea752856b5db499/src/core/lib/ie-constants.ts#L70-L83",
+      "alcance": "Tramos de comisión expresados en unidades base."
+    },
+    {
+      "id": "Z12",
+      "fuente": "Isaacko0 · src/core/lib/ie-attestation.ts",
+      "url": "https://github.com/Isaacko0/Marca-Blanca-Zeitnus-Firma-Operaciones-Ecotomica-Networking-Recreativo/blob/47f4d61e38f5b94c0ab2fef79ea752856b5db499/src/core/lib/ie-attestation.ts#L36-L91",
+      "alcance": "Atestación revocable no prueba una prestación."
+    },
+    {
+      "id": "Z13",
+      "fuente": "Isaacko0 · src/core/lib/ie-types.ts",
+      "url": "https://github.com/Isaacko0/Marca-Blanca-Zeitnus-Firma-Operaciones-Ecotomica-Networking-Recreativo/blob/47f4d61e38f5b94c0ab2fef79ea752856b5db499/src/core/lib/ie-types.ts#L6-L111",
+      "alcance": "Estados y tipos del desafío."
+    },
+    {
+      "id": "Z14",
+      "fuente": "Isaacko0 · src/core/state/hooks/ie-protocol.ts",
+      "url": "https://github.com/Isaacko0/Marca-Blanca-Zeitnus-Firma-Operaciones-Ecotomica-Networking-Recreativo/blob/47f4d61e38f5b94c0ab2fef79ea752856b5db499/src/core/state/hooks/ie-protocol.ts#L311-L390",
+      "alcance": "Responsabilidades de la capa de estado, no ejecutar desembolsos."
+    },
+    {
+      "id": "Z15",
+      "fuente": "Isaacko0 · src/core/lib/tq.ts",
+      "url": "https://github.com/Isaacko0/Marca-Blanca-Zeitnus-Firma-Operaciones-Ecotomica-Networking-Recreativo/blob/47f4d61e38f5b94c0ab2fef79ea752856b5db499/src/core/lib/tq.ts#L5-L12",
+      "alcance": "Convención de cuenta local, no tasa de conversión."
+    },
+    {
+      "id": "Z16",
+      "fuente": "Isaacko0 · src/core/lib/ie-protocol.ts",
+      "url": "https://github.com/Isaacko0/Marca-Blanca-Zeitnus-Firma-Operaciones-Ecotomica-Networking-Recreativo/blob/47f4d61e38f5b94c0ab2fef79ea752856b5db499/src/core/lib/ie-protocol.ts#L192-L230",
+      "alcance": "Clase de posición y bonificaciones que no se trasladan a SPP."
+    },
+    {
+      "id": "Z17",
+      "fuente": "Isaacko0 · src/core/lib/autogestionToVirginia.ts",
+      "url": "https://github.com/Isaacko0/HSCSG_v15_OS/blob/96de6371cd856bac1029e5e27e5ec3fc7b9491d3/src/core/lib/autogestionToVirginia.ts#L82-L99",
+      "alcance": "Mapeo de proyectos. Los premios no certifican el rendimiento."
+    },
+    {
+      "id": "R01",
+      "fuente": "Ecoaldeas-federadas · LICENSE",
+      "url": "https://github.com/Ecoaldeas-federadas/red-de-intercambio-federada/blob/2a66c7e18ad7f8b66f03c28130308e024294e09b/LICENSE#L1-L395",
+      "alcance": "LPF 1.0; leer íntegra. Atribuye a discapacidad5. Ver también §§3–10."
+    },
+    {
+      "id": "R02",
+      "fuente": "Ecoaldeas-federadas · docs/api.md",
+      "url": "https://github.com/Ecoaldeas-federadas/red-de-intercambio-federada/blob/2a66c7e18ad7f8b66f03c28130308e024294e09b/docs/api.md#L34-L362",
+      "alcance": "Ocho rutas candidatas según documentación, sin invocar el servicio."
+    },
+    {
+      "id": "R03",
+      "fuente": "Ecoaldeas-federadas · docs/federation.md",
+      "url": "https://github.com/Ecoaldeas-federadas/red-de-intercambio-federada/blob/2a66c7e18ad7f8b66f03c28130308e024294e09b/docs/federation.md#L227-L246",
+      "alcance": "Global y bilateral según reglas. No define el límite local."
+    },
+    {
+      "id": "R04",
+      "fuente": "Ecoaldeas-federadas · docs/federation_limits.md",
+      "url": "https://github.com/Ecoaldeas-federadas/red-de-intercambio-federada/blob/2a66c7e18ad7f8b66f03c28130308e024294e09b/docs/federation_limits.md#L35-L54",
+      "alcance": "Niveles de nodo, capacidad comprometida y padrinazgo."
+    },
+    {
+      "id": "R05",
+      "fuente": "Ecoaldeas-federadas · docs/composite_products.md",
+      "url": "https://github.com/Ecoaldeas-federadas/red-de-intercambio-federada/blob/2a66c7e18ad7f8b66f03c28130308e024294e09b/docs/composite_products.md#L9-L42",
+      "alcance": "Composición de catálogo. No es un presupuesto de obra."
+    },
+    {
+      "id": "R06",
+      "fuente": "Ecoaldeas-federadas · internal/ledger/transaction.go",
+      "url": "https://github.com/Ecoaldeas-federadas/red-de-intercambio-federada/blob/2a66c7e18ad7f8b66f03c28130308e024294e09b/internal/ledger/transaction.go#L265-L287",
+      "alcance": "Asientos de crédito y débito en Go; revisión estática."
+    },
+    {
+      "id": "R07",
+      "fuente": "Ecoaldeas-federadas · internal/ledger/transaction.go",
+      "url": "https://github.com/Ecoaldeas-federadas/red-de-intercambio-federada/blob/2a66c7e18ad7f8b66f03c28130308e024294e09b/internal/ledger/transaction.go#L352-L367",
+      "alcance": "Selección de puente con valor predeterminado global."
+    },
+    {
+      "id": "R08",
+      "fuente": "Ecoaldeas-federadas · internal/api/routes.go",
+      "url": "https://github.com/Ecoaldeas-federadas/red-de-intercambio-federada/blob/2a66c7e18ad7f8b66f03c28130308e024294e09b/internal/api/routes.go#L154-L181",
+      "alcance": "Registro de rutas; una ruta documentada no garantiza servicio operativo."
+    },
+    {
+      "id": "R09",
+      "fuente": "Ecoaldeas-federadas · docs/federation_governance.md",
+      "url": "https://github.com/Ecoaldeas-federadas/red-de-intercambio-federada/blob/2a66c7e18ad7f8b66f03c28130308e024294e09b/docs/federation_governance.md#L88-L112",
+      "alcance": "Gobernanza de nodos; no se infiere consenso efectivo."
+    },
+    {
+      "id": "R10",
+      "fuente": "Ecoaldeas-federadas · internal/ledger/limits.go",
+      "url": "https://github.com/Ecoaldeas-federadas/red-de-intercambio-federada/blob/2a66c7e18ad7f8b66f03c28130308e024294e09b/internal/ledger/limits.go#L103-L137",
+      "alcance": "Configuración de límites globales y bilaterales."
+    },
+    {
+      "id": "R11",
+      "fuente": "Ecoaldeas-federadas · README.md",
+      "url": "https://github.com/Ecoaldeas-federadas/red-de-intercambio-federada/blob/2a66c7e18ad7f8b66f03c28130308e024294e09b/README.md#L1-L44",
+      "alcance": "Objetivo declarado, arquitectura local y red; no se ejecutaron nodos."
+    },
+    {
+      "id": "A01",
+      "fuente": "Isaacko0 · src/ledger/mutual-credit.ts",
+      "url": "https://github.com/Isaacko0/Automaton-HSCSG/blob/4702552f15ae9ad8bfb475f1af44045bf8dce8df/src/ledger/mutual-credit.ts#L155-L174",
+      "alcance": "Estado en memoria."
+    },
+    {
+      "id": "A02",
+      "fuente": "Isaacko0 · src/ledger/mutual-credit.ts",
+      "url": "https://github.com/Isaacko0/Automaton-HSCSG/blob/4702552f15ae9ad8bfb475f1af44045bf8dce8df/src/ledger/mutual-credit.ts#L350-L380",
+      "alcance": "Decisión de piscina en dos apuntes internos. No asegura equivalencia con la federación."
+    },
+    {
+      "id": "A03",
+      "fuente": "Isaacko0 · src/core/lib/caas-engine.ts",
+      "url": "https://github.com/Isaacko0/Automaton-HSCSG/blob/4702552f15ae9ad8bfb475f1af44045bf8dce8df/src/core/lib/caas-engine.ts#L373-L428",
+      "alcance": "Actualización de paridad con tramo simulado."
+    },
+    {
+      "id": "A04",
+      "fuente": "Isaacko0 · LICENSE",
+      "url": "https://github.com/Isaacko0/Automaton-HSCSG/blob/4702552f15ae9ad8bfb475f1af44045bf8dce8df/LICENSE#L1-L21",
+      "alcance": "MIT en raíz (Conway); no resuelve procedencia componente por componente."
+    },
+    {
+      "id": "A05",
+      "fuente": "Isaacko0 · docs/red_de_intercambio_federada_integration.md",
+      "url": "https://github.com/Isaacko0/Automaton-HSCSG/blob/4702552f15ae9ad8bfb475f1af44045bf8dce8df/docs/red_de_intercambio_federada_integration.md#L1-L41",
+      "alcance": "Contexto de integración de un fork distinto del repositorio estudiado."
+    },
+    {
+      "id": "G01",
+      "fuente": "Regen Good Roots · Portada",
+      "url": "https://regengoodroots.org/es",
+      "alcance": "Hyphae y prueba semilla son descripciones del sitio, no ejecución verificada."
+    },
+    {
+      "id": "G02",
+      "fuente": "Gustavo Ignacio Segovia Roa · Condiciones RGR",
+      "url": "https://regengoodroots.org/terms",
+      "alcance": "Apartados 5, 6, 9 y 10: copia, dinero, muestra y servicio inicial."
+    },
+    {
+      "id": "G03",
+      "fuente": "RGR · Privacidad",
+      "url": "https://regengoodroots.org/es/privacy",
+      "alcance": "Actores y tratamiento de datos; no importar comunicaciones personales."
+    },
+    {
+      "id": "C01",
+      "fuente": "Grassroots Economics · Términos",
+      "url": "https://docs.cosmolocal.credit/governance/terms",
+      "alcance": "Definiciones y §9: presentar, cumplir y extinguir no son sinónimos."
+    },
+    {
+      "id": "C02",
+      "fuente": "Grassroots Economics · Guía inicial",
+      "url": "https://docs.cosmolocal.credit/introduction/getting-started",
+      "alcance": "Función de emisor y tenedor, no aval ni garantía."
+    },
+    {
+      "id": "C03",
+      "fuente": "Grassroots Economics · Ejemplo",
+      "url": "https://docs.cosmolocal.credit/introduction/example",
+      "alcance": "Ejemplo de circulación, no observación de campo."
+    },
+    {
+      "id": "C04",
+      "fuente": "Grassroots Economics · Protocolo de fondos",
+      "url": "https://docs.cosmolocal.credit/white-paper/chapter-01-commitment-pooling-protocol-cpp-the-core-primitive",
+      "alcance": "Administración de fondos y compromisos particulares."
+    },
+    {
+      "id": "M01",
+      "fuente": "Beaman et al. · NBER 24912",
+      "url": "https://www.nber.org/papers/w24912",
+      "alcance": "Resumen del ensayo en Malawi: aprender puede requerir varias fuentes. No estimar aquí la tasa local."
+    },
+    {
+      "id": "M02",
+      "fuente": "Freeman et al. · NBER 30427",
+      "url": "https://www.nber.org/papers/w30427",
+      "alcance": "Resumen del experimento de esfuerzo, reparto igualitario como control y no como óptimo universal."
+    },
+    {
+      "id": "M03",
+      "fuente": "Schmidt y Bijmolt · doi:10.1007/s11747-019-00666-6",
+      "url": "https://link.springer.com/content/pdf/10.1007/s11747-019-00666-6.pdf",
+      "alcance": "Metaanálisis, resumen y pasajes: disposición hipotética y real no intercambiables."
+    },
+    {
+      "id": "M04",
+      "fuente": "Cámara de Diputados · LGSC",
+      "url": "https://www.diputados.gob.mx/LeyesBiblio/pdf/LGSC.pdf",
+      "alcance": "Texto consultado, art. 28. Los rendimientos anuales de cooperativas de productores tienen reglas propias."
+    },
+    {
+      "id": "M05",
+      "fuente": "CONDUSEF · Pirámides",
+      "url": "https://revista.condusef.gob.mx/usuario-inteligente/a-tu-favor/2016/06/piramides/",
+      "alcance": "Prevención: descartar financiación por altas. No certifica licitud."
+    },
+    {
+      "id": "M06",
+      "fuente": "U.S. Census Bureau · Apportionment",
+      "url": "https://www.census.gov/topics/public-sector/congressional-apportionment/about/historical-perspective.html",
+      "alcance": "Método de Hamilton; referencia aritmética, no justificación distributiva."
+    },
+    {
+      "id": "M07",
+      "fuente": "NISO · CRediT",
+      "url": "https://credit.niso.org/contributor-roles-defined/",
+      "alcance": "Roles para describir contribuciones; no prescribe cuotas."
+    },
+    {
+      "id": "M08",
+      "fuente": "OCDE / JRC · Manual de indicadores compuestos",
+      "url": "https://www.oecd.org/en/publications/handbook-on-constructing-composite-indicators-methodology-and-user-guide_9789264043466-en.html",
+      "alcance": "Ficha metodológica: pesos y análisis de sensibilidad."
+    },
+    {
+      "id": "M09",
+      "fuente": "W3C · PROV-DM",
+      "url": "https://www.w3.org/TR/prov-dm/",
+      "alcance": "Secciones de procedencia: agente, actividad y entidad; no prueba de verdad."
+    },
+    {
+      "id": "P01",
+      "fuente": "OpenAI · Services Agreement, 2.2 y restricciones",
+      "url": "https://openai.com/policies/services-agreement/",
+      "alcance": "Ficha previa PoSE/1, no revalidada aquí. Permite la integración de la aplicación propia en el supuesto B2B consultado; no ceder claves o cuentas. Comparar contrato efectivo y orden de servicio."
+    },
+    {
+      "id": "P02",
+      "fuente": "OpenAI · Service credit terms, 3–6",
+      "url": "https://openai.com/policies/service-credit-terms/",
+      "alcance": "Ficha previa PoSE/1, no revalidada aquí. Créditos del proveedor no transferibles ni revendibles. No resuelve el tratamiento mexicano de anticipos propios."
+    },
+    {
+      "id": "P04",
+      "fuente": "OSI · Open Source Definition, 1–3 y 6",
+      "url": "https://opensource.org/osd",
+      "alcance": "Ficha previa PoSE/1, no revalidada aquí. La redistribución comercial es compatible con el concepto. No otorga licencia a un archivo específico ni obliga a aceptar aportaciones."
+    },
+    {
+      "id": "P06",
+      "fuente": "USDA Rural Development · Mutual Self-Help Housing",
+      "url": "https://www.rd.usda.gov/programs-services/single-family-housing-programs/mutual-self-help-housing-technical-assistance-grants",
+      "alcance": "Ficha previa PoSE/1, no revalidada aquí. Trabajo entre familias y asistencia técnica de organizaciones elegibles en EE. UU.; no evidencia de autoconstrucción remunerada por servicios digitales."
+    },
+    {
+      "id": "P08",
+      "fuente": "Bloom, Schankerman y Van Reenen · NBER 13060",
+      "url": "https://www.nber.org/papers/w13060",
+      "alcance": "Ficha previa PoSE/1, no revalidada aquí. Resumen: derrama tecnológica y rivalidad pueden contraponerse. No extrapolar coeficientes empresariales a hogares."
+    },
+    {
+      "id": "P09",
+      "fuente": "Banco Mundial · Impact Evaluation in Practice, 2ª ed.",
+      "url": "https://www.worldbank.org/en/programs/sief-trust-fund/publication/impact-evaluation-in-practice",
+      "alcance": "Ficha previa PoSE/1, no revalidada aquí. Ficha metodológica de evaluación de impacto. No sustituye identificación causal, datos ni diseño local."
+    },
+    {
+      "id": "P16",
+      "fuente": "NIST · Life Cycle Costing Manual",
+      "url": "https://www.nist.gov/publications/life-cycle-costing-manual-federal-energy-management-program",
+      "alcance": "Ficha previa PoSE/1, no revalidada aquí. Referencia metodológica para comparar ciclos de vida; simulación simple aquí, no valoración federal ni descuento calibrado."
+    },
+    {
+      "id": "P17",
+      "fuente": "Eldridge et al. · BMJ 355:i5239",
+      "url": "https://www.bmj.com/content/355/bmj.i5239",
+      "alcance": "Ficha previa PoSE/1, no revalidada aquí. Extensión CONSORT para estudios piloto aleatorizados. Se toma la distinción factibilidad/efecto, no su validez automática en este sector."
+    },
+    {
+      "id": "P19",
+      "fuente": "Baden, Peattie y Oke · Sustainability 12, 7180",
+      "url": "https://www.mdpi.com/2071-1050/12/17/7180",
+      "alcance": "Ficha previa PoSE/1, no revalidada aquí. Seis bibliotecas de objetos británicas en el estudio dependían de voluntarios y apoyo. No describen la situación de Zamora."
+    },
+    {
+      "id": "P21",
+      "fuente": "Stripe · mínimo por moneda",
+      "url": "https://docs.stripe.com/currencies#minimum-and-maximum-charge-amounts",
+      "alcance": "Ficha previa PoSE/1, no revalidada aquí. Tabla de liquidación en MXN: 10 MXN. Excepciones según método, cuenta y conversión."
+    },
+    {
+      "id": "P23",
+      "fuente": "Pérez-Leguizamo y Godínez-Borja · IEEE ISADS 2017",
+      "url": "https://api.crossref.org/works/10.1109/ISADS.2017.27",
+      "alcance": "Ficha previa PoSE/1, no revalidada aquí. Metadatos Crossref, 10.1109/ISADS.2017.27. Analogía de servicios autónomos, sin replicar sistemas críticos."
+    },
+    {
+      "id": "P24",
+      "fuente": "Pérez-Leguizamo, Hernández-Torres, Godínez-Borja y Tapia-Tec · IEICE",
+      "url": "https://api.crossref.org/works/10.1587/transcom.2015ADP0003",
+      "alcance": "Ficha previa PoSE/1, no revalidada aquí. Metadatos Crossref, 10.1587/transcom.2015ADP0003. No se afirma equivalencia ni rendimiento."
+    },
+    {
+      "id": "P28",
+      "fuente": "OSHWA · definición de hardware abierto",
+      "url": "https://www.oshwa.org/definition/",
+      "alcance": "Ficha previa PoSE/1, no revalidada aquí. Documentación editable y permisos de modificación/redistribución. No concede permisos sobre diseños ajenos."
+    },
+    {
+      "id": "P30",
+      "fuente": "México · Cámara de Diputados · LGSM · 111, 128–129 y 132",
+      "url": "https://www.diputados.gob.mx/LeyesBiblio/pdf/LGSM.pdf",
+      "alcance": "Ficha previa PoSE/1, no revalidada aquí. Acciones nominativas, registro y derechos preferentes; validar forma societaria y excepciones."
+    },
+    {
+      "id": "P31",
+      "fuente": "México · Cámara de Diputados · LMV · 2, 7 y 8",
+      "url": "https://www.diputados.gob.mx/LeyesBiblio/pdf/LMV.pdf",
+      "alcance": "Ficha previa PoSE/1, no revalidada aquí. Importa el ofrecimiento al público aun sin precio. Revisar inscripción, vehículo y régimen de excepciones."
+    },
+    {
+      "id": "P32",
+      "fuente": "México · Cámara de Diputados · LRITF · 11, 15–16 y 22–24",
+      "url": "https://www.diputados.gob.mx/LeyesBiblio/pdf/LRITF.pdf",
+      "alcance": "Ficha previa PoSE/1, no revalidada aquí. Actividades reservadas, financiamiento colectivo y exclusiones condicionadas para lealtad y prepago; no es salvoconducto."
+    },
+    {
+      "id": "P33",
+      "fuente": "México · Cámara de Diputados · LFPC · 7, 7 BIS, 32 y 76 BIS",
+      "url": "https://www.diputados.gob.mx/LeyesBiblio/pdf/LFPC.pdf",
+      "alcance": "Ficha previa PoSE/1, no revalidada aquí. Precio total, información, publicidad y comercio electrónico. Revisar cancelación y garantía antes de ofrecer."
+    },
+    {
+      "id": "P34",
+      "fuente": "México · Cámara de Diputados · LFPDPPP · 12 y 14–16",
+      "url": "https://www.diputados.gob.mx/LeyesBiblio/pdf/LFPDPPP.pdf",
+      "alcance": "Ficha previa PoSE/1, no revalidada aquí. Necesidad, adecuación y aviso de privacidad. No publicar expedientes de hogar."
+    },
+    {
+      "id": "P35",
+      "fuente": "México · Cámara de Diputados · LFDA · 13–14, 30 y 101–102",
+      "url": "https://www.diputados.gob.mx/LeyesBiblio/pdf/LFDA.pdf",
+      "alcance": "Ficha previa PoSE/1, no revalidada aquí. Distinguir ideas, expresión protegida, software y transmisión de derechos. No se dictamina titularidad."
+    },
+    {
+      "id": "P36",
+      "fuente": "México · Cámara de Diputados · Ley de Vivienda · 4, 85 y 86",
+      "url": "https://www.diputados.gob.mx/LeyesBiblio/pdf/LViv.pdf",
+      "alcance": "Ficha previa PoSE/1, no revalidada aquí. Autoproducción y autoconstrucción son categorías distintas. No sustituye permisos ni asistencia."
+    }
+  ]
+}

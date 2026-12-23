@@ -1,5 +1,10 @@
 # ATTRIBUTIONS.md — Registro de Fuentes Transformadas (Fair Use)
 
+### Virginia y SPP · fuentes de contraste
+
+[Registro de atribución y alcance](virginia_pose_fuentes.json). Hipótesis aportadas por Isaac Ko. Contraste con ZEITNUS, HSCSG y Automaton de Isaacko0; Regen Good Roots (Gustavo Ignacio Segovia Roa); Cosmo-Local Credit (Grassroots Economics); [Red de Intercambio Federada](https://github.com/Ecoaldeas-federadas/red-de-intercambio-federada) (LPF 1.0, discapacidad5). Síntesis, diagramación, fórmulas de control y ensayos propios. Las claves R01 y A04 separan licencias y procedencias. Sin redistribuir los repositorios externos, interfaces, mensajes, imágenes ni obras originales. No presume autorización, asociación o compatibilidad para explotación comercial.
+
+
 **Fecha**: 2026-09-13  
 **Propósito**: Documentar fuentes externas usadas en análisis transformativos bajo fair use (investigación, comentario, crítica)
 

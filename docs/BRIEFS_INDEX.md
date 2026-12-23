@@ -1,4 +1,9 @@
 # ÍNDICE DE BRIEFS — Documentos Informativos Operacionales
+
+### Autoprovisión recíproca · Virginia × PoSE y SPP/0.2
+
+[Estudio y reproducción](virginia_pose_integration.md) · [Ficha imprimible](virginia_pose_protocolo.md) · [Mallas VPR](virginia_pose_resultados.json) · [Mallas SPP](spp_resultados.json). El caso sintético distingue fondo de misión, cuotas, caja por fecha y dependencia de un proveedor crítico. Sin evidencia territorial.
+
 **HSCSG v15 OS / Cosateca OS / navteka**  
 **Versión:** 1.4 | **Fecha:** 2026-09-10 | **Autor:** Isaac Ko (Isaacko0)  
 **Repo:** `https://github.com/Isaacko0/HSCSG_v15_OS` | **Deploy:** `https://hscsg-v15-os.vercel.app` (OS) + `navteka.vercel.app` (social)

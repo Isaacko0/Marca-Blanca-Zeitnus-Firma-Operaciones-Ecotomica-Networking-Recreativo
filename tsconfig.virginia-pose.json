@@ -1,0 +1,9 @@
+{
+  "extends": "./tsconfig.json",
+  "include": [
+    "src/core/lib/virginiaPose.ts",
+    "src/core/lib/virginiaPose.test.ts",
+    "src/core/lib/aprovisionamientoSimbiotico.ts",
+    "src/core/lib/aprovisionamientoSimbiotico.test.ts"
+  ]
+}

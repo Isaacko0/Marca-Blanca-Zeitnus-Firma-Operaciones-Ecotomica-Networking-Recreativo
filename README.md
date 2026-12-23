@@ -16,6 +16,11 @@ Hermes Agent permite:
 
 [![Hermes Agent](https://img.shields.io/badge/Built%20with-Hermes%20Agent-6E40C9?style=flat-square&logo=data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCI+PHBhdGggZD0iTTEyIDJMMiA3bDEwIDUgMTAtNXoiIGZpbGw9IiM2RTQwQzkiLz48cGF0aCBkPSJNMTIgMjJMMTQgMTdsLTEwLTUgLTEwIDV6IiBmaWxsPSIjNkU0MEM5Ii8+PC9zdmc+)]()
 
+### Laboratorio · ¿Qué parte de una misión llega al hogar?
+
+[Virginia y aprovisionamiento simbiótico](docs/virginia_pose_integration.md) · [Cuaderno de campo](docs/virginia_pose_protocolo.md) · [Fuentes y versiones](docs/virginia_pose_fuentes.json). Ensayo local sin pagos. El reparto IE y la revisión de cobertura son controles distintos. Para generar un visor independiente con las dependencias del proyecto: `node scripts/virginia/federacion.cjs --comprobar --visor Casa.html`.
+
+
 ---
 
 ## Filosofía Central: La Tribu Fractal de Cultura Anidada
