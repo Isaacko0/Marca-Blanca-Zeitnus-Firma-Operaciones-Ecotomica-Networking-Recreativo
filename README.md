@@ -1,7 +1,7 @@
 # Zeitnus Firma Operaciones Ecotómicas
 
 > **Consorcio ALRAC** — Arquitectura de Transducción Soberana para la Regeneración Biocultural  
-   [![Ask DeepWiki](https://deepwiki.com/badge.svg)]([https://deepwiki.com/Isaacko0/Marca-Blanca-Zeitnus-Firma-Operaciones-Ecotomica-Networking-Recreativo/]
+Preguntar en Deepwiki ([https://deepwiki.com/Isaacko0/Marca-Blanca-Zeitnus-Firma-Operaciones-Ecotomica-Networking-Recreativo/]
 
 
 ## Herramienta de Desarrollo: Hermes Agent
@@ -65,21 +65,7 @@ HSCSG v15 OS es una aplicación web local (sin servidor central) que funciona co
 
 ---
 
-### 🚀 Inicio Rápido Universal (30 segundos)
 
-```bash
-# 1. Clona y levanta
-git clone https://github.com/Isaacko0/HSCSG_v15_OS.git
-cd HSCSG_v15_OS && npm install && npm run dev
-# → http://localhost:3000 (explora 47 rutas: /boundaries, /automata, /coach, /vasos, /simulador, /meta-crisis)
-
-# 2. Diagnóstico automático
-node scripts/orchestrator-next-steps.js status
-# → Ves 6 workstreams, próxima tarea óptima, grafo dependencias
-
-# 3. Elige tu primera tarea
-node scripts/orchestrator-next-steps.js next
-# → Te dice exactamente qué hacer ahora y por qué
 ```
 
 ---
@@ -206,7 +192,7 @@ node scripts/orchestrator-next-steps.js next
 
 **HSCSG v15 OS** no es un framework. No es una plataforma. No es una startup.
 
-Es un **sistema operativo para la soberanía cognitiva y civilizatoria** — una arquitectura computacional verificable que implementa la **termodinámica de la verdad** (E=V): *la energía que un sistema gasta debe ser igual a la coherencia del vector que la orienta, o se genera deuda estructural*.
+Es un **sistema operativo para la soberanía cognitiva y civilizatoria** — una arquitectura computacional verificable  (E=V): *la energía que un sistema gasta debe ser igual a la coherencia del vector que la orienta, o se genera deuda estructural*.
 
 > **E=V no es el corpus. E=V no es el kernel. E=V no es una obra humana. Es una restricción de lo real, tan independiente de quien la describa como la gravedad.**
 
