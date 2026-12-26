@@ -128,11 +128,22 @@
 
 ---
 
+### 10. Pocas.store
+
+| Campo | Valor |
+|-------|-------|
+| **Archivo HSCSG** | `docs/pocas_store_backup.md`, `docs/pocas_store_integracion_hscsg.md` |
+| **Fuente Original** | Pocas / poca organización cooperativa de autoservicio, `https://pocas.store/`, documentación v0.3 | 11.2025 (acceso 2026-12-26) |
+| **Tipo Uso** | `investigación` + `comentario` |
+| **Transformación** | Síntesis del modelo mutualista local; mapeo: poco crédito (pc) → trustlines ZNU; pocos pesos (pp) → priceParity + NodeMode; FoCos → fondos ZNU/CaaS; mesh network → agentMesh/nostrRelay; MUCHAS → spin-offs de nodo; proveedores primarios → cadena de suministro soberana; formalismos: suma cero ∑cᵢ = 0, offset multilateral, arquitectura anfibia ZNU↔USD. Todo parafraseado; citas ≤ 90 chars en `docs/pocas_store_backup.md` §4 |
+| **Límite Cita** | Máximo 90 chars textuales por cita (ver backup §4); resto parafraseado |
+| **Atribución en Archivo** | Sí - headers de ambos archivos + tabla §4 del backup |
+
 ## Resumen de Cumplimiento
 
 | Métrica | Valor |
 |---------|-------|
-| Archivos con atribución | 9/9 (100%) |
+| Archivos con atribución | 10/10 (100%) |
 | Citas textuales >90 chars | 0 (solo especificaciones técnicas JSON en `biotesis_yoka_integration.md`) |
 | Fuentes con licencia incompatible | 0 en repo (movidas a `~/HSCSG_Backups_Local/`) |
 | Archivos `_backup.*` en repo | 0 (eliminados commit `52fda03`) |

@@ -150,6 +150,7 @@ Esta documentación organiza el conocimiento técnico de **HSCSG v15 OS** (Holos
 | **Conversations** | - | - | 📁 Carpeta `/docs/conversations/` |
 | **Research Output** | - | - | 📁 Carpeta `/docs/research_output/` |
 | **Transparencia Radical** | - | - | 📁 Carpeta `/docs/Transparencia Radical y Mayeutica/` |
+| **Pocas.store** | `pocas_store_backup.md` | `pocas_store_integracion_hscsg.md` | ✅ Asimilado (solo local) |
 
 ---
 
